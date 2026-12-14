@@ -1,0 +1,237 @@
+2026-12-12 21:58:55,980 - INFO - data collection started
+2026-12-12 21:58:55,980 - WARNING - some data is missing
+2026-12-12 21:58:55,980 - ERROR - data collection failed
+2026-12-12 22:01:09,148 - INFO - data collection started
+2026-12-12 22:01:09,148 - WARNING - some data is missing
+2026-12-12 22:01:09,148 - ERROR - data collection failed
+2026-12-12 22:02:58,307 - INFO - Collector initialized: AAPL
+2026-12-12 22:02:58,307 - INFO - company info collecting started..
+2026-12-12 22:02:59,604 - INFO - company info collected successfully
+2026-12-12 22:02:59,604 - INFO - company income statement collecting started...
+2026-12-12 22:02:59,833 - ERROR - company balance sheet data collection failed.
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_collection\fundamental_data_collection.py", line 69, in get_balance_sheet
+    logger.inf("company balance sheet data collecting started..")
+    ^^^^^^^^^^
+AttributeError: 'Logger' object has no attribute 'inf'
+2026-12-12 22:03:15,040 - INFO - Collector initialized: AAPL
+2026-12-12 22:03:15,040 - INFO - company info collecting started..
+2026-12-12 22:03:15,578 - INFO - company info collected successfully
+2026-12-12 22:03:15,578 - INFO - company income statement collecting started...
+2026-12-12 22:03:15,760 - ERROR - company balance sheet data collection failed.
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_collection\fundamental_data_collection.py", line 69, in get_balance_sheet
+    logger.inf("company balance sheet data collecting started..")
+    ^^^^^^^^^^
+AttributeError: 'Logger' object has no attribute 'inf'
+2026-12-12 22:04:04,465 - INFO - Collector initialized: AAPL
+2026-12-12 22:04:04,465 - INFO - company info collecting started..
+2026-12-12 22:04:05,132 - INFO - company info collected successfully
+2026-12-12 22:04:05,132 - INFO - company income statement collecting started...
+2026-12-12 22:04:05,339 - INFO - company balance sheet data collecting started..
+2026-12-12 22:04:23,521 - INFO - Collector initialized: AAPL
+2026-12-12 22:04:23,521 - INFO - company info collecting started..
+2026-12-12 22:04:24,485 - INFO - company info collected successfully
+2026-12-12 22:04:24,488 - INFO - company income statement collecting started...
+2026-12-12 22:04:24,711 - INFO - company balance sheet data collecting started..
+2026-12-12 23:45:16,884 - INFO - Collector initialized: AAPL
+2026-12-12 23:45:16,884 - INFO - company info collecting started..
+2026-12-12 23:45:17,569 - INFO - company info collected successfully
+2026-12-12 23:45:17,569 - INFO - company income statement collecting started...
+2026-12-12 23:45:17,822 - INFO - company balance sheet data collecting started..
+2026-12-12 23:45:18,049 - INFO - company cash flow statement data collecting started....
+2026-12-12 23:57:33,181 - INFO - Collector initialized: AAPL
+2026-12-12 23:57:33,181 - INFO - Collector initialized: AAPL
+2026-12-12 23:57:33,181 - INFO - company info collecting started..
+2026-12-12 23:57:33,806 - INFO - company info collected successfully
+2026-12-12 23:57:33,806 - INFO - company income statement collecting started...
+2026-12-12 23:57:34,037 - INFO - company balance sheet data collecting started..
+2026-12-12 23:57:34,294 - INFO - company cash flow statement data collecting started....
+2026-12-12 23:57:34,606 - INFO - company ohlcv data collecting started...
+2026-12-13 18:40:46,459 - INFO - Collector initialized: AAPL
+2026-12-13 18:40:46,459 - INFO - Collector initialized: AAPL
+2026-12-13 18:40:46,459 - INFO - company info collecting started..
+2026-12-13 18:40:47,249 - INFO - company info collected successfully
+2026-12-13 18:40:47,249 - INFO - company income statement collecting started...
+2026-12-13 18:40:47,497 - INFO - company balance sheet data collecting started..
+2026-12-13 18:40:47,753 - INFO - company cash flow statement data collecting started....
+2026-12-13 18:40:47,998 - INFO - company ohlcv data collecting started...
+2026-12-13 18:40:48,728 - INFO - company ohlcv data saving started..
+2026-12-13 18:40:48,766 - INFO - company stock data saved: src\data_collection\data\technical_data\stock_data\AAPL_stock_data.csv
+2026-12-13 18:42:58,029 - INFO - Collector initialized: AAPL
+2026-12-13 18:42:58,031 - INFO - Collector initialized: AAPL
+2026-12-13 18:42:58,031 - INFO - company info collecting started..
+2026-12-13 18:42:59,401 - INFO - company info collected successfully
+2026-12-13 18:42:59,401 - INFO - company info saving started....
+2026-12-13 18:42:59,418 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-13 18:42:59,420 - INFO - company income statement collecting started...
+2026-12-13 18:42:59,642 - INFO - income statement saving started..
+2026-12-13 18:42:59,642 - ERROR -  income statement save failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_collection\fundamental_data_collection.py", line 113, in save_income_statement
+    folder.mkdir(parent=True,exist_ok=True)
+TypeError: Path.mkdir() got an unexpected keyword argument 'parent'
+2026-12-13 18:42:59,643 - INFO - company balance sheet data collecting started..
+2026-12-13 18:42:59,892 - INFO - balance sheet data saving started...
+2026-12-13 18:42:59,924 - INFO - company balance sheet data saved: src\data_coleection\data\fundamental_data\balance_sheet\AAPL_balance_sheet.csv
+2026-12-13 18:42:59,926 - INFO - company cash flow statement data collecting started....
+2026-12-13 18:43:00,169 - INFO - company cash flow statement data saving started...
+2026-12-13 18:43:00,202 - INFO - company cash flow statement saved: src\data_collection\data\fundamental_data\cash_flow_statement\AAPL_cash_flow.csv
+2026-12-13 18:43:00,202 - INFO - company ohlcv data collecting started...
+2026-12-13 18:43:00,791 - INFO - company ohlcv data saving started..
+2026-12-13 18:43:00,813 - INFO - company stock data saved: src\data_collection\data\technical_data\stock_data\AAPL_stock_data.csv
+2026-12-13 18:43:45,449 - INFO - Collector initialized: AAPL
+2026-12-13 18:43:45,449 - INFO - Collector initialized: AAPL
+2026-12-13 18:43:45,449 - INFO - company info collecting started..
+2026-12-13 18:43:47,051 - INFO - company info collected successfully
+2026-12-13 18:43:47,051 - INFO - company info saving started....
+2026-12-13 18:43:47,062 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-13 18:43:47,062 - INFO - company income statement collecting started...
+2026-12-13 18:43:47,269 - INFO - income statement saving started..
+2026-12-13 18:43:47,269 - ERROR -  income statement save failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_collection\fundamental_data_collection.py", line 113, in save_income_statement
+    folder.mkdir(parent=True,exist_ok=True)
+TypeError: Path.mkdir() got an unexpected keyword argument 'parent'
+2026-12-13 18:43:47,269 - INFO - company balance sheet data collecting started..
+2026-12-13 18:43:47,675 - INFO - balance sheet data saving started...
+2026-12-13 18:43:47,697 - INFO - company balance sheet data saved: src\data_collection\data\fundamental_data\balance_sheet\AAPL_balance_sheet.csv
+2026-12-13 18:43:47,697 - INFO - company cash flow statement data collecting started....
+2026-12-13 18:43:47,942 - INFO - company cash flow statement data saving started...
+2026-12-13 18:43:47,962 - INFO - company cash flow statement saved: src\data_collection\data\fundamental_data\cash_flow_statement\AAPL_cash_flow.csv
+2026-12-13 18:43:47,962 - INFO - company ohlcv data collecting started...
+2026-12-13 18:43:48,446 - INFO - company ohlcv data saving started..
+2026-12-13 18:43:48,465 - INFO - company stock data saved: src\data_collection\data\technical_data\stock_data\AAPL_stock_data.csv
+2026-12-13 18:45:21,908 - INFO - Collector initialized: AAPL
+2026-12-13 18:45:21,910 - INFO - Collector initialized: AAPL
+2026-12-13 18:45:21,910 - INFO - company info collecting started..
+2026-12-13 18:45:23,661 - INFO - company info collected successfully
+2026-12-13 18:45:23,662 - INFO - company info saving started....
+2026-12-13 18:45:23,670 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-13 18:45:23,670 - INFO - company income statement collecting started...
+2026-12-13 18:45:23,855 - INFO - income statement saving started..
+2026-12-13 18:45:23,855 - ERROR -  income statement save failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_collection\fundamental_data_collection.py", line 113, in save_income_statement
+    folder.mkdir(parent=True,exist_ok=True)
+TypeError: Path.mkdir() got an unexpected keyword argument 'parent'
+2026-12-13 18:45:23,872 - INFO - company balance sheet data collecting started..
+2026-12-13 18:45:24,138 - INFO - balance sheet data saving started...
+2026-12-13 18:45:24,146 - INFO - company balance sheet data saved: src\data_collection\data\fundamental_data\balance_sheet\AAPL_balance_sheet.csv
+2026-12-13 18:45:24,146 - INFO - company cash flow statement data collecting started....
+2026-12-13 18:45:24,363 - INFO - company cash flow statement data saving started...
+2026-12-13 18:45:24,385 - INFO - company cash flow statement saved: src\data_collection\data\fundamental_data\cash_flow_statement\AAPL_cash_flow.csv
+2026-12-13 18:45:24,385 - INFO - company ohlcv data collecting started...
+2026-12-13 18:45:25,006 - INFO - company ohlcv data saving started..
+2026-12-13 18:45:25,027 - INFO - company stock data saved: src\data_collection\data\technical_data\stock_data\AAPL_stock_data.csv
+2026-12-13 18:46:30,406 - INFO - Collector initialized: AAPL
+2026-12-13 18:46:30,406 - INFO - Collector initialized: AAPL
+2026-12-13 18:46:30,406 - INFO - company info collecting started..
+2026-12-13 18:46:31,774 - INFO - company info collected successfully
+2026-12-13 18:46:31,774 - INFO - company info saving started....
+2026-12-13 18:46:31,791 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-13 18:46:31,791 - INFO - company income statement collecting started...
+2026-12-13 18:46:32,056 - INFO - income statement saving started..
+2026-12-13 18:46:32,072 - INFO - company income satement data saved:src\data_collection\data\fundamental_data\income_statement\AAPL_statement.csv
+2026-12-13 18:46:32,087 - INFO - company balance sheet data collecting started..
+2026-12-13 18:46:32,387 - INFO - balance sheet data saving started...
+2026-12-13 18:46:32,405 - INFO - company balance sheet data saved: src\data_collection\data\fundamental_data\balance_sheet\AAPL_balance_sheet.csv
+2026-12-13 18:46:32,406 - INFO - company cash flow statement data collecting started....
+2026-12-13 18:46:32,668 - INFO - company cash flow statement data saving started...
+2026-12-13 18:46:32,688 - INFO - company cash flow statement saved: src\data_collection\data\fundamental_data\cash_flow_statement\AAPL_cash_flow.csv
+2026-12-13 18:46:32,688 - INFO - company ohlcv data collecting started...
+2026-12-13 18:46:33,148 - INFO - company ohlcv data saving started..
+2026-12-13 18:46:33,165 - INFO - company stock data saved: src\data_collection\data\technical_data\stock_data\AAPL_stock_data.csv
+2026-12-14 11:47:11,834 - INFO - Collector initialized: AAPL
+2026-12-14 11:47:11,834 - INFO - Collector initialized: AAPL
+2026-12-14 11:47:11,834 - INFO - company info collecting started..
+2026-12-14 11:47:12,578 - INFO - company info collected successfully
+2026-12-14 11:47:12,578 - INFO - company info saving started....
+2026-12-14 11:47:12,591 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-14 11:47:12,591 - INFO - company income statement collecting started...
+2026-12-14 11:47:12,826 - INFO - income statement saving started..
+2026-12-14 11:47:12,841 - INFO - company income satement data saved:src\data_collection\data\fundamental_data\income_statement\AAPL_statement.csv
+2026-12-14 11:47:12,853 - INFO - company balance sheet data collecting started..
+2026-12-14 11:47:13,147 - INFO - balance sheet data saving started...
+2026-12-14 11:47:13,159 - INFO - company balance sheet data saved: src\data_collection\data\fundamental_data\balance_sheet\AAPL_balance_sheet.csv
+2026-12-14 11:47:13,159 - INFO - company cash flow statement data collecting started....
+2026-12-14 11:47:13,429 - INFO - company cash flow statement data saving started...
+2026-12-14 11:47:13,521 - INFO - company cash flow statement saved: src\data_collection\data\fundamental_data\cash_flow_statement\AAPL_cash_flow.csv
+2026-12-14 11:47:13,521 - INFO - company ohlcv data collecting started...
+2026-12-14 11:47:14,265 - INFO - company ohlcv data saving started..
+2026-12-14 11:47:14,268 - INFO - company stock data saved: src\data_collection\data\technical_data\stock_data\AAPL_stock_data.csv
+2026-12-14 11:49:47,101 - INFO - Collector initialized: AAPL
+2026-12-14 11:49:47,101 - INFO - Collector initialized: AAPL
+2026-12-14 11:49:47,101 - INFO - company info collecting started..
+2026-12-14 11:49:47,775 - INFO - company info collected successfully
+2026-12-14 11:49:47,775 - INFO - company info saving started....
+2026-12-14 11:49:47,790 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-14 11:49:47,790 - INFO - company income statement collecting started...
+2026-12-14 11:49:47,968 - INFO - income statement saving started..
+2026-12-14 11:49:47,968 - INFO - company income satement data saved:src\data_collection\data\fundamental_data\income_statement\AAPL_statement.csv
+2026-12-14 11:49:47,968 - INFO - company balance sheet data collecting started..
+2026-12-14 11:49:48,243 - INFO - balance sheet data saving started...
+2026-12-14 11:49:48,246 - INFO - company balance sheet data saved: src\data_collection\data\fundamental_data\balance_sheet\AAPL_balance_sheet.csv
+2026-12-14 11:49:48,246 - INFO - company cash flow statement data collecting started....
+2026-12-14 11:49:48,453 - INFO - company cash flow statement data saving started...
+2026-12-14 11:49:48,453 - INFO - company cash flow statement saved: src\data_collection\data\fundamental_data\cash_flow_statement\AAPL_cash_flow.csv
+2026-12-14 11:49:48,453 - INFO - company ohlcv data collecting started...
+2026-12-14 11:49:48,880 - INFO - company ohlcv data saving started..
+2026-12-14 11:49:48,880 - INFO - company stock data saved: src\data_collection\data\technical_data\stock_data\AAPL_stock_data.csv
+2026-12-14 12:08:39,666 - INFO - Collector initialized: AAPL
+2026-12-14 12:08:39,668 - INFO - Collector initialized: AAPL
+2026-12-14 12:08:39,668 - INFO - company info collecting started..
+2026-12-14 12:08:40,600 - INFO - company info collected successfully
+2026-12-14 12:08:40,600 - INFO - company info saving started....
+2026-12-14 12:08:40,617 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-14 12:08:40,617 - INFO - company income statement collecting started...
+2026-12-14 12:08:40,865 - INFO - income statement saving started..
+2026-12-14 12:08:40,876 - INFO - company income satement data saved:src\data_collection\data\fundamental_data\income_statement\AAPL_statement.csv
+2026-12-14 12:08:40,893 - INFO - company balance sheet data collecting started..
+2026-12-14 12:08:41,182 - INFO - balance sheet data saving started...
+2026-12-14 12:08:41,187 - INFO - company balance sheet data saved: src\data_collection\data\fundamental_data\balance_sheet\AAPL_balance_sheet.csv
+2026-12-14 12:08:41,187 - INFO - company cash flow statement data collecting started....
+2026-12-14 12:08:41,400 - INFO - company cash flow statement data saving started...
+2026-12-14 12:08:41,405 - INFO - company cash flow statement saved: src\data_collection\data\fundamental_data\cash_flow_statement\AAPL_cash_flow.csv
+2026-12-14 12:08:41,405 - INFO - company ohlcv data collecting started...
+2026-12-14 12:08:42,174 - INFO - company ohlcv data saving started..
+2026-12-14 12:08:42,180 - INFO - company stock data saved: src\data_collection\data\technical_data\stock_data\AAPL_stock_data.csv
+2026-12-14 12:27:51,357 - INFO - Collector initialized: AAPL
+2026-12-14 12:27:51,359 - INFO - Collector initialized: AAPL
+2026-12-14 12:27:51,359 - INFO - company info collecting started..
+2026-12-14 12:27:52,007 - INFO - company info collected successfully
+2026-12-14 12:27:52,007 - INFO - company info saving started....
+2026-12-14 12:27:52,019 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-14 12:27:52,019 - INFO - company income statement collecting started...
+2026-12-14 12:28:57,532 - INFO - Collector initialized: AAPL
+2026-12-14 12:28:57,532 - INFO - Collector initialized: AAPL
+2026-12-14 12:28:57,532 - INFO - company info collecting started..
+2026-12-14 12:28:58,243 - INFO - company info collected successfully
+2026-12-14 12:28:58,243 - INFO - company info saving started....
+2026-12-14 12:28:58,257 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-14 12:28:58,259 - INFO - company income statement collecting started...
+2026-12-14 12:28:58,470 - INFO - company balance sheet data collecting started..
+2026-12-14 12:28:58,734 - INFO - company cash flow statement data collecting started....
+2026-12-14 12:28:58,968 - INFO - company ohlcv data collecting started...
+2026-12-14 12:28:59,482 - INFO - company ohlcv data saving started..
+2026-12-14 12:28:59,491 - INFO - company stock data saved: src\data_collection\data\technical_data\stock_data\AAPL_stock_data.csv
+2026-12-14 12:29:30,171 - INFO - Collector initialized: AAPL
+2026-12-14 12:29:30,171 - INFO - Collector initialized: AAPL
+2026-12-14 12:29:30,171 - INFO - company info collecting started..
+2026-12-14 12:29:31,907 - INFO - company info collected successfully
+2026-12-14 12:29:31,910 - INFO - company info saving started....
+2026-12-14 12:29:31,926 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-14 12:29:31,926 - INFO - company income statement collecting started...
+2026-12-14 12:29:32,020 - INFO - company balance sheet data collecting started..
+2026-12-14 12:29:32,151 - INFO - company cash flow statement data collecting started....
+2026-12-14 12:29:32,279 - INFO - company ohlcv data collecting started...
+2026-12-14 12:29:55,496 - INFO - Collector initialized: AAPL
+2026-12-14 12:29:55,496 - INFO - Collector initialized: AAPL
+2026-12-14 12:29:55,496 - INFO - company info collecting started..
+2026-12-14 12:29:56,476 - INFO - company info collected successfully
+2026-12-14 12:29:56,476 - INFO - company info saving started....
+2026-12-14 12:29:56,489 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-14 12:29:56,489 - INFO - company income statement collecting started...
+2026-12-14 12:29:56,668 - INFO - company balance sheet data collecting started..
+2026-12-14 12:29:56,914 - INFO - company cash flow statement data collecting started....
+2026-12-14 12:29:57,155 - INFO - company ohlcv data collecting started...
