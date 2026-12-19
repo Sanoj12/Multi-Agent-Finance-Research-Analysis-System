@@ -7,7 +7,7 @@ class CommonDataValidator:
 
     def __init__(self,data):
 
-        data = self.data
+        self.data = data
 
         
 
@@ -24,7 +24,7 @@ class CommonDataValidator:
 
                 logger.warning("data is empty")
 
-                return None
+                return False
 
             logger.info("data is available")
 
@@ -60,7 +60,7 @@ class CommonDataValidator:
         except Exception as e:
 
             logger.exception("data missing values checking failed")
-
+            return None
 
     ##check duplicates
 
@@ -87,7 +87,7 @@ class CommonDataValidator:
 
             logger.exception("data duplicate index checking failed")
 
-
+            return False
     def check_duplicate_columns(self):
 
         try:
@@ -111,3 +111,4 @@ class CommonDataValidator:
         except Exception as e:
 
             logger.exception("duplicate columns checking failec")
+            return False

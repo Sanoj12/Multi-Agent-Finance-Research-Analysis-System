@@ -2,6 +2,8 @@ import logging
 from src.data_collection.fundamental_data_collection import FundamentalDataCollector
 from src.data_collection.technical_data_collection import TechnicalDataCollector
 
+from src.data_validation.validator import Validator
+
 
 logging.basicConfig(
     level=logging.INFO,
@@ -11,9 +13,11 @@ logging.basicConfig(
 
 #create object
 
-fundamental_collection = FundamentalDataCollector("AAPL")
+ticker ="MSFT"
 
-technical_collection = TechnicalDataCollector("AAPL")
+fundamental_collection = FundamentalDataCollector(ticker)
+
+technical_collection = TechnicalDataCollector(ticker)
 
 
 
@@ -43,3 +47,13 @@ cash_flow_statement = fundamental_collection.get_cash_flow_statement()
 stock_data = technical_collection.get_ohlcv_historial_data()
 
 
+validation_manager = Validator(
+    ticker=ticker,
+    company_info=company_info,
+    income_statement= income,
+    balance_sheet=balance_sheet,
+    cash_flow =cash_flow_statement,
+    stock_data =stock_data
+)
+
+validation_manager.validate_all()

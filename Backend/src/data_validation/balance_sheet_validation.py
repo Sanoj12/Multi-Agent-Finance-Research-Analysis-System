@@ -8,12 +8,14 @@ class BalanceSheetValidator:
 
     try:
 
-        def __init__(self,data):
+        def __init__(self,data,ticker):
 
              self.data=data
+             self.ticker = ticker
              self.validator = CommonDataValidator(data)
 
-             logger.info("Balance Sheet  Validator initialized")
+             logger.info("Balance sheet Validator initialized for %s",self.ticker)
+        
 
 
         #check empty data

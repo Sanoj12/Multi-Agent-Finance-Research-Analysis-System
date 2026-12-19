@@ -8,19 +8,21 @@ class CashFlowValidator:
 
     try:
 
-        def __init__(self,data):
+        def __init__(self,data,ticker):
 
              self.data=data
+             self.ticker = ticker
              self.validator = CommonDataValidator(data)
 
-             logger.info("Cash Flow Statement  Validator initialized")
+             logger.info("Cash flow  Validator initialized for %s",self.ticker)
+                     
 
 
         #check empty data
         def check_empty_cash_flow_data(self):
 
             try:
-                logger.info("Cash Flow Statement empty data checking started..")
+                logger.info("%s Cash Flow Statement empty data checking started..",self.ticker)
 
                 return self.validator.check_empty_data()
 

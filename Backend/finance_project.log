@@ -235,3 +235,515 @@ TypeError: Path.mkdir() got an unexpected keyword argument 'parent'
 2026-12-14 12:29:56,668 - INFO - company balance sheet data collecting started..
 2026-12-14 12:29:56,914 - INFO - company cash flow statement data collecting started....
 2026-12-14 12:29:57,155 - INFO - company ohlcv data collecting started...
+2026-12-15 00:02:23,976 - INFO - Collector initialized: AAPL
+2026-12-15 00:02:23,978 - INFO - Collector initialized: AAPL
+2026-12-15 00:02:23,978 - INFO - company info collecting started..
+2026-12-15 00:02:25,108 - INFO - company info collected successfully
+2026-12-15 00:02:25,108 - INFO - company info saving started....
+2026-12-15 00:02:25,153 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-15 00:02:25,153 - INFO - company income statement collecting started...
+2026-12-15 00:02:26,188 - INFO - company balance sheet data collecting started..
+2026-12-15 00:02:26,452 - INFO - company cash flow statement data collecting started....
+2026-12-15 00:02:26,849 - INFO - company ohlcv data collecting started...
+2026-12-15 00:02:27,525 - ERROR - validator initialized failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\validator.py", line 24, in __init__
+    self.income_validator = IncomeStatementValidator(self.income_statement,self.ticker)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\income_statement_validation.py", line 15, in __init__
+    self.validator = CommonDataValidator(data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\common_validation.py", line 10, in __init__
+    data = self.data
+           ^^^^^^^^^
+AttributeError: 'CommonDataValidator' object has no attribute 'data'
+2026-12-15 00:04:24,570 - INFO - Collector initialized: AAPL
+2026-12-15 00:04:24,570 - INFO - Collector initialized: AAPL
+2026-12-15 00:04:24,570 - INFO - company info collecting started..
+2026-12-15 00:04:25,835 - INFO - company info collected successfully
+2026-12-15 00:04:25,837 - INFO - company info saving started....
+2026-12-15 00:04:25,847 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-15 00:04:25,847 - INFO - company income statement collecting started...
+2026-12-15 00:04:26,224 - INFO - company balance sheet data collecting started..
+2026-12-15 00:04:26,819 - INFO - company cash flow statement data collecting started....
+2026-12-15 00:04:27,057 - INFO - company ohlcv data collecting started...
+2026-12-15 00:04:27,511 - ERROR - validator initialized failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\validator.py", line 24, in __init__
+    self.income_validator = IncomeStatementValidator(self.income_statement,self.ticker)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\income_statement_validation.py", line 15, in __init__
+    self.validator = CommonDataValidator(data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\common_validation.py", line 10, in __init__
+    data = self.data
+           ^^^^^^^^^
+AttributeError: 'CommonDataValidator' object has no attribute 'data'
+2026-12-15 00:14:06,945 - INFO - Collector initialized: AAPL
+2026-12-15 00:14:06,946 - INFO - Collector initialized: AAPL
+2026-12-15 00:14:06,946 - INFO - company info collecting started..
+2026-12-15 00:14:07,594 - INFO - company info collected successfully
+2026-12-15 00:14:07,596 - INFO - company info saving started....
+2026-12-15 00:14:07,605 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-15 00:14:07,605 - INFO - company income statement collecting started...
+2026-12-15 00:14:07,892 - INFO - company balance sheet data collecting started..
+2026-12-15 00:14:08,223 - INFO - company cash flow statement data collecting started....
+2026-12-15 00:14:08,548 - INFO - company ohlcv data collecting started...
+2026-12-15 00:14:09,237 - ERROR - validator initialized failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\validator.py", line 24, in __init__
+    self.income_validator = IncomeStatementValidator(self.income_statement,self.ticker)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\income_statement_validation.py", line 15, in __init__
+    self.validator = CommonDataValidator(data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\common_validation.py", line 10, in __init__
+    data = self.data
+           ^^^^^^^^^
+AttributeError: 'CommonDataValidator' object has no attribute 'data'
+2026-12-15 00:14:09,243 - INFO - Starting all validations for AAPL
+2026-12-15 00:14:09,243 - ERROR - all data validate is failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\validator.py", line 46, in validate_all
+    self.income_validator.check_empty_income_data()
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Validator' object has no attribute 'income_validator'
+2026-12-15 11:47:02,703 - INFO - Collector initialized: AAPL
+2026-12-15 11:47:02,703 - INFO - Collector initialized: AAPL
+2026-12-15 11:47:02,703 - INFO - company info collecting started..
+2026-12-15 11:47:03,404 - INFO - company info collected successfully
+2026-12-15 11:47:03,404 - INFO - company info saving started....
+2026-12-15 11:47:03,433 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-15 11:47:03,433 - INFO - company income statement collecting started...
+2026-12-15 11:47:03,634 - INFO - company balance sheet data collecting started..
+2026-12-15 11:47:03,869 - INFO - company cash flow statement data collecting started....
+2026-12-15 11:47:04,068 - INFO - company ohlcv data collecting started...
+2026-12-15 11:47:04,837 - ERROR - validator initialized failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\validator.py", line 24, in __init__
+    self.income_validator = IncomeStatementValidator(self.income_statement,self.ticker)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\income_statement_validation.py", line 15, in __init__
+    self.validator = CommonDataValidator(data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\common_validation.py", line 10, in __init__
+    data = self.data
+           ^^^^^^^^^
+AttributeError: 'CommonDataValidator' object has no attribute 'data'
+2026-12-15 11:47:04,841 - INFO - Starting all validations for AAPL
+2026-12-15 11:47:04,841 - ERROR - all data validate is failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\validator.py", line 46, in validate_all
+    self.income_validator.check_empty_income_data()
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Validator' object has no attribute 'income_validator'
+2026-12-15 11:58:39,331 - INFO - Collector initialized: AAPL
+2026-12-15 11:58:39,331 - INFO - Collector initialized: AAPL
+2026-12-15 11:58:39,331 - INFO - company info collecting started..
+2026-12-15 11:58:42,132 - INFO - company info collected successfully
+2026-12-15 11:58:42,132 - INFO - company info saving started....
+2026-12-15 11:58:42,139 - INFO - company info saved:src\data_collection\data\company_info\AAPL_info.csv
+2026-12-15 11:58:42,139 - INFO - company income statement collecting started...
+2026-12-15 11:58:42,662 - INFO - company balance sheet data collecting started..
+2026-12-15 11:58:43,798 - INFO - company cash flow statement data collecting started....
+2026-12-15 11:58:44,198 - INFO - company ohlcv data collecting started...
+2026-12-15 11:58:44,658 - INFO - Income Statement Validator initialized for AAPL
+2026-12-15 11:58:44,658 - INFO - Balance sheet Validator initialized for AAPL
+2026-12-15 11:58:44,658 - INFO - Cash flow  Validator initialized for AAPL
+2026-12-15 11:58:44,658 - INFO - Ohlcv data Validator initialized for AAPL
+2026-12-15 11:58:44,658 - INFO - Validation Manager initialized for AAPL
+2026-12-15 11:58:44,658 - INFO - Starting all validations for AAPL
+2026-12-15 11:58:44,658 - INFO - income statement empty data checking started..
+2026-12-15 11:58:44,658 - INFO - starting data validation
+2026-12-15 11:58:44,658 - INFO - data is available
+2026-12-15 11:58:44,658 - INFO - income statement data missing value checking started...
+2026-12-15 11:58:44,658 - INFO - data missing values checking started..
+2026-12-15 11:58:44,658 - WARNING - Missing values detected: 2026-09-30     6
+2025-09-30     6
+2024-09-30     6
+2022-09-30    27
+dtype: int64
+2026-12-15 11:58:44,668 - INFO - income statement data duplicate index checking started..
+2026-12-15 11:58:44,668 - INFO - duplicate index checking started..
+2026-12-15 11:58:44,679 - WARNING - duplicates values are detected:14
+2026-12-15 11:58:44,679 - INFO - income statement data duplicate columns checking started..
+2026-12-15 11:58:44,679 - INFO - duplicate columns checking started..
+2026-12-15 11:58:44,681 - WARNING - duplicate columns detected:14
+2026-12-15 11:58:44,682 - INFO - income statement validation completed
+2026-12-15 11:58:44,682 - INFO - Balance Sheet empty data checking started..
+2026-12-15 11:58:44,682 - INFO - starting data validation
+2026-12-15 11:58:44,682 - INFO - data is available
+2026-12-15 11:58:44,682 - INFO - Balance Sheet data missing value checking started...
+2026-12-15 11:58:44,682 - INFO - data missing values checking started..
+2026-12-15 11:58:44,682 - WARNING - Missing values detected: 2026-09-30     7
+2025-09-30     7
+2024-09-30    10
+2023-09-30     5
+2022-09-30    66
+dtype: int64
+2026-12-15 11:58:44,682 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-15 11:58:44,682 - INFO - duplicate index checking started..
+2026-12-15 11:58:44,684 - WARNING - duplicates values are detected:13
+2026-12-15 11:58:44,684 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-15 11:58:44,684 - INFO - duplicate columns checking started..
+2026-12-15 11:58:44,686 - WARNING - duplicate columns detected:13
+2026-12-15 11:58:44,686 - INFO - balance sheet daata validation completed
+2026-12-15 11:58:44,686 - INFO - AAPL Cash Flow Statement empty data checking started..
+2026-12-15 11:58:44,686 - INFO - starting data validation
+2026-12-15 11:58:44,686 - INFO - data is available
+2026-12-15 11:58:44,686 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-15 11:58:44,686 - INFO - data missing values checking started..
+2026-12-15 11:58:44,688 - WARNING - Missing values detected: 2026-09-30     7
+2025-09-30     6
+2024-09-30     6
+2023-09-30     5
+2022-09-30    44
+dtype: int64
+2026-12-15 11:58:44,688 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-15 11:58:44,688 - INFO - duplicate index checking started..
+2026-12-15 11:58:44,690 - WARNING - duplicates values are detected:15
+2026-12-15 11:58:44,690 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-15 11:58:44,690 - INFO - duplicate columns checking started..
+2026-12-15 11:58:44,690 - WARNING - duplicate columns detected:15
+2026-12-15 11:58:44,690 - INFO - cash flow statement validation completed
+2026-12-15 11:58:44,690 - INFO - OHLCV empty data checking started..
+2026-12-15 11:58:44,690 - INFO - starting data validation
+2026-12-15 11:58:44,690 - INFO - data is available
+2026-12-15 11:58:44,690 - INFO - OHLCV data missing value checking started...
+2026-12-15 11:58:44,690 - INFO - data missing values checking started..
+2026-12-15 11:58:44,690 - INFO - missing values are not found
+2026-12-15 11:58:44,690 - INFO - OHLCV data duplicate index checking started..
+2026-12-15 11:58:44,690 - INFO - duplicate index checking started..
+2026-12-15 11:58:44,697 - INFO - no duplicate values found
+2026-12-15 11:58:44,697 - INFO - OHLCV data duplicate columns checking started..
+2026-12-15 11:58:44,697 - INFO - duplicate columns checking started..
+2026-12-15 11:58:44,699 - INFO - no duplicate columns are found
+2026-12-15 11:58:44,699 - INFO - All validations completed for AAPL
+2026-12-18 20:46:20,252 - INFO - database engine created successfully
+2026-12-18 20:46:20,408 - ERROR - database connection testing failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 176, in _do_get
+    with util.safe_reraise():
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 174, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 401, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 690, in __init__
+    self.__connect()
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 947, in __connect
+    with util.safe_reraise():
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 943, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\create.py", line 645, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 869, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.OperationalError: connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "finance_research_db" does not exist
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\database\test_connection.py", line 16, in test_connection
+    with self.db.engine.connect() as connection:
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 156, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2436, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 176, in _do_get
+    with util.safe_reraise():
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 174, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 401, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 690, in __init__
+    self.__connect()
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 947, in __connect
+    with util.safe_reraise():
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 943, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\create.py", line 645, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 869, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "finance_research_db" does not exist
+
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-18 20:54:33,290 - INFO - database engine created successfully
+2026-12-18 20:54:33,452 - ERROR - database connection testing failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 176, in _do_get
+    with util.safe_reraise():
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 174, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 401, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 690, in __init__
+    self.__connect()
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 947, in __connect
+    with util.safe_reraise():
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 943, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\create.py", line 645, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 869, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.OperationalError: connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "finance_research_db" does not exist
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\database\test_connection.py", line 16, in test_connection
+    with self.db.engine.connect() as connection:
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3279, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 156, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2436, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 154, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3303, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 460, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 1355, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 728, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 176, in _do_get
+    with util.safe_reraise():
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\impl.py", line 174, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 401, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 690, in __init__
+    self.__connect()
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 947, in __connect
+    with util.safe_reraise():
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 943, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\create.py", line 645, in connect
+    return dialect.connect(*cargs_tup, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 869, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "finance_research_db" does not exist
+
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-18 20:58:23,940 - INFO - database engine created successfully
+2026-12-18 20:58:24,255 - INFO - select pg_catalog.version()
+2026-12-18 20:58:24,257 - INFO - [raw sql] {}
+2026-12-18 20:58:24,262 - INFO - select current_schema()
+2026-12-18 20:58:24,263 - INFO - [raw sql] {}
+2026-12-18 20:58:24,270 - INFO - show standard_conforming_strings
+2026-12-18 20:58:24,270 - INFO - [raw sql] {}
+2026-12-18 20:58:24,275 - INFO - BEGIN (implicit)
+2026-12-18 20:58:24,275 - INFO - SELECT current_database()
+2026-12-18 20:58:24,276 - INFO - [generated in 0.00149s] {}
+2026-12-18 20:58:24,278 - INFO - Database connection successful:financial_research_db
+2026-12-18 20:58:24,279 - INFO - ROLLBACK
+2026-12-19 21:15:36,356 - INFO - Collector initialized: MSFT
+2026-12-19 21:15:36,358 - INFO - Collector initialized: MSFT
+2026-12-19 21:15:36,358 - INFO - company info collecting started..
+2026-12-19 21:15:37,114 - INFO - company info collected successfully
+2026-12-19 21:15:37,114 - INFO - company info saving started....
+2026-12-19 21:15:37,138 - INFO - company info saved:src\data_collection\data\company_info\MSFT_info.csv
+2026-12-19 21:15:37,138 - INFO - company income statement collecting started...
+2026-12-19 21:15:37,358 - INFO - company balance sheet data collecting started..
+2026-12-19 21:15:37,628 - INFO - company cash flow statement data collecting started....
+2026-12-19 21:15:37,884 - INFO - company ohlcv data collecting started...
+2026-12-19 21:15:38,766 - ERROR - validator initialized failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\validator.py", line 26, in __init__
+    self.company_info_validator = CompanyInfoValidator(self.company_info ,self.ticker)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: CompanyInfoValidator.__init__() takes 2 positional arguments but 3 were given
+2026-12-19 21:15:38,768 - INFO - Starting all validations for MSFT
+2026-12-19 21:15:38,768 - ERROR - all data validate is failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\validator.py", line 53, in validate_all
+    self.income_validator.check_empty_income_data()
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Validator' object has no attribute 'income_validator'
+2026-12-19 21:20:27,219 - INFO - Collector initialized: MSFT
+2026-12-19 21:20:27,221 - INFO - Collector initialized: MSFT
+2026-12-19 21:20:27,221 - INFO - company info collecting started..
+2026-12-19 21:20:28,039 - INFO - company info collected successfully
+2026-12-19 21:20:28,039 - INFO - company info saving started....
+2026-12-19 21:20:28,071 - INFO - company info saved:src\data_collection\data\company_info\MSFT_info.csv
+2026-12-19 21:20:28,071 - INFO - company income statement collecting started...
+2026-12-19 21:20:28,290 - INFO - company balance sheet data collecting started..
+2026-12-19 21:20:28,551 - INFO - company cash flow statement data collecting started....
+2026-12-19 21:20:28,782 - INFO - company ohlcv data collecting started...
+2026-12-19 21:20:29,164 - INFO - Company Info Validator initialized:MSFT
+2026-12-19 21:20:29,164 - INFO - Income Statement Validator initialized for MSFT
+2026-12-19 21:20:29,164 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-19 21:20:29,164 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-19 21:20:29,164 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-19 21:20:29,167 - INFO - Validation Manager initialized for MSFT
+2026-12-19 21:20:29,167 - INFO - Starting all validations for MSFT
+2026-12-19 21:20:29,167 - INFO - income statement empty data checking started..
+2026-12-19 21:20:29,167 - INFO - starting data validation
+2026-12-19 21:20:29,167 - INFO - data is available
+2026-12-19 21:20:29,167 - INFO - income statement data missing value checking started...
+2026-12-19 21:20:29,167 - INFO - data missing values checking started..
+2026-12-19 21:20:29,169 - INFO - missing values are not found
+2026-12-19 21:20:29,169 - INFO - income statement data duplicate index checking started..
+2026-12-19 21:20:29,169 - INFO - duplicate index checking started..
+2026-12-19 21:20:29,169 - WARNING - duplicates values are detected:13
+2026-12-19 21:20:29,169 - INFO - income statement data duplicate columns checking started..
+2026-12-19 21:20:29,169 - INFO - duplicate columns checking started..
+2026-12-19 21:20:29,176 - WARNING - duplicate columns detected:13
+2026-12-19 21:20:29,178 - INFO - income statement validation completed
+2026-12-19 21:20:29,178 - INFO - Balance Sheet empty data checking started..
+2026-12-19 21:20:29,178 - INFO - starting data validation
+2026-12-19 21:20:29,178 - INFO - data is available
+2026-12-19 21:20:29,178 - INFO - Balance Sheet data missing value checking started...
+2026-12-19 21:20:29,178 - INFO - data missing values checking started..
+2026-12-19 21:20:29,178 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-19 21:20:29,178 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-19 21:20:29,181 - INFO - duplicate index checking started..
+2026-12-19 21:20:29,181 - WARNING - duplicates values are detected:12
+2026-12-19 21:20:29,181 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-19 21:20:29,181 - INFO - duplicate columns checking started..
+2026-12-19 21:20:29,181 - WARNING - duplicate columns detected:12
+2026-12-19 21:20:29,181 - INFO - balance sheet daata validation completed
+2026-12-19 21:20:29,181 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-19 21:20:29,181 - INFO - starting data validation
+2026-12-19 21:20:29,181 - INFO - data is available
+2026-12-19 21:20:29,181 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-19 21:20:29,181 - INFO - data missing values checking started..
+2026-12-19 21:20:29,181 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-19 21:20:29,181 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-19 21:20:29,181 - INFO - duplicate index checking started..
+2026-12-19 21:20:29,181 - WARNING - duplicates values are detected:18
+2026-12-19 21:20:29,181 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-19 21:20:29,181 - INFO - duplicate columns checking started..
+2026-12-19 21:20:29,181 - WARNING - duplicate columns detected:18
+2026-12-19 21:20:29,181 - INFO - cash flow statement validation completed
+2026-12-19 21:20:29,181 - INFO - OHLCV empty data checking started..
+2026-12-19 21:20:29,181 - INFO - starting data validation
+2026-12-19 21:20:29,181 - INFO - data is available
+2026-12-19 21:20:29,181 - INFO - OHLCV data missing value checking started...
+2026-12-19 21:20:29,181 - INFO - data missing values checking started..
+2026-12-19 21:20:29,181 - INFO - missing values are not found
+2026-12-19 21:20:29,181 - INFO - OHLCV data duplicate index checking started..
+2026-12-19 21:20:29,181 - INFO - duplicate index checking started..
+2026-12-19 21:20:29,181 - INFO - no duplicate values found
+2026-12-19 21:20:29,181 - INFO - OHLCV data duplicate columns checking started..
+2026-12-19 21:20:29,181 - INFO - duplicate columns checking started..
+2026-12-19 21:20:29,181 - INFO - no duplicate columns are found
+2026-12-19 21:20:29,181 - INFO - All validations completed for MSFT

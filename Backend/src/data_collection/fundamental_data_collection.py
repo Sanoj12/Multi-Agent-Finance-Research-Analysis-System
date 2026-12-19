@@ -55,14 +55,13 @@ class FundamentalDataCollector:
 
             file_path = folder/ f"{self.ticker}_info.csv"
 
-            df = pd.DataFrame(
-               list(data.items()),
-               columns=["Parameter", "Value"]
-             )
+            df = pd.DataFrame([data])
 
             df.to_csv(file_path,index=False)
 
             logger.info("company info saved:%s",file_path)
+
+            return file_path
 
 
         except Exception as e:
