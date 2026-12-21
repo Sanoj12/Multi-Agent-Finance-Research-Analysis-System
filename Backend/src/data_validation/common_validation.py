@@ -49,18 +49,18 @@ class CommonDataValidator:
 
             if not missing.empty:
                 logger.warning("Missing values detected: %s",missing)
-
+                
             else:
 
                 logger.info("missing values are not found")
-           
-            return missing
+            return True
+            
 
 
         except Exception as e:
 
             logger.exception("data missing values checking failed")
-            return None
+            return False
 
     ##check duplicates
 
@@ -70,7 +70,7 @@ class CommonDataValidator:
 
             logger.info("duplicate index checking started..")
 
-            duplicates= self.data.duplicated().sum()
+            duplicates= self.data.index.duplicated().sum()
 
             if duplicates > 0:
 
@@ -94,7 +94,7 @@ class CommonDataValidator:
 
             logger.info("duplicate columns checking started..")
 
-            duplicates_columns = self.data.duplicated().sum()
+            duplicates_columns = self.data.columns.duplicated().sum()
 
             if  duplicates_columns > 0:
 

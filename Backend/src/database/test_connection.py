@@ -3,11 +3,14 @@ from src.database.connection import DatabaseManager
 
 from sqlalchemy import text
 
+
+
 class DatabaseConnectionTest:
 
     def __init__(self):
 
         self.db = DatabaseManager()
+
 
     def test_connection(self):
 
@@ -32,6 +35,7 @@ class DatabaseConnectionTest:
         except Exception as e:
 
             logger.exception("database connection testing failed")
+
             return False
 
 

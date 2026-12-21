@@ -24,7 +24,7 @@ class DatabaseManager:
             if not self.database_url:
                 logger.warning("DATABASE URL not found in .env file")
 
-            self.engine =None
+            self.engine = None
             self.SessionLocal= None
 
             self._create_engine()
@@ -57,13 +57,17 @@ class DatabaseManager:
 
 
             if self.SessionLocal is None:
-                logger.warning("database session is not initialized")
+                
+                raise RuntimeError("database session is not initialized")
+                
                 
             return self.SessionLocal()
 
 
         def close_connection(self):
 
-            self.engine.dispose()
-            logger.info("database engine connection closed")
+           if self.engine is not None:
+
+              self.engine.dispose()
+              logger.info("database engine connection closed")
 

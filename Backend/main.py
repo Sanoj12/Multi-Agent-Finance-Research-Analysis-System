@@ -1,9 +1,10 @@
 import logging
 from src.data_collection.fundamental_data_collection import FundamentalDataCollector
 from src.data_collection.technical_data_collection import TechnicalDataCollector
-
+from src.data_collection.logging_config import logger
 from src.data_validation.validator import Validator
 
+from src.database.database_operations import DatabaseOperations
 
 logging.basicConfig(
     level=logging.INFO,
@@ -23,7 +24,7 @@ technical_collection = TechnicalDataCollector(ticker)
 
 company_info = fundamental_collection.get_company_info()
 
-fundamental_collection.save_company_info(company_info)
+#fundamental_collection.save_company_info(company_info)
 
 #print(company_info)
 
@@ -56,4 +57,38 @@ validation_manager = Validator(
     stock_data =stock_data
 )
 
-validation_manager.validate_all()
+is_valid = validation_manager.validate_all()
+
+
+if is_valid:
+
+        logger.info("Data validation successful")
+
+      
+
+        db = DatabaseOperations()
+
+        try:
+
+            db.insert_company_info(company_info)
+
+            db.insert_income_statement(ticker, income)
+
+            db.insert_balance_sheet(ticker, balance_sheet)
+
+            db.insert_cash_flow(ticker, cash_flow_statement)
+
+            db.insert_stock_data(ticker, stock_data)
+
+            logger.info("Database insertion process completed")
+
+        finally:
+
+            db.close_connection()
+
+else:
+
+        logger.error(
+            "Data validation failed. Database insertion skipped."
+        )
+

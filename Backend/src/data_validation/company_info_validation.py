@@ -38,7 +38,7 @@ class CompanyInfoValidator:
 
             try:
 
-                required_columns = ["symbol","longName"]
+                required_columns = ["symbol","longName","sector","industry"]
 
                 missing_columns = [col for col in required_columns if col not in self.df.columns]
 
@@ -90,9 +90,6 @@ class CompanyInfoValidator:
                 
 
 
-            except Exception as e:
-
-                logger.exception("required column validation failed")
 
 
 

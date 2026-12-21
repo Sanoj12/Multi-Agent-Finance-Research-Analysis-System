@@ -747,3 +747,1962 @@ dtype: int64
 2026-12-19 21:20:29,181 - INFO - duplicate columns checking started..
 2026-12-19 21:20:29,181 - INFO - no duplicate columns are found
 2026-12-19 21:20:29,181 - INFO - All validations completed for MSFT
+2026-12-19 23:34:45,002 - INFO - Collector initialized: MSFT
+2026-12-19 23:34:45,002 - INFO - Collector initialized: MSFT
+2026-12-19 23:34:45,002 - INFO - company info collecting started..
+2026-12-19 23:34:45,543 - INFO - company info collected successfully
+2026-12-19 23:34:45,543 - INFO - company info saving started....
+2026-12-19 23:34:45,557 - INFO - company info saved:src\data_collection\data\company_info\MSFT_info.csv
+2026-12-19 23:34:45,557 - INFO - company income statement collecting started...
+2026-12-19 23:34:45,795 - INFO - company balance sheet data collecting started..
+2026-12-19 23:34:46,072 - INFO - company cash flow statement data collecting started....
+2026-12-19 23:34:46,288 - INFO - company ohlcv data collecting started...
+2026-12-19 23:34:46,691 - INFO - Company Info Validator initialized:MSFT
+2026-12-19 23:34:46,691 - INFO - Income Statement Validator initialized for MSFT
+2026-12-19 23:34:46,691 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-19 23:34:46,691 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-19 23:34:46,691 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-19 23:34:46,691 - INFO - Validation Manager initialized for MSFT
+2026-12-19 23:34:46,691 - INFO - Starting all validations for MSFT
+2026-12-19 23:34:46,691 - INFO - income statement empty data checking started..
+2026-12-19 23:34:46,691 - INFO - starting data validation
+2026-12-19 23:34:46,691 - INFO - data is available
+2026-12-19 23:34:46,691 - INFO - income statement data missing value checking started...
+2026-12-19 23:34:46,691 - INFO - data missing values checking started..
+2026-12-19 23:34:46,691 - INFO - missing values are not found
+2026-12-19 23:34:46,691 - INFO - income statement data duplicate index checking started..
+2026-12-19 23:34:46,691 - INFO - duplicate index checking started..
+2026-12-19 23:34:46,700 - WARNING - duplicates values are detected:13
+2026-12-19 23:34:46,700 - INFO - income statement data duplicate columns checking started..
+2026-12-19 23:34:46,700 - INFO - duplicate columns checking started..
+2026-12-19 23:34:46,702 - WARNING - duplicate columns detected:13
+2026-12-19 23:34:46,702 - INFO - income statement validation completed
+2026-12-19 23:34:46,702 - INFO - Balance Sheet empty data checking started..
+2026-12-19 23:34:46,702 - INFO - starting data validation
+2026-12-19 23:34:46,702 - INFO - data is available
+2026-12-19 23:34:46,702 - INFO - Balance Sheet data missing value checking started...
+2026-12-19 23:34:46,702 - INFO - data missing values checking started..
+2026-12-19 23:34:46,702 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-19 23:34:46,704 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-19 23:34:46,704 - INFO - duplicate index checking started..
+2026-12-19 23:34:46,704 - WARNING - duplicates values are detected:12
+2026-12-19 23:34:46,706 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-19 23:34:46,706 - INFO - duplicate columns checking started..
+2026-12-19 23:34:46,706 - WARNING - duplicate columns detected:12
+2026-12-19 23:34:46,706 - INFO - balance sheet daata validation completed
+2026-12-19 23:34:46,707 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-19 23:34:46,707 - INFO - starting data validation
+2026-12-19 23:34:46,707 - INFO - data is available
+2026-12-19 23:34:46,707 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-19 23:34:46,707 - INFO - data missing values checking started..
+2026-12-19 23:34:46,708 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-19 23:34:46,708 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-19 23:34:46,708 - INFO - duplicate index checking started..
+2026-12-19 23:34:46,710 - WARNING - duplicates values are detected:18
+2026-12-19 23:34:46,710 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-19 23:34:46,710 - INFO - duplicate columns checking started..
+2026-12-19 23:34:46,711 - WARNING - duplicate columns detected:18
+2026-12-19 23:34:46,711 - INFO - cash flow statement validation completed
+2026-12-19 23:34:46,711 - INFO - OHLCV empty data checking started..
+2026-12-19 23:34:46,711 - INFO - starting data validation
+2026-12-19 23:34:46,711 - INFO - data is available
+2026-12-19 23:34:46,711 - INFO - OHLCV data missing value checking started...
+2026-12-19 23:34:46,711 - INFO - data missing values checking started..
+2026-12-19 23:34:46,711 - INFO - missing values are not found
+2026-12-19 23:34:46,711 - INFO - OHLCV data duplicate index checking started..
+2026-12-19 23:34:46,711 - INFO - duplicate index checking started..
+2026-12-19 23:34:46,712 - INFO - no duplicate values found
+2026-12-19 23:34:46,712 - INFO - OHLCV data duplicate columns checking started..
+2026-12-19 23:34:46,712 - INFO - duplicate columns checking started..
+2026-12-19 23:34:46,713 - INFO - no duplicate columns are found
+2026-12-19 23:34:46,713 - INFO - All validations completed for MSFT
+2026-12-20 23:20:45,435 - INFO - Collector initialized: MSFT
+2026-12-20 23:20:45,435 - INFO - Collector initialized: MSFT
+2026-12-20 23:20:45,435 - INFO - company info collecting started..
+2026-12-20 23:20:46,126 - INFO - company info collected successfully
+2026-12-20 23:20:46,126 - INFO - company income statement collecting started...
+2026-12-20 23:20:46,370 - INFO - company balance sheet data collecting started..
+2026-12-20 23:20:46,686 - INFO - company cash flow statement data collecting started....
+2026-12-20 23:20:46,963 - INFO - company ohlcv data collecting started...
+2026-12-20 23:20:47,995 - INFO - Company Info Validator initialized:MSFT
+2026-12-20 23:20:47,995 - INFO - Income Statement Validator initialized for MSFT
+2026-12-20 23:20:47,995 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-20 23:20:47,995 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-20 23:20:47,995 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-20 23:20:47,995 - INFO - Validation Manager initialized for MSFT
+2026-12-20 23:20:47,995 - INFO - Starting all validations for MSFT
+2026-12-20 23:20:47,995 - INFO - income statement empty data checking started..
+2026-12-20 23:20:47,995 - INFO - starting data validation
+2026-12-20 23:20:47,995 - INFO - data is available
+2026-12-20 23:20:47,995 - INFO - income statement data missing value checking started...
+2026-12-20 23:20:47,995 - INFO - data missing values checking started..
+2026-12-20 23:20:47,995 - INFO - missing values are not found
+2026-12-20 23:20:47,995 - INFO - income statement data duplicate index checking started..
+2026-12-20 23:20:47,995 - INFO - duplicate index checking started..
+2026-12-20 23:20:48,007 - WARNING - duplicates values are detected:13
+2026-12-20 23:20:48,010 - INFO - income statement data duplicate columns checking started..
+2026-12-20 23:20:48,010 - INFO - duplicate columns checking started..
+2026-12-20 23:20:48,010 - WARNING - duplicate columns detected:13
+2026-12-20 23:20:48,010 - INFO - income statement validation completed
+2026-12-20 23:20:48,010 - INFO - Balance Sheet empty data checking started..
+2026-12-20 23:20:48,010 - INFO - starting data validation
+2026-12-20 23:20:48,010 - INFO - data is available
+2026-12-20 23:20:48,010 - INFO - Balance Sheet data missing value checking started...
+2026-12-20 23:20:48,010 - INFO - data missing values checking started..
+2026-12-20 23:20:48,010 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-20 23:20:48,010 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-20 23:20:48,010 - INFO - duplicate index checking started..
+2026-12-20 23:20:48,010 - WARNING - duplicates values are detected:12
+2026-12-20 23:20:48,010 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-20 23:20:48,010 - INFO - duplicate columns checking started..
+2026-12-20 23:20:48,010 - WARNING - duplicate columns detected:12
+2026-12-20 23:20:48,010 - INFO - balance sheet daata validation completed
+2026-12-20 23:20:48,010 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-20 23:20:48,010 - INFO - starting data validation
+2026-12-20 23:20:48,010 - INFO - data is available
+2026-12-20 23:20:48,010 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-20 23:20:48,010 - INFO - data missing values checking started..
+2026-12-20 23:20:48,010 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-20 23:20:48,010 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-20 23:20:48,010 - INFO - duplicate index checking started..
+2026-12-20 23:20:48,010 - WARNING - duplicates values are detected:18
+2026-12-20 23:20:48,010 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-20 23:20:48,010 - INFO - duplicate columns checking started..
+2026-12-20 23:20:48,010 - WARNING - duplicate columns detected:18
+2026-12-20 23:20:48,010 - INFO - cash flow statement validation completed
+2026-12-20 23:20:48,010 - INFO - OHLCV empty data checking started..
+2026-12-20 23:20:48,010 - INFO - starting data validation
+2026-12-20 23:20:48,010 - INFO - data is available
+2026-12-20 23:20:48,010 - INFO - OHLCV data missing value checking started...
+2026-12-20 23:20:48,010 - INFO - data missing values checking started..
+2026-12-20 23:20:48,010 - INFO - missing values are not found
+2026-12-20 23:20:48,010 - INFO - OHLCV data duplicate index checking started..
+2026-12-20 23:20:48,010 - INFO - duplicate index checking started..
+2026-12-20 23:20:48,026 - INFO - no duplicate values found
+2026-12-20 23:20:48,026 - INFO - OHLCV data duplicate columns checking started..
+2026-12-20 23:20:48,026 - INFO - duplicate columns checking started..
+2026-12-20 23:20:48,026 - INFO - no duplicate columns are found
+2026-12-20 23:20:48,026 - INFO - All validations completed for MSFT
+2026-12-20 23:20:48,026 - ERROR - data validation failed
+2026-12-20 23:45:38,433 - INFO - Collector initialized: MSFT
+2026-12-20 23:45:38,433 - INFO - Collector initialized: MSFT
+2026-12-20 23:45:38,433 - INFO - company info collecting started..
+2026-12-20 23:45:39,103 - INFO - company info collected successfully
+2026-12-20 23:45:39,103 - INFO - company income statement collecting started...
+2026-12-20 23:45:39,342 - INFO - company balance sheet data collecting started..
+2026-12-20 23:45:39,717 - INFO - company cash flow statement data collecting started....
+2026-12-20 23:45:39,985 - INFO - company ohlcv data collecting started...
+2026-12-20 23:45:40,693 - INFO - Company Info Validator initialized:MSFT
+2026-12-20 23:45:40,693 - INFO - Income Statement Validator initialized for MSFT
+2026-12-20 23:45:40,693 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-20 23:45:40,693 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-20 23:45:40,693 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-20 23:45:40,693 - INFO - Validation Manager initialized for MSFT
+2026-12-20 23:45:40,693 - INFO - Starting all validations for MSFT
+2026-12-20 23:45:40,693 - INFO - income statement empty data checking started..
+2026-12-20 23:45:40,693 - INFO - starting data validation
+2026-12-20 23:45:40,693 - INFO - data is available
+2026-12-20 23:45:40,693 - INFO - income statement data missing value checking started...
+2026-12-20 23:45:40,693 - INFO - data missing values checking started..
+2026-12-20 23:45:40,697 - INFO - missing values are not found
+2026-12-20 23:45:40,699 - INFO - income statement data duplicate index checking started..
+2026-12-20 23:45:40,699 - INFO - duplicate index checking started..
+2026-12-20 23:45:40,704 - WARNING - duplicates values are detected:13
+2026-12-20 23:45:40,704 - INFO - income statement data duplicate columns checking started..
+2026-12-20 23:45:40,704 - INFO - duplicate columns checking started..
+2026-12-20 23:45:40,706 - WARNING - duplicate columns detected:13
+2026-12-20 23:45:40,706 - INFO - income statement validation completed
+2026-12-20 23:45:40,706 - INFO - Balance Sheet empty data checking started..
+2026-12-20 23:45:40,706 - INFO - starting data validation
+2026-12-20 23:45:40,706 - INFO - data is available
+2026-12-20 23:45:40,706 - INFO - Balance Sheet data missing value checking started...
+2026-12-20 23:45:40,706 - INFO - data missing values checking started..
+2026-12-20 23:45:40,711 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-20 23:45:40,711 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-20 23:45:40,711 - INFO - duplicate index checking started..
+2026-12-20 23:45:40,714 - WARNING - duplicates values are detected:12
+2026-12-20 23:45:40,714 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-20 23:45:40,714 - INFO - duplicate columns checking started..
+2026-12-20 23:45:40,716 - WARNING - duplicate columns detected:12
+2026-12-20 23:45:40,716 - INFO - balance sheet daata validation completed
+2026-12-20 23:45:40,716 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-20 23:45:40,716 - INFO - starting data validation
+2026-12-20 23:45:40,716 - INFO - data is available
+2026-12-20 23:45:40,716 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-20 23:45:40,716 - INFO - data missing values checking started..
+2026-12-20 23:45:40,718 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-20 23:45:40,718 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-20 23:45:40,718 - INFO - duplicate index checking started..
+2026-12-20 23:45:40,720 - WARNING - duplicates values are detected:18
+2026-12-20 23:45:40,720 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-20 23:45:40,720 - INFO - duplicate columns checking started..
+2026-12-20 23:45:40,722 - WARNING - duplicate columns detected:18
+2026-12-20 23:45:40,722 - INFO - cash flow statement validation completed
+2026-12-20 23:45:40,722 - INFO - OHLCV empty data checking started..
+2026-12-20 23:45:40,722 - INFO - starting data validation
+2026-12-20 23:45:40,722 - INFO - data is available
+2026-12-20 23:45:40,722 - INFO - OHLCV data missing value checking started...
+2026-12-20 23:45:40,722 - INFO - data missing values checking started..
+2026-12-20 23:45:40,722 - INFO - missing values are not found
+2026-12-20 23:45:40,726 - INFO - OHLCV data duplicate index checking started..
+2026-12-20 23:45:40,726 - INFO - duplicate index checking started..
+2026-12-20 23:45:40,728 - INFO - no duplicate values found
+2026-12-20 23:45:40,728 - INFO - OHLCV data duplicate columns checking started..
+2026-12-20 23:45:40,728 - INFO - duplicate columns checking started..
+2026-12-20 23:45:40,730 - INFO - no duplicate columns are found
+2026-12-20 23:45:40,730 - INFO - All validations completed for MSFT
+2026-12-20 23:45:40,730 - ERROR - Data validation failed.database insertion not process
+2026-12-20 23:54:04,688 - INFO - Collector initialized: MSFT
+2026-12-20 23:54:04,688 - INFO - Collector initialized: MSFT
+2026-12-20 23:54:04,688 - INFO - company info collecting started..
+2026-12-20 23:54:07,802 - INFO - company info collected successfully
+2026-12-20 23:54:07,802 - INFO - company income statement collecting started...
+2026-12-20 23:54:08,052 - INFO - company balance sheet data collecting started..
+2026-12-20 23:54:08,329 - INFO - company cash flow statement data collecting started....
+2026-12-20 23:54:08,589 - INFO - company ohlcv data collecting started...
+2026-12-20 23:54:09,067 - INFO - Company Info Validator initialized:MSFT
+2026-12-20 23:54:09,067 - INFO - Income Statement Validator initialized for MSFT
+2026-12-20 23:54:09,067 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-20 23:54:09,067 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-20 23:54:09,067 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-20 23:54:09,067 - INFO - Validation Manager initialized for MSFT
+2026-12-20 23:59:13,562 - INFO - Collector initialized: MSFT
+2026-12-20 23:59:13,565 - INFO - Collector initialized: MSFT
+2026-12-20 23:59:13,565 - INFO - company info collecting started..
+2026-12-20 23:59:14,145 - INFO - company info collected successfully
+2026-12-20 23:59:14,145 - INFO - company income statement collecting started...
+2026-12-20 23:59:14,398 - INFO - company balance sheet data collecting started..
+2026-12-20 23:59:14,701 - INFO - company cash flow statement data collecting started....
+2026-12-20 23:59:14,923 - INFO - company ohlcv data collecting started...
+2026-12-20 23:59:15,288 - INFO - Company Info Validator initialized:MSFT
+2026-12-20 23:59:15,288 - INFO - Income Statement Validator initialized for MSFT
+2026-12-20 23:59:15,288 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-20 23:59:15,288 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-20 23:59:15,288 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-20 23:59:15,288 - INFO - Validation Manager initialized for MSFT
+2026-12-20 23:59:15,288 - INFO - Starting all validations for MSFT
+2026-12-20 23:59:15,288 - INFO - income statement empty data checking started..
+2026-12-20 23:59:15,288 - INFO - starting data validation
+2026-12-20 23:59:15,288 - INFO - data is available
+2026-12-20 23:59:15,288 - INFO - income statement data missing value checking started...
+2026-12-20 23:59:15,288 - INFO - data missing values checking started..
+2026-12-20 23:59:15,290 - INFO - missing values are not found
+2026-12-20 23:59:15,290 - INFO - income statement data duplicate index checking started..
+2026-12-20 23:59:15,290 - INFO - duplicate index checking started..
+2026-12-20 23:59:15,307 - WARNING - duplicates values are detected:13
+2026-12-20 23:59:15,307 - INFO - income statement data duplicate columns checking started..
+2026-12-20 23:59:15,307 - INFO - duplicate columns checking started..
+2026-12-20 23:59:15,310 - WARNING - duplicate columns detected:13
+2026-12-20 23:59:15,310 - INFO - Income statement validation completed
+2026-12-20 23:59:15,310 - INFO - Balance Sheet empty data checking started..
+2026-12-20 23:59:15,310 - INFO - starting data validation
+2026-12-20 23:59:15,310 - INFO - data is available
+2026-12-20 23:59:15,310 - INFO - Balance Sheet data missing value checking started...
+2026-12-20 23:59:15,310 - INFO - data missing values checking started..
+2026-12-20 23:59:15,310 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-20 23:59:15,312 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-20 23:59:15,312 - INFO - duplicate index checking started..
+2026-12-20 23:59:15,314 - WARNING - duplicates values are detected:12
+2026-12-20 23:59:15,314 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-20 23:59:15,314 - INFO - duplicate columns checking started..
+2026-12-20 23:59:15,316 - WARNING - duplicate columns detected:12
+2026-12-20 23:59:15,316 - INFO - Balance sheet validation completed
+2026-12-20 23:59:15,316 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-20 23:59:15,316 - INFO - starting data validation
+2026-12-20 23:59:15,316 - INFO - data is available
+2026-12-20 23:59:15,316 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-20 23:59:15,316 - INFO - data missing values checking started..
+2026-12-20 23:59:15,316 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-20 23:59:15,319 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-20 23:59:15,319 - INFO - duplicate index checking started..
+2026-12-20 23:59:15,320 - WARNING - duplicates values are detected:18
+2026-12-20 23:59:15,320 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-20 23:59:15,320 - INFO - duplicate columns checking started..
+2026-12-20 23:59:15,322 - WARNING - duplicate columns detected:18
+2026-12-20 23:59:15,322 - INFO - Cash flow statement validation completed
+2026-12-20 23:59:15,322 - INFO - OHLCV empty data checking started..
+2026-12-20 23:59:15,322 - INFO - starting data validation
+2026-12-20 23:59:15,322 - INFO - data is available
+2026-12-20 23:59:15,322 - INFO - OHLCV data missing value checking started...
+2026-12-20 23:59:15,322 - INFO - data missing values checking started..
+2026-12-20 23:59:15,324 - INFO - missing values are not found
+2026-12-20 23:59:15,324 - INFO - OHLCV data duplicate index checking started..
+2026-12-20 23:59:15,324 - INFO - duplicate index checking started..
+2026-12-20 23:59:15,327 - INFO - no duplicate values found
+2026-12-20 23:59:15,327 - INFO - OHLCV data duplicate columns checking started..
+2026-12-20 23:59:15,327 - INFO - duplicate columns checking started..
+2026-12-20 23:59:15,330 - INFO - no duplicate columns are found
+2026-12-20 23:59:15,330 - INFO - All validations completed for MSFT
+2026-12-20 23:59:15,330 - ERROR - Data validation failed. Database insertion skipped.
+2026-12-21 00:09:56,350 - INFO - Collector initialized: MSFT
+2026-12-21 00:09:56,351 - INFO - Collector initialized: MSFT
+2026-12-21 00:09:56,351 - INFO - company info collecting started..
+2026-12-21 00:09:57,074 - INFO - company info collected successfully
+2026-12-21 00:09:57,075 - INFO - company income statement collecting started...
+2026-12-21 00:09:57,307 - INFO - company balance sheet data collecting started..
+2026-12-21 00:09:57,595 - INFO - company cash flow statement data collecting started....
+2026-12-21 00:09:57,807 - INFO - company ohlcv data collecting started...
+2026-12-21 00:09:58,216 - INFO - Company Info Validator initialized:MSFT
+2026-12-21 00:09:58,216 - INFO - Income Statement Validator initialized for MSFT
+2026-12-21 00:09:58,216 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-21 00:09:58,219 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-21 00:09:58,219 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-21 00:09:58,219 - INFO - Validation Manager initialized for MSFT
+2026-12-21 00:09:58,219 - INFO - Starting all validations for MSFT
+2026-12-21 00:09:58,219 - INFO - income statement empty data checking started..
+2026-12-21 00:09:58,219 - INFO - starting data validation
+2026-12-21 00:09:58,219 - INFO - data is available
+2026-12-21 00:09:58,219 - INFO - income empty check:[]
+2026-12-21 00:09:58,219 - INFO - income statement data missing value checking started...
+2026-12-21 00:09:58,219 - INFO - data missing values checking started..
+2026-12-21 00:09:58,219 - INFO - missing values are not found
+2026-12-21 00:09:58,219 - INFO - income missing value checking:Series([], dtype: int64)
+2026-12-21 00:09:58,219 - INFO - income statement data duplicate index checking started..
+2026-12-21 00:09:58,219 - INFO - duplicate index checking started..
+2026-12-21 00:09:58,224 - WARNING - duplicates values are detected:13
+2026-12-21 00:09:58,226 - INFO - Income duplicate index: False
+2026-12-21 00:09:58,226 - INFO - income statement data duplicate columns checking started..
+2026-12-21 00:09:58,226 - INFO - duplicate columns checking started..
+2026-12-21 00:09:58,226 - WARNING - duplicate columns detected:13
+2026-12-21 00:09:58,226 - INFO - Income duplicate columns: False
+2026-12-21 00:09:58,226 - INFO - Income statement validation completed
+2026-12-21 00:09:58,226 - INFO - Balance Sheet empty data checking started..
+2026-12-21 00:09:58,226 - INFO - starting data validation
+2026-12-21 00:09:58,226 - INFO - data is available
+2026-12-21 00:09:58,226 - INFO - Balance empty check: True
+2026-12-21 00:09:58,226 - INFO - Balance Sheet data missing value checking started...
+2026-12-21 00:09:58,226 - INFO - data missing values checking started..
+2026-12-21 00:09:58,226 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:09:58,226 - INFO - Balance missing check: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:09:58,226 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-21 00:09:58,226 - INFO - duplicate index checking started..
+2026-12-21 00:09:58,232 - WARNING - duplicates values are detected:12
+2026-12-21 00:09:58,232 - INFO - Balance duplicate index: False
+2026-12-21 00:09:58,232 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-21 00:09:58,232 - INFO - duplicate columns checking started..
+2026-12-21 00:09:58,232 - WARNING - duplicate columns detected:12
+2026-12-21 00:09:58,232 - INFO - Balance duplicate columns: False
+2026-12-21 00:09:58,232 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-21 00:09:58,232 - INFO - starting data validation
+2026-12-21 00:09:58,232 - INFO - data is available
+2026-12-21 00:09:58,232 - INFO - Cash flow empty check: True
+2026-12-21 00:09:58,232 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-21 00:09:58,232 - INFO - data missing values checking started..
+2026-12-21 00:09:58,232 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:09:58,232 - INFO - Cash flow missing check: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:09:58,232 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-21 00:09:58,232 - INFO - duplicate index checking started..
+2026-12-21 00:09:58,232 - WARNING - duplicates values are detected:18
+2026-12-21 00:09:58,232 - INFO - Cash flow duplicate index: False
+2026-12-21 00:09:58,232 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-21 00:09:58,232 - INFO - duplicate columns checking started..
+2026-12-21 00:09:58,232 - WARNING - duplicate columns detected:18
+2026-12-21 00:09:58,232 - INFO - Cash flow duplicate columns: False
+2026-12-21 00:09:58,232 - INFO - OHLCV empty data checking started..
+2026-12-21 00:09:58,232 - INFO - starting data validation
+2026-12-21 00:09:58,232 - INFO - data is available
+2026-12-21 00:09:58,232 - INFO - Stock empty check: True
+2026-12-21 00:09:58,232 - INFO - OHLCV data missing value checking started...
+2026-12-21 00:09:58,232 - INFO - data missing values checking started..
+2026-12-21 00:09:58,232 - INFO - missing values are not found
+2026-12-21 00:09:58,232 - INFO - Stock missing check: Series([], dtype: int64)
+2026-12-21 00:09:58,232 - INFO - OHLCV data duplicate index checking started..
+2026-12-21 00:09:58,232 - INFO - duplicate index checking started..
+2026-12-21 00:09:58,232 - INFO - no duplicate values found
+2026-12-21 00:09:58,232 - INFO - Stock duplicate index: True
+2026-12-21 00:09:58,232 - INFO - OHLCV data duplicate columns checking started..
+2026-12-21 00:09:58,232 - INFO - duplicate columns checking started..
+2026-12-21 00:09:58,232 - INFO - no duplicate columns are found
+2026-12-21 00:09:58,232 - INFO - Stock duplicate columns: True
+2026-12-21 00:09:58,232 - INFO - All validations completed for MSFT
+2026-12-21 00:09:58,232 - ERROR - Data validation failed. Database insertion skipped.
+2026-12-21 00:12:48,451 - INFO - Collector initialized: MSFT
+2026-12-21 00:12:48,451 - INFO - Collector initialized: MSFT
+2026-12-21 00:12:48,451 - INFO - company info collecting started..
+2026-12-21 00:12:48,976 - INFO - company info collected successfully
+2026-12-21 00:12:48,976 - INFO - company income statement collecting started...
+2026-12-21 00:12:49,167 - INFO - company balance sheet data collecting started..
+2026-12-21 00:12:49,367 - INFO - company cash flow statement data collecting started....
+2026-12-21 00:12:49,563 - INFO - company ohlcv data collecting started...
+2026-12-21 00:12:49,967 - INFO - Company Info Validator initialized:MSFT
+2026-12-21 00:12:49,967 - INFO - Income Statement Validator initialized for MSFT
+2026-12-21 00:12:49,967 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-21 00:12:49,967 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-21 00:12:49,967 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-21 00:12:49,967 - INFO - Validation Manager initialized for MSFT
+2026-12-21 00:12:49,967 - INFO - Starting all validations for MSFT
+2026-12-21 00:12:49,967 - INFO - income statement empty data checking started..
+2026-12-21 00:12:49,967 - INFO - starting data validation
+2026-12-21 00:12:49,967 - INFO - data is available
+2026-12-21 00:12:49,967 - INFO - income empty check:[]
+2026-12-21 00:12:49,967 - INFO - income statement data missing value checking started...
+2026-12-21 00:12:49,967 - INFO - data missing values checking started..
+2026-12-21 00:12:49,968 - INFO - missing values are not found
+2026-12-21 00:12:49,968 - INFO - income missing value checking:Series([], dtype: int64)
+2026-12-21 00:12:49,969 - INFO - income statement data duplicate index checking started..
+2026-12-21 00:12:49,969 - INFO - duplicate index checking started..
+2026-12-21 00:12:49,970 - WARNING - duplicates values are detected:13
+2026-12-21 00:12:49,971 - INFO - Income duplicate index: False
+2026-12-21 00:12:49,971 - INFO - income statement data duplicate columns checking started..
+2026-12-21 00:12:49,971 - INFO - duplicate columns checking started..
+2026-12-21 00:12:49,972 - WARNING - duplicate columns detected:13
+2026-12-21 00:12:49,972 - INFO - Income duplicate columns: False
+2026-12-21 00:12:49,972 - INFO - Income statement validation completed
+2026-12-21 00:12:49,972 - INFO - Balance Sheet empty data checking started..
+2026-12-21 00:12:49,972 - INFO - starting data validation
+2026-12-21 00:12:49,972 - INFO - data is available
+2026-12-21 00:12:49,972 - INFO - Balance empty check: True
+2026-12-21 00:12:49,972 - INFO - Balance Sheet data missing value checking started...
+2026-12-21 00:12:49,972 - INFO - data missing values checking started..
+2026-12-21 00:12:49,973 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:12:49,974 - INFO - Balance missing check: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:12:49,975 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-21 00:12:49,975 - INFO - duplicate index checking started..
+2026-12-21 00:12:49,976 - WARNING - duplicates values are detected:12
+2026-12-21 00:12:49,976 - INFO - Balance duplicate index: False
+2026-12-21 00:12:49,976 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-21 00:12:49,976 - INFO - duplicate columns checking started..
+2026-12-21 00:12:49,977 - WARNING - duplicate columns detected:12
+2026-12-21 00:12:49,977 - INFO - Balance duplicate columns: False
+2026-12-21 00:12:49,977 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-21 00:12:49,978 - INFO - starting data validation
+2026-12-21 00:12:49,978 - INFO - data is available
+2026-12-21 00:12:49,978 - INFO - Cash flow empty check: True
+2026-12-21 00:12:49,978 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-21 00:12:49,978 - INFO - data missing values checking started..
+2026-12-21 00:12:49,979 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:12:49,979 - INFO - Cash flow missing check: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:12:49,980 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-21 00:12:49,980 - INFO - duplicate index checking started..
+2026-12-21 00:12:49,981 - WARNING - duplicates values are detected:18
+2026-12-21 00:12:49,981 - INFO - Cash flow duplicate index: False
+2026-12-21 00:12:49,981 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-21 00:12:49,981 - INFO - duplicate columns checking started..
+2026-12-21 00:12:49,982 - WARNING - duplicate columns detected:18
+2026-12-21 00:12:49,982 - INFO - Cash flow duplicate columns: False
+2026-12-21 00:12:49,983 - INFO - OHLCV empty data checking started..
+2026-12-21 00:12:49,983 - INFO - starting data validation
+2026-12-21 00:12:49,983 - INFO - data is available
+2026-12-21 00:12:49,983 - INFO - Stock empty check: True
+2026-12-21 00:12:49,983 - INFO - OHLCV data missing value checking started...
+2026-12-21 00:12:49,983 - INFO - data missing values checking started..
+2026-12-21 00:12:49,983 - INFO - missing values are not found
+2026-12-21 00:12:49,984 - INFO - Stock missing check: Series([], dtype: int64)
+2026-12-21 00:12:49,984 - INFO - OHLCV data duplicate index checking started..
+2026-12-21 00:12:49,984 - INFO - duplicate index checking started..
+2026-12-21 00:12:49,985 - INFO - no duplicate values found
+2026-12-21 00:12:49,985 - INFO - Stock duplicate index: True
+2026-12-21 00:12:49,985 - INFO - OHLCV data duplicate columns checking started..
+2026-12-21 00:12:49,986 - INFO - duplicate columns checking started..
+2026-12-21 00:12:49,986 - INFO - no duplicate columns are found
+2026-12-21 00:12:49,987 - INFO - Stock duplicate columns: True
+2026-12-21 00:12:49,987 - INFO - All validations completed for MSFT
+2026-12-21 00:12:49,987 - ERROR - Data validation failed. Database insertion skipped.
+2026-12-21 00:14:21,048 - INFO - Collector initialized: MSFT
+2026-12-21 00:14:21,048 - INFO - Collector initialized: MSFT
+2026-12-21 00:14:21,048 - INFO - company info collecting started..
+2026-12-21 00:14:21,713 - INFO - company info collected successfully
+2026-12-21 00:14:21,713 - INFO - company income statement collecting started...
+2026-12-21 00:14:21,888 - INFO - company balance sheet data collecting started..
+2026-12-21 00:14:22,118 - INFO - company cash flow statement data collecting started....
+2026-12-21 00:14:22,305 - INFO - company ohlcv data collecting started...
+2026-12-21 00:14:22,525 - INFO - Company Info Validator initialized:MSFT
+2026-12-21 00:14:22,525 - INFO - Income Statement Validator initialized for MSFT
+2026-12-21 00:14:22,525 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-21 00:14:22,525 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-21 00:14:22,525 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-21 00:14:22,525 - INFO - Validation Manager initialized for MSFT
+2026-12-21 00:14:22,525 - INFO - Starting all validations for MSFT
+2026-12-21 00:14:22,525 - INFO - income statement empty data checking started..
+2026-12-21 00:14:22,525 - INFO - starting data validation
+2026-12-21 00:14:22,525 - INFO - data is available
+2026-12-21 00:14:22,525 - INFO - income empty check:[]
+2026-12-21 00:14:22,525 - INFO - income statement data missing value checking started...
+2026-12-21 00:14:22,525 - INFO - data missing values checking started..
+2026-12-21 00:14:22,525 - INFO - missing values are not found
+2026-12-21 00:14:22,525 - INFO - income missing value checking:Series([], dtype: int64)
+2026-12-21 00:14:22,525 - INFO - income statement data duplicate index checking started..
+2026-12-21 00:14:22,525 - INFO - duplicate index checking started..
+2026-12-21 00:14:22,525 - WARNING - duplicates values are detected:13
+2026-12-21 00:14:22,525 - INFO - Income duplicate index: False
+2026-12-21 00:14:22,525 - INFO - income statement data duplicate columns checking started..
+2026-12-21 00:14:22,525 - INFO - duplicate columns checking started..
+2026-12-21 00:14:22,525 - WARNING - duplicate columns detected:13
+2026-12-21 00:14:22,525 - INFO - Income duplicate columns: False
+2026-12-21 00:14:22,525 - INFO - Income statement validation completed
+2026-12-21 00:14:22,525 - INFO - Balance Sheet empty data checking started..
+2026-12-21 00:14:22,525 - INFO - starting data validation
+2026-12-21 00:14:22,525 - INFO - data is available
+2026-12-21 00:14:22,525 - INFO - Balance empty check: True
+2026-12-21 00:14:22,525 - INFO - Balance Sheet data missing value checking started...
+2026-12-21 00:14:22,525 - INFO - data missing values checking started..
+2026-12-21 00:14:22,525 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:14:22,525 - INFO - Balance missing check: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:14:22,525 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-21 00:14:22,525 - INFO - duplicate index checking started..
+2026-12-21 00:14:22,525 - WARNING - duplicates values are detected:12
+2026-12-21 00:14:22,525 - INFO - Balance duplicate index: False
+2026-12-21 00:14:22,525 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-21 00:14:22,525 - INFO - duplicate columns checking started..
+2026-12-21 00:14:22,525 - WARNING - duplicate columns detected:12
+2026-12-21 00:14:22,525 - INFO - Balance duplicate columns: False
+2026-12-21 00:14:22,525 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-21 00:14:22,525 - INFO - starting data validation
+2026-12-21 00:14:22,525 - INFO - data is available
+2026-12-21 00:14:22,541 - INFO - Cash flow empty check: True
+2026-12-21 00:14:22,541 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-21 00:14:22,541 - INFO - data missing values checking started..
+2026-12-21 00:14:22,541 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:14:22,541 - INFO - Cash flow missing check: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:14:22,543 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-21 00:14:22,543 - INFO - duplicate index checking started..
+2026-12-21 00:14:22,543 - WARNING - duplicates values are detected:18
+2026-12-21 00:14:22,543 - INFO - Cash flow duplicate index: False
+2026-12-21 00:14:22,543 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-21 00:14:22,544 - INFO - duplicate columns checking started..
+2026-12-21 00:14:22,544 - WARNING - duplicate columns detected:18
+2026-12-21 00:14:22,544 - INFO - Cash flow duplicate columns: False
+2026-12-21 00:14:22,544 - INFO - OHLCV empty data checking started..
+2026-12-21 00:14:22,544 - INFO - starting data validation
+2026-12-21 00:14:22,544 - INFO - data is available
+2026-12-21 00:14:22,544 - INFO - Stock empty check: True
+2026-12-21 00:14:22,544 - INFO - OHLCV data missing value checking started...
+2026-12-21 00:14:22,544 - INFO - data missing values checking started..
+2026-12-21 00:14:22,544 - INFO - missing values are not found
+2026-12-21 00:14:22,544 - INFO - Stock missing check: Series([], dtype: int64)
+2026-12-21 00:14:22,544 - INFO - OHLCV data duplicate index checking started..
+2026-12-21 00:14:22,544 - INFO - duplicate index checking started..
+2026-12-21 00:14:22,546 - INFO - no duplicate values found
+2026-12-21 00:14:22,546 - INFO - Stock duplicate index: True
+2026-12-21 00:14:22,546 - INFO - OHLCV data duplicate columns checking started..
+2026-12-21 00:14:22,546 - INFO - duplicate columns checking started..
+2026-12-21 00:14:22,546 - INFO - no duplicate columns are found
+2026-12-21 00:14:22,546 - INFO - Stock duplicate columns: True
+2026-12-21 00:14:22,546 - INFO - All validations completed for MSFT
+2026-12-21 00:14:22,546 - ERROR - All data validation failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\data_validation\validator.py", line 138, in validate_all
+    is_valid = all(results)
+               ^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\pandas\core\generic.py", line 1445, in __bool__
+    raise ValueError(
+ValueError: The truth value of a Series is ambiguous. Use a.empty, a.item(), a.any() or a.all().
+2026-12-21 00:14:22,551 - ERROR - Data validation failed. Database insertion skipped.
+2026-12-21 00:18:27,688 - INFO - Collector initialized: MSFT
+2026-12-21 00:18:27,688 - INFO - Collector initialized: MSFT
+2026-12-21 00:18:27,688 - INFO - company info collecting started..
+2026-12-21 00:18:28,289 - INFO - company info collected successfully
+2026-12-21 00:18:28,290 - INFO - company income statement collecting started...
+2026-12-21 00:18:28,489 - INFO - company balance sheet data collecting started..
+2026-12-21 00:18:28,704 - INFO - company cash flow statement data collecting started....
+2026-12-21 00:18:28,919 - INFO - company ohlcv data collecting started...
+2026-12-21 00:18:29,157 - INFO - Company Info Validator initialized:MSFT
+2026-12-21 00:18:29,157 - INFO - Income Statement Validator initialized for MSFT
+2026-12-21 00:18:29,157 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-21 00:18:29,157 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-21 00:18:29,157 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-21 00:18:29,157 - INFO - Validation Manager initialized for MSFT
+2026-12-21 00:18:29,157 - INFO - Starting all validations for MSFT
+2026-12-21 00:18:29,157 - INFO - income statement empty data checking started..
+2026-12-21 00:18:29,157 - INFO - starting data validation
+2026-12-21 00:18:29,157 - INFO - data is available
+2026-12-21 00:18:29,157 - INFO - income empty check:[]
+2026-12-21 00:18:29,157 - INFO - income statement data missing value checking started...
+2026-12-21 00:18:29,157 - INFO - data missing values checking started..
+2026-12-21 00:18:29,157 - INFO - missing values are not found
+2026-12-21 00:18:29,157 - INFO - income missing value checking:True
+2026-12-21 00:18:29,157 - INFO - income statement data duplicate index checking started..
+2026-12-21 00:18:29,157 - INFO - duplicate index checking started..
+2026-12-21 00:18:29,157 - WARNING - duplicates values are detected:13
+2026-12-21 00:18:29,157 - INFO - Income duplicate index: False
+2026-12-21 00:18:29,157 - INFO - income statement data duplicate columns checking started..
+2026-12-21 00:18:29,157 - INFO - duplicate columns checking started..
+2026-12-21 00:18:29,157 - WARNING - duplicate columns detected:13
+2026-12-21 00:18:29,157 - INFO - Income duplicate columns: False
+2026-12-21 00:18:29,157 - INFO - Income statement validation completed
+2026-12-21 00:18:29,157 - INFO - Balance Sheet empty data checking started..
+2026-12-21 00:18:29,157 - INFO - starting data validation
+2026-12-21 00:18:29,157 - INFO - data is available
+2026-12-21 00:18:29,157 - INFO - Balance empty check: True
+2026-12-21 00:18:29,157 - INFO - Balance Sheet data missing value checking started...
+2026-12-21 00:18:29,157 - INFO - data missing values checking started..
+2026-12-21 00:18:29,157 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:18:29,171 - INFO - Balance missing check: False
+2026-12-21 00:18:29,171 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-21 00:18:29,171 - INFO - duplicate index checking started..
+2026-12-21 00:18:29,172 - WARNING - duplicates values are detected:12
+2026-12-21 00:18:29,172 - INFO - Balance duplicate index: False
+2026-12-21 00:18:29,172 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-21 00:18:29,172 - INFO - duplicate columns checking started..
+2026-12-21 00:18:29,173 - WARNING - duplicate columns detected:12
+2026-12-21 00:18:29,173 - INFO - Balance duplicate columns: False
+2026-12-21 00:18:29,173 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-21 00:18:29,173 - INFO - starting data validation
+2026-12-21 00:18:29,173 - INFO - data is available
+2026-12-21 00:18:29,173 - INFO - Cash flow empty check: True
+2026-12-21 00:18:29,173 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-21 00:18:29,173 - INFO - data missing values checking started..
+2026-12-21 00:18:29,174 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:18:29,174 - INFO - Cash flow missing check: False
+2026-12-21 00:18:29,174 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-21 00:18:29,174 - INFO - duplicate index checking started..
+2026-12-21 00:18:29,176 - WARNING - duplicates values are detected:18
+2026-12-21 00:18:29,176 - INFO - Cash flow duplicate index: False
+2026-12-21 00:18:29,176 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-21 00:18:29,176 - INFO - duplicate columns checking started..
+2026-12-21 00:18:29,178 - WARNING - duplicate columns detected:18
+2026-12-21 00:18:29,178 - INFO - Cash flow duplicate columns: False
+2026-12-21 00:18:29,178 - INFO - OHLCV empty data checking started..
+2026-12-21 00:18:29,178 - INFO - starting data validation
+2026-12-21 00:18:29,178 - INFO - data is available
+2026-12-21 00:18:29,178 - INFO - Stock empty check: True
+2026-12-21 00:18:29,178 - INFO - OHLCV data missing value checking started...
+2026-12-21 00:18:29,178 - INFO - data missing values checking started..
+2026-12-21 00:18:29,179 - INFO - missing values are not found
+2026-12-21 00:18:29,179 - INFO - Stock missing check: True
+2026-12-21 00:18:29,179 - INFO - OHLCV data duplicate index checking started..
+2026-12-21 00:18:29,179 - INFO - duplicate index checking started..
+2026-12-21 00:18:29,180 - INFO - no duplicate values found
+2026-12-21 00:18:29,180 - INFO - Stock duplicate index: True
+2026-12-21 00:18:29,180 - INFO - OHLCV data duplicate columns checking started..
+2026-12-21 00:18:29,180 - INFO - duplicate columns checking started..
+2026-12-21 00:18:29,182 - INFO - no duplicate columns are found
+2026-12-21 00:18:29,182 - INFO - Stock duplicate columns: True
+2026-12-21 00:18:29,182 - INFO - All validations completed for MSFT
+2026-12-21 00:18:29,182 - INFO - All validation results: [True, True, False, False, True, False, False, False, True, False, False, False, True, True, True, True]
+2026-12-21 00:18:29,182 - INFO - Final validation result: False
+2026-12-21 00:18:29,182 - ERROR - Data validation failed. Database insertion skipped.
+2026-12-21 00:22:30,792 - INFO - Collector initialized: MSFT
+2026-12-21 00:22:30,793 - INFO - Collector initialized: MSFT
+2026-12-21 00:22:30,793 - INFO - company info collecting started..
+2026-12-21 00:22:31,323 - INFO - company info collected successfully
+2026-12-21 00:22:31,323 - INFO - company income statement collecting started...
+2026-12-21 00:22:31,552 - INFO - company balance sheet data collecting started..
+2026-12-21 00:22:31,891 - INFO - company cash flow statement data collecting started....
+2026-12-21 00:22:32,104 - INFO - company ohlcv data collecting started...
+2026-12-21 00:22:32,377 - INFO - Company Info Validator initialized:MSFT
+2026-12-21 00:22:32,377 - INFO - Income Statement Validator initialized for MSFT
+2026-12-21 00:22:32,377 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-21 00:22:32,377 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-21 00:22:32,377 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-21 00:22:32,377 - INFO - Validation Manager initialized for MSFT
+2026-12-21 00:22:32,377 - INFO - Starting all validations for MSFT
+2026-12-21 00:22:32,377 - INFO - income statement empty data checking started..
+2026-12-21 00:22:32,377 - INFO - starting data validation
+2026-12-21 00:22:32,377 - INFO - data is available
+2026-12-21 00:22:32,377 - INFO - income empty check:[]
+2026-12-21 00:22:32,377 - INFO - income statement data missing value checking started...
+2026-12-21 00:22:32,377 - INFO - data missing values checking started..
+2026-12-21 00:22:32,377 - INFO - missing values are not found
+2026-12-21 00:22:32,377 - INFO - income missing value checking:True
+2026-12-21 00:22:32,377 - INFO - income statement data duplicate index checking started..
+2026-12-21 00:22:32,377 - INFO - duplicate index checking started..
+2026-12-21 00:22:32,377 - INFO - no duplicate values found
+2026-12-21 00:22:32,377 - INFO - Income duplicate index: True
+2026-12-21 00:22:32,377 - INFO - income statement data duplicate columns checking started..
+2026-12-21 00:22:32,377 - INFO - duplicate columns checking started..
+2026-12-21 00:22:32,377 - INFO - no duplicate columns are found
+2026-12-21 00:22:32,377 - INFO - Income duplicate columns: True
+2026-12-21 00:22:32,377 - INFO - Income statement validation completed
+2026-12-21 00:22:32,377 - INFO - Balance Sheet empty data checking started..
+2026-12-21 00:22:32,377 - INFO - starting data validation
+2026-12-21 00:22:32,377 - INFO - data is available
+2026-12-21 00:22:32,377 - INFO - Balance empty check: True
+2026-12-21 00:22:32,377 - INFO - Balance Sheet data missing value checking started...
+2026-12-21 00:22:32,377 - INFO - data missing values checking started..
+2026-12-21 00:22:32,377 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:22:32,394 - INFO - Balance missing check: False
+2026-12-21 00:22:32,394 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-21 00:22:32,394 - INFO - duplicate index checking started..
+2026-12-21 00:22:32,395 - INFO - no duplicate values found
+2026-12-21 00:22:32,395 - INFO - Balance duplicate index: True
+2026-12-21 00:22:32,395 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-21 00:22:32,395 - INFO - duplicate columns checking started..
+2026-12-21 00:22:32,395 - INFO - no duplicate columns are found
+2026-12-21 00:22:32,395 - INFO - Balance duplicate columns: True
+2026-12-21 00:22:32,395 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-21 00:22:32,395 - INFO - starting data validation
+2026-12-21 00:22:32,395 - INFO - data is available
+2026-12-21 00:22:32,395 - INFO - Cash flow empty check: True
+2026-12-21 00:22:32,395 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-21 00:22:32,395 - INFO - data missing values checking started..
+2026-12-21 00:22:32,396 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:22:32,396 - INFO - Cash flow missing check: False
+2026-12-21 00:22:32,396 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-21 00:22:32,396 - INFO - duplicate index checking started..
+2026-12-21 00:22:32,396 - INFO - no duplicate values found
+2026-12-21 00:22:32,396 - INFO - Cash flow duplicate index: True
+2026-12-21 00:22:32,396 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-21 00:22:32,396 - INFO - duplicate columns checking started..
+2026-12-21 00:22:32,396 - INFO - no duplicate columns are found
+2026-12-21 00:22:32,397 - INFO - Cash flow duplicate columns: True
+2026-12-21 00:22:32,397 - INFO - OHLCV empty data checking started..
+2026-12-21 00:22:32,397 - INFO - starting data validation
+2026-12-21 00:22:32,397 - INFO - data is available
+2026-12-21 00:22:32,397 - INFO - Stock empty check: True
+2026-12-21 00:22:32,397 - INFO - OHLCV data missing value checking started...
+2026-12-21 00:22:32,397 - INFO - data missing values checking started..
+2026-12-21 00:22:32,397 - INFO - missing values are not found
+2026-12-21 00:22:32,397 - INFO - Stock missing check: True
+2026-12-21 00:22:32,397 - INFO - OHLCV data duplicate index checking started..
+2026-12-21 00:22:32,397 - INFO - duplicate index checking started..
+2026-12-21 00:22:32,398 - INFO - no duplicate values found
+2026-12-21 00:22:32,398 - INFO - Stock duplicate index: True
+2026-12-21 00:22:32,398 - INFO - OHLCV data duplicate columns checking started..
+2026-12-21 00:22:32,398 - INFO - duplicate columns checking started..
+2026-12-21 00:22:32,398 - INFO - no duplicate columns are found
+2026-12-21 00:22:32,398 - INFO - Stock duplicate columns: True
+2026-12-21 00:22:32,398 - INFO - All validations completed for MSFT
+2026-12-21 00:22:32,398 - INFO - All validation results: [True, True, True, True, True, False, True, True, True, False, True, True, True, True, True, True]
+2026-12-21 00:22:32,398 - INFO - Final validation result: False
+2026-12-21 00:22:32,398 - ERROR - Data validation failed. Database insertion skipped.
+2026-12-21 00:24:15,726 - INFO - Collector initialized: MSFT
+2026-12-21 00:24:15,726 - INFO - Collector initialized: MSFT
+2026-12-21 00:24:15,728 - INFO - company info collecting started..
+2026-12-21 00:24:16,254 - INFO - company info collected successfully
+2026-12-21 00:24:16,254 - INFO - company income statement collecting started...
+2026-12-21 00:24:16,443 - INFO - company balance sheet data collecting started..
+2026-12-21 00:24:16,681 - INFO - company cash flow statement data collecting started....
+2026-12-21 00:24:16,902 - INFO - company ohlcv data collecting started...
+2026-12-21 00:24:17,333 - INFO - Company Info Validator initialized:MSFT
+2026-12-21 00:24:17,333 - INFO - Income Statement Validator initialized for MSFT
+2026-12-21 00:24:17,333 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-21 00:24:17,333 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-21 00:24:17,333 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-21 00:24:17,333 - INFO - Validation Manager initialized for MSFT
+2026-12-21 00:24:17,333 - INFO - Starting all validations for MSFT
+2026-12-21 00:24:17,333 - INFO - income statement empty data checking started..
+2026-12-21 00:24:17,333 - INFO - starting data validation
+2026-12-21 00:24:17,333 - INFO - data is available
+2026-12-21 00:24:17,333 - INFO - income empty check:[]
+2026-12-21 00:24:17,333 - INFO - income statement data missing value checking started...
+2026-12-21 00:24:17,333 - INFO - data missing values checking started..
+2026-12-21 00:24:17,333 - INFO - missing values are not found
+2026-12-21 00:24:17,333 - INFO - income missing value checking:True
+2026-12-21 00:24:17,333 - INFO - income statement data duplicate index checking started..
+2026-12-21 00:24:17,333 - INFO - duplicate index checking started..
+2026-12-21 00:24:17,333 - INFO - no duplicate values found
+2026-12-21 00:24:17,335 - INFO - Income duplicate index: True
+2026-12-21 00:24:17,335 - INFO - income statement data duplicate columns checking started..
+2026-12-21 00:24:17,335 - INFO - duplicate columns checking started..
+2026-12-21 00:24:17,335 - INFO - no duplicate columns are found
+2026-12-21 00:24:17,335 - INFO - Income duplicate columns: True
+2026-12-21 00:24:17,335 - INFO - Income statement validation completed
+2026-12-21 00:24:17,335 - INFO - Balance Sheet empty data checking started..
+2026-12-21 00:24:17,335 - INFO - starting data validation
+2026-12-21 00:24:17,335 - INFO - data is available
+2026-12-21 00:24:17,335 - INFO - Balance empty check: True
+2026-12-21 00:24:17,335 - INFO - Balance Sheet data missing value checking started...
+2026-12-21 00:24:17,335 - INFO - data missing values checking started..
+2026-12-21 00:24:17,335 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:24:17,348 - INFO - Balance missing check: False
+2026-12-21 00:24:17,348 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-21 00:24:17,348 - INFO - duplicate index checking started..
+2026-12-21 00:24:17,348 - INFO - no duplicate values found
+2026-12-21 00:24:17,348 - INFO - Balance duplicate index: True
+2026-12-21 00:24:17,348 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-21 00:24:17,348 - INFO - duplicate columns checking started..
+2026-12-21 00:24:17,350 - INFO - no duplicate columns are found
+2026-12-21 00:24:17,350 - INFO - Balance duplicate columns: True
+2026-12-21 00:24:17,350 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-21 00:24:17,350 - INFO - starting data validation
+2026-12-21 00:24:17,350 - INFO - data is available
+2026-12-21 00:24:17,350 - INFO - Cash flow empty check: True
+2026-12-21 00:24:17,350 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-21 00:24:17,350 - INFO - data missing values checking started..
+2026-12-21 00:24:17,351 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:24:17,353 - INFO - Cash flow missing check: False
+2026-12-21 00:24:17,353 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-21 00:24:17,353 - INFO - duplicate index checking started..
+2026-12-21 00:24:17,353 - INFO - no duplicate values found
+2026-12-21 00:24:17,353 - INFO - Cash flow duplicate index: True
+2026-12-21 00:24:17,353 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-21 00:24:17,353 - INFO - duplicate columns checking started..
+2026-12-21 00:24:17,353 - INFO - no duplicate columns are found
+2026-12-21 00:24:17,353 - INFO - Cash flow duplicate columns: True
+2026-12-21 00:24:17,353 - INFO - OHLCV empty data checking started..
+2026-12-21 00:24:17,354 - INFO - starting data validation
+2026-12-21 00:24:17,354 - INFO - data is available
+2026-12-21 00:24:17,354 - INFO - Stock empty check: True
+2026-12-21 00:24:17,354 - INFO - OHLCV data missing value checking started...
+2026-12-21 00:24:17,354 - INFO - data missing values checking started..
+2026-12-21 00:24:17,355 - INFO - missing values are not found
+2026-12-21 00:24:17,355 - INFO - Stock missing check: True
+2026-12-21 00:24:17,355 - INFO - OHLCV data duplicate index checking started..
+2026-12-21 00:24:17,355 - INFO - duplicate index checking started..
+2026-12-21 00:24:17,355 - INFO - no duplicate values found
+2026-12-21 00:24:17,355 - INFO - Stock duplicate index: True
+2026-12-21 00:24:17,357 - INFO - OHLCV data duplicate columns checking started..
+2026-12-21 00:24:17,357 - INFO - duplicate columns checking started..
+2026-12-21 00:24:17,357 - INFO - no duplicate columns are found
+2026-12-21 00:24:17,357 - INFO - Stock duplicate columns: True
+2026-12-21 00:24:17,357 - INFO - All validations completed for MSFT
+2026-12-21 00:24:17,357 - INFO - All validation results: [True, True, True, True, True, False, True, True, True, False, True, True, True, True, True, True]
+2026-12-21 00:24:17,357 - INFO - Final validation result: False
+2026-12-21 00:24:17,357 - ERROR - Data validation failed. Database insertion skipped.
+2026-12-21 00:24:22,341 - INFO - Collector initialized: MSFT
+2026-12-21 00:24:22,341 - INFO - Collector initialized: MSFT
+2026-12-21 00:24:22,341 - INFO - company info collecting started..
+2026-12-21 00:24:22,914 - INFO - company info collected successfully
+2026-12-21 00:24:22,914 - INFO - company income statement collecting started...
+2026-12-21 00:24:23,129 - INFO - company balance sheet data collecting started..
+2026-12-21 00:24:23,397 - INFO - company cash flow statement data collecting started....
+2026-12-21 00:24:23,678 - INFO - company ohlcv data collecting started...
+2026-12-21 00:24:24,153 - INFO - Company Info Validator initialized:MSFT
+2026-12-21 00:24:24,153 - INFO - Income Statement Validator initialized for MSFT
+2026-12-21 00:24:24,153 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-21 00:24:24,153 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-21 00:24:24,153 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-21 00:24:24,153 - INFO - Validation Manager initialized for MSFT
+2026-12-21 00:24:24,153 - INFO - Starting all validations for MSFT
+2026-12-21 00:24:24,153 - INFO - income statement empty data checking started..
+2026-12-21 00:24:24,153 - INFO - starting data validation
+2026-12-21 00:24:24,153 - INFO - data is available
+2026-12-21 00:24:24,153 - INFO - income empty check:[]
+2026-12-21 00:24:24,153 - INFO - income statement data missing value checking started...
+2026-12-21 00:24:24,154 - INFO - data missing values checking started..
+2026-12-21 00:24:24,155 - INFO - missing values are not found
+2026-12-21 00:24:24,155 - INFO - income missing value checking:True
+2026-12-21 00:24:24,155 - INFO - income statement data duplicate index checking started..
+2026-12-21 00:24:24,155 - INFO - duplicate index checking started..
+2026-12-21 00:24:24,156 - INFO - no duplicate values found
+2026-12-21 00:24:24,156 - INFO - Income duplicate index: True
+2026-12-21 00:24:24,156 - INFO - income statement data duplicate columns checking started..
+2026-12-21 00:24:24,156 - INFO - duplicate columns checking started..
+2026-12-21 00:24:24,156 - INFO - no duplicate columns are found
+2026-12-21 00:24:24,156 - INFO - Income duplicate columns: True
+2026-12-21 00:24:24,156 - INFO - Income statement validation completed
+2026-12-21 00:24:24,156 - INFO - Balance Sheet empty data checking started..
+2026-12-21 00:24:24,156 - INFO - starting data validation
+2026-12-21 00:24:24,156 - INFO - data is available
+2026-12-21 00:24:24,156 - INFO - Balance empty check: True
+2026-12-21 00:24:24,156 - INFO - Balance Sheet data missing value checking started...
+2026-12-21 00:24:24,156 - INFO - data missing values checking started..
+2026-12-21 00:24:24,158 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:24:24,159 - INFO - Balance missing check: False
+2026-12-21 00:24:24,159 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-21 00:24:24,159 - INFO - duplicate index checking started..
+2026-12-21 00:24:24,159 - INFO - no duplicate values found
+2026-12-21 00:24:24,159 - INFO - Balance duplicate index: True
+2026-12-21 00:24:24,160 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-21 00:24:24,160 - INFO - duplicate columns checking started..
+2026-12-21 00:24:24,160 - INFO - no duplicate columns are found
+2026-12-21 00:24:24,160 - INFO - Balance duplicate columns: True
+2026-12-21 00:24:24,160 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-21 00:24:24,160 - INFO - starting data validation
+2026-12-21 00:24:24,160 - INFO - data is available
+2026-12-21 00:24:24,160 - INFO - Cash flow empty check: True
+2026-12-21 00:24:24,160 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-21 00:24:24,160 - INFO - data missing values checking started..
+2026-12-21 00:24:24,162 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:24:24,162 - INFO - Cash flow missing check: False
+2026-12-21 00:24:24,162 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-21 00:24:24,162 - INFO - duplicate index checking started..
+2026-12-21 00:24:24,162 - INFO - no duplicate values found
+2026-12-21 00:24:24,162 - INFO - Cash flow duplicate index: True
+2026-12-21 00:24:24,162 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-21 00:24:24,162 - INFO - duplicate columns checking started..
+2026-12-21 00:24:24,162 - INFO - no duplicate columns are found
+2026-12-21 00:24:24,162 - INFO - Cash flow duplicate columns: True
+2026-12-21 00:24:24,162 - INFO - OHLCV empty data checking started..
+2026-12-21 00:24:24,162 - INFO - starting data validation
+2026-12-21 00:24:24,162 - INFO - data is available
+2026-12-21 00:24:24,162 - INFO - Stock empty check: True
+2026-12-21 00:24:24,162 - INFO - OHLCV data missing value checking started...
+2026-12-21 00:24:24,162 - INFO - data missing values checking started..
+2026-12-21 00:24:24,166 - INFO - missing values are not found
+2026-12-21 00:24:24,166 - INFO - Stock missing check: True
+2026-12-21 00:24:24,166 - INFO - OHLCV data duplicate index checking started..
+2026-12-21 00:24:24,166 - INFO - duplicate index checking started..
+2026-12-21 00:24:24,166 - INFO - no duplicate values found
+2026-12-21 00:24:24,166 - INFO - Stock duplicate index: True
+2026-12-21 00:24:24,166 - INFO - OHLCV data duplicate columns checking started..
+2026-12-21 00:24:24,166 - INFO - duplicate columns checking started..
+2026-12-21 00:24:24,166 - INFO - no duplicate columns are found
+2026-12-21 00:24:24,166 - INFO - Stock duplicate columns: True
+2026-12-21 00:24:24,166 - INFO - All validations completed for MSFT
+2026-12-21 00:24:24,166 - INFO - All validation results: [True, True, True, True, True, False, True, True, True, False, True, True, True, True, True, True]
+2026-12-21 00:24:24,166 - INFO - Final validation result: False
+2026-12-21 00:24:24,166 - ERROR - Data validation failed. Database insertion skipped.
+2026-12-21 00:50:06,648 - INFO - Collector initialized: MSFT
+2026-12-21 00:50:06,650 - INFO - Collector initialized: MSFT
+2026-12-21 00:50:06,650 - INFO - company info collecting started..
+2026-12-21 00:50:07,232 - INFO - company info collected successfully
+2026-12-21 00:50:07,232 - INFO - company income statement collecting started...
+2026-12-21 00:50:07,475 - INFO - company balance sheet data collecting started..
+2026-12-21 00:50:07,719 - INFO - company cash flow statement data collecting started....
+2026-12-21 00:50:07,917 - INFO - company ohlcv data collecting started...
+2026-12-21 00:50:08,382 - INFO - Company Info Validator initialized:MSFT
+2026-12-21 00:50:08,382 - INFO - Income Statement Validator initialized for MSFT
+2026-12-21 00:50:08,382 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-21 00:50:08,382 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-21 00:50:08,382 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-21 00:50:08,382 - INFO - Validation Manager initialized for MSFT
+2026-12-21 00:50:08,382 - INFO - Starting all validations for MSFT
+2026-12-21 00:50:08,382 - INFO - income statement empty data checking started..
+2026-12-21 00:50:08,382 - INFO - starting data validation
+2026-12-21 00:50:08,382 - INFO - data is available
+2026-12-21 00:50:08,382 - INFO - income empty check:[]
+2026-12-21 00:50:08,382 - INFO - income statement data missing value checking started...
+2026-12-21 00:50:08,382 - INFO - data missing values checking started..
+2026-12-21 00:50:08,384 - INFO - missing values are not found
+2026-12-21 00:50:08,384 - INFO - income missing value checking:True
+2026-12-21 00:50:08,384 - INFO - income statement data duplicate index checking started..
+2026-12-21 00:50:08,384 - INFO - duplicate index checking started..
+2026-12-21 00:50:08,384 - INFO - no duplicate values found
+2026-12-21 00:50:08,384 - INFO - Income duplicate index: True
+2026-12-21 00:50:08,384 - INFO - income statement data duplicate columns checking started..
+2026-12-21 00:50:08,384 - INFO - duplicate columns checking started..
+2026-12-21 00:50:08,384 - INFO - no duplicate columns are found
+2026-12-21 00:50:08,384 - INFO - Income duplicate columns: True
+2026-12-21 00:50:08,384 - INFO - Income statement validation completed
+2026-12-21 00:50:08,384 - INFO - Balance Sheet empty data checking started..
+2026-12-21 00:50:08,384 - INFO - starting data validation
+2026-12-21 00:50:08,384 - INFO - data is available
+2026-12-21 00:50:08,384 - INFO - Balance empty check: True
+2026-12-21 00:50:08,384 - INFO - Balance Sheet data missing value checking started...
+2026-12-21 00:50:08,384 - INFO - data missing values checking started..
+2026-12-21 00:50:08,386 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:50:08,387 - INFO - Balance missing check: True
+2026-12-21 00:50:08,387 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-21 00:50:08,387 - INFO - duplicate index checking started..
+2026-12-21 00:50:08,387 - INFO - no duplicate values found
+2026-12-21 00:50:08,387 - INFO - Balance duplicate index: True
+2026-12-21 00:50:08,387 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-21 00:50:08,387 - INFO - duplicate columns checking started..
+2026-12-21 00:50:08,387 - INFO - no duplicate columns are found
+2026-12-21 00:50:08,387 - INFO - Balance duplicate columns: True
+2026-12-21 00:50:08,387 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-21 00:50:08,387 - INFO - starting data validation
+2026-12-21 00:50:08,387 - INFO - data is available
+2026-12-21 00:50:08,387 - INFO - Cash flow empty check: True
+2026-12-21 00:50:08,387 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-21 00:50:08,387 - INFO - data missing values checking started..
+2026-12-21 00:50:08,387 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:50:08,387 - INFO - Cash flow missing check: True
+2026-12-21 00:50:08,387 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-21 00:50:08,387 - INFO - duplicate index checking started..
+2026-12-21 00:50:08,387 - INFO - no duplicate values found
+2026-12-21 00:50:08,387 - INFO - Cash flow duplicate index: True
+2026-12-21 00:50:08,387 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-21 00:50:08,387 - INFO - duplicate columns checking started..
+2026-12-21 00:50:08,387 - INFO - no duplicate columns are found
+2026-12-21 00:50:08,387 - INFO - Cash flow duplicate columns: True
+2026-12-21 00:50:08,387 - INFO - OHLCV empty data checking started..
+2026-12-21 00:50:08,387 - INFO - starting data validation
+2026-12-21 00:50:08,387 - INFO - data is available
+2026-12-21 00:50:08,387 - INFO - Stock empty check: True
+2026-12-21 00:50:08,387 - INFO - OHLCV data missing value checking started...
+2026-12-21 00:50:08,387 - INFO - data missing values checking started..
+2026-12-21 00:50:08,387 - INFO - missing values are not found
+2026-12-21 00:50:08,387 - INFO - Stock missing check: True
+2026-12-21 00:50:08,387 - INFO - OHLCV data duplicate index checking started..
+2026-12-21 00:50:08,387 - INFO - duplicate index checking started..
+2026-12-21 00:50:08,387 - INFO - no duplicate values found
+2026-12-21 00:50:08,387 - INFO - Stock duplicate index: True
+2026-12-21 00:50:08,387 - INFO - OHLCV data duplicate columns checking started..
+2026-12-21 00:50:08,387 - INFO - duplicate columns checking started..
+2026-12-21 00:50:08,387 - INFO - no duplicate columns are found
+2026-12-21 00:50:08,387 - INFO - Stock duplicate columns: True
+2026-12-21 00:50:08,392 - INFO - All validations completed for MSFT
+2026-12-21 00:50:08,392 - INFO - All validation results: [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+2026-12-21 00:50:08,392 - INFO - Final validation result: True
+2026-12-21 00:50:08,392 - INFO - Data validation successful
+2026-12-21 00:50:08,479 - INFO - database engine created successfully
+2026-12-21 00:50:08,480 - INFO - Company information insertion started
+2026-12-21 00:50:08,677 - INFO - select pg_catalog.version()
+2026-12-21 00:50:08,677 - INFO - [raw sql] {}
+2026-12-21 00:50:08,682 - INFO - select current_schema()
+2026-12-21 00:50:08,682 - INFO - [raw sql] {}
+2026-12-21 00:50:08,686 - INFO - show standard_conforming_strings
+2026-12-21 00:50:08,687 - INFO - [raw sql] {}
+2026-12-21 00:50:08,689 - INFO - BEGIN (implicit)
+2026-12-21 00:50:08,698 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:50:08,698 - INFO - [generated in 0.00099s] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:50:08,710 - INFO - ROLLBACK
+2026-12-21 00:50:08,713 - ERROR - Company information insertion failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\database\database_operations.py", line 61, in insert_company_info
+    company = CompanyInfo(**company_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated __init__ for class src.models.company_info_model.CompanyInfo>", line 4, in __init__
+    return new_state._initialize_instance(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\orm\state.py", line 597, in _initialize_instance
+    with util.safe_reraise():
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\orm\state.py", line 595, in _initialize_instance
+    manager.original_init(*mixed[1:], **kwargs)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 2361, in _declarative_constructor
+    raise TypeError(
+TypeError: 'address1' is an invalid keyword argument for CompanyInfo
+2026-12-21 00:50:08,728 - INFO - Income statement insertion started
+2026-12-21 00:50:08,732 - INFO - BEGIN (implicit)
+2026-12-21 00:50:08,733 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:50:08,734 - INFO - [cached since 0.03614s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:50:08,737 - WARNING - Company does not exist
+2026-12-21 00:50:08,738 - INFO - Balance sheet insertion started
+2026-12-21 00:50:08,739 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:50:08,743 - INFO - [cached since 0.0461s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:50:08,745 - WARNING - Company does not exist
+2026-12-21 00:50:08,745 - INFO - Cash flow insertion started
+2026-12-21 00:50:08,745 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:50:08,748 - INFO - [cached since 0.05013s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:50:08,749 - WARNING - Company does not exist
+2026-12-21 00:50:08,749 - INFO - Stock data insertion started
+2026-12-21 00:50:08,751 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:50:08,751 - INFO - [cached since 0.05447s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:50:08,753 - WARNING - Company does not exist
+2026-12-21 00:50:08,753 - INFO - Database insertion process completed
+2026-12-21 00:50:08,753 - INFO - ROLLBACK
+2026-12-21 00:50:08,755 - INFO - database engine connection closed
+2026-12-21 00:50:08,755 - INFO - Database connection closed
+2026-12-21 00:53:36,870 - INFO - Collector initialized: MSFT
+2026-12-21 00:53:36,870 - INFO - Collector initialized: MSFT
+2026-12-21 00:53:36,870 - INFO - company info collecting started..
+2026-12-21 00:53:37,407 - INFO - company info collected successfully
+2026-12-21 00:53:37,407 - INFO - company income statement collecting started...
+2026-12-21 00:53:37,573 - INFO - company balance sheet data collecting started..
+2026-12-21 00:53:37,778 - INFO - company cash flow statement data collecting started....
+2026-12-21 00:53:37,952 - INFO - company ohlcv data collecting started...
+2026-12-21 00:53:38,171 - INFO - Company Info Validator initialized:MSFT
+2026-12-21 00:53:38,171 - INFO - Income Statement Validator initialized for MSFT
+2026-12-21 00:53:38,171 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-21 00:53:38,171 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-21 00:53:38,171 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-21 00:53:38,171 - INFO - Validation Manager initialized for MSFT
+2026-12-21 00:53:38,171 - INFO - Starting all validations for MSFT
+2026-12-21 00:53:38,171 - INFO - income statement empty data checking started..
+2026-12-21 00:53:38,171 - INFO - starting data validation
+2026-12-21 00:53:38,171 - INFO - data is available
+2026-12-21 00:53:38,171 - INFO - income empty check:[]
+2026-12-21 00:53:38,171 - INFO - income statement data missing value checking started...
+2026-12-21 00:53:38,171 - INFO - data missing values checking started..
+2026-12-21 00:53:38,171 - INFO - missing values are not found
+2026-12-21 00:53:38,171 - INFO - income missing value checking:True
+2026-12-21 00:53:38,171 - INFO - income statement data duplicate index checking started..
+2026-12-21 00:53:38,171 - INFO - duplicate index checking started..
+2026-12-21 00:53:38,171 - INFO - no duplicate values found
+2026-12-21 00:53:38,171 - INFO - Income duplicate index: True
+2026-12-21 00:53:38,171 - INFO - income statement data duplicate columns checking started..
+2026-12-21 00:53:38,171 - INFO - duplicate columns checking started..
+2026-12-21 00:53:38,171 - INFO - no duplicate columns are found
+2026-12-21 00:53:38,171 - INFO - Income duplicate columns: True
+2026-12-21 00:53:38,171 - INFO - Income statement validation completed
+2026-12-21 00:53:38,171 - INFO - Balance Sheet empty data checking started..
+2026-12-21 00:53:38,171 - INFO - starting data validation
+2026-12-21 00:53:38,171 - INFO - data is available
+2026-12-21 00:53:38,171 - INFO - Balance empty check: True
+2026-12-21 00:53:38,171 - INFO - Balance Sheet data missing value checking started...
+2026-12-21 00:53:38,171 - INFO - data missing values checking started..
+2026-12-21 00:53:38,171 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:53:38,171 - INFO - Balance missing check: True
+2026-12-21 00:53:38,171 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-21 00:53:38,171 - INFO - duplicate index checking started..
+2026-12-21 00:53:38,171 - INFO - no duplicate values found
+2026-12-21 00:53:38,171 - INFO - Balance duplicate index: True
+2026-12-21 00:53:38,171 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-21 00:53:38,171 - INFO - duplicate columns checking started..
+2026-12-21 00:53:38,171 - INFO - no duplicate columns are found
+2026-12-21 00:53:38,171 - INFO - Balance duplicate columns: True
+2026-12-21 00:53:38,171 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-21 00:53:38,171 - INFO - starting data validation
+2026-12-21 00:53:38,171 - INFO - data is available
+2026-12-21 00:53:38,171 - INFO - Cash flow empty check: True
+2026-12-21 00:53:38,171 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-21 00:53:38,171 - INFO - data missing values checking started..
+2026-12-21 00:53:38,171 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:53:38,171 - INFO - Cash flow missing check: True
+2026-12-21 00:53:38,171 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-21 00:53:38,171 - INFO - duplicate index checking started..
+2026-12-21 00:53:38,171 - INFO - no duplicate values found
+2026-12-21 00:53:38,171 - INFO - Cash flow duplicate index: True
+2026-12-21 00:53:38,171 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-21 00:53:38,171 - INFO - duplicate columns checking started..
+2026-12-21 00:53:38,171 - INFO - no duplicate columns are found
+2026-12-21 00:53:38,179 - INFO - Cash flow duplicate columns: True
+2026-12-21 00:53:38,179 - INFO - OHLCV empty data checking started..
+2026-12-21 00:53:38,179 - INFO - starting data validation
+2026-12-21 00:53:38,179 - INFO - data is available
+2026-12-21 00:53:38,179 - INFO - Stock empty check: True
+2026-12-21 00:53:38,179 - INFO - OHLCV data missing value checking started...
+2026-12-21 00:53:38,179 - INFO - data missing values checking started..
+2026-12-21 00:53:38,179 - INFO - missing values are not found
+2026-12-21 00:53:38,179 - INFO - Stock missing check: True
+2026-12-21 00:53:38,179 - INFO - OHLCV data duplicate index checking started..
+2026-12-21 00:53:38,179 - INFO - duplicate index checking started..
+2026-12-21 00:53:38,179 - INFO - no duplicate values found
+2026-12-21 00:53:38,179 - INFO - Stock duplicate index: True
+2026-12-21 00:53:38,179 - INFO - OHLCV data duplicate columns checking started..
+2026-12-21 00:53:38,179 - INFO - duplicate columns checking started..
+2026-12-21 00:53:38,179 - INFO - no duplicate columns are found
+2026-12-21 00:53:38,179 - INFO - Stock duplicate columns: True
+2026-12-21 00:53:38,179 - INFO - All validations completed for MSFT
+2026-12-21 00:53:38,179 - INFO - All validation results: [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+2026-12-21 00:53:38,179 - INFO - Final validation result: True
+2026-12-21 00:53:38,179 - INFO - Data validation successful
+2026-12-21 00:53:38,230 - INFO - database engine created successfully
+2026-12-21 00:53:38,230 - INFO - Company information insertion started
+2026-12-21 00:53:38,293 - INFO - select pg_catalog.version()
+2026-12-21 00:53:38,293 - INFO - [raw sql] {}
+2026-12-21 00:53:38,293 - INFO - select current_schema()
+2026-12-21 00:53:38,293 - INFO - [raw sql] {}
+2026-12-21 00:53:38,293 - INFO - show standard_conforming_strings
+2026-12-21 00:53:38,293 - INFO - [raw sql] {}
+2026-12-21 00:53:38,293 - INFO - BEGIN (implicit)
+2026-12-21 00:53:38,298 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,298 - INFO - [generated in 0.00034s] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:53:38,303 - INFO - INSERT INTO company_info (symbol, "longName", sector, industry) VALUES (%(symbol)s, %(longName)s, %(sector)s, %(industry)s) RETURNING company_info.id
+2026-12-21 00:53:38,305 - INFO - [generated in 0.00041s] {'symbol': 'MSFT', 'longName': 'Microsoft Corporation', 'sector': 'Technology', 'industry': 'Software - Infrastructure'}
+2026-12-21 00:53:38,315 - INFO - COMMIT
+2026-12-21 00:53:38,317 - INFO - Company information inserted successfully
+2026-12-21 00:53:38,317 - INFO - Income statement insertion started
+2026-12-21 00:53:38,318 - INFO - BEGIN (implicit)
+2026-12-21 00:53:38,318 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,319 - INFO - [cached since 0.02008s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:53:38,322 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,323 - INFO - [generated in 0.00042s] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 6, 30), 'param_1': 1}
+2026-12-21 00:53:38,334 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,334 - INFO - [cached since 0.01209s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2025, 6, 30), 'param_1': 1}
+2026-12-21 00:53:38,336 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,337 - INFO - [cached since 0.01435s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2024, 6, 30), 'param_1': 1}
+2026-12-21 00:53:38,338 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,338 - INFO - [cached since 0.01602s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2023, 6, 30), 'param_1': 1}
+2026-12-21 00:53:38,341 - INFO - INSERT INTO income_statements (company_id, report_date, operating_revenue, gross_profit, operating_income, net_income, cost_of_revenue) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 2), p3::NUMERIC(20, 2), p4::NUMERIC(20, 2), p5::NUMERIC(20, 2), p6:: ... 698 characters truncated ...  p6, sen_counter) ORDER BY sen_counter RETURNING income_statements.id, income_statements.id AS id__1
+2026-12-21 00:53:38,342 - INFO - [generated in 0.00014s (insertmanyvalues) 1/1 (ordered)] {'report_date__0': datetime.date(2026, 6, 30), 'net_income__0': Decimal('133749000000.0'), 'operating_income__0': Decimal('155237000000.0'), 'operating_revenue__0': Decimal('331839000000.0'), 'cost_of_revenue__0': Decimal('106374000000.0'), 'company_id__0': 2, 'gross_profit__0': Decimal('225465000000.0'), 'report_date__1': datetime.date(2025, 6, 30), 'net_income__1': Decimal('101832000000.0'), 'operating_income__1': Decimal('128528000000.0'), 'operating_revenue__1': Decimal('281724000000.0'), 'cost_of_revenue__1': Decimal('87831000000.0'), 'company_id__1': 2, 'gross_profit__1': Decimal('193893000000.0'), 'report_date__2': datetime.date(2024, 6, 30), 'net_income__2': Decimal('88136000000.0'), 'operating_income__2': Decimal('109433000000.0'), 'operating_revenue__2': Decimal('245122000000.0'), 'cost_of_revenue__2': Decimal('74114000000.0'), 'company_id__2': 2, 'gross_profit__2': Decimal('171008000000.0'), 'report_date__3': datetime.date(2023, 6, 30), 'net_income__3': Decimal('72361000000.0'), 'operating_income__3': Decimal('88523000000.0'), 'operating_revenue__3': Decimal('211915000000.0'), 'cost_of_revenue__3': Decimal('65863000000.0'), 'company_id__3': 2, 'gross_profit__3': Decimal('146052000000.0')}
+2026-12-21 00:53:38,352 - INFO - COMMIT
+2026-12-21 00:53:38,352 - INFO - 4 income statement records inserted successfully
+2026-12-21 00:53:38,352 - INFO - Balance sheet insertion started
+2026-12-21 00:53:38,355 - INFO - BEGIN (implicit)
+2026-12-21 00:53:38,355 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,356 - INFO - [cached since 0.05663s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:53:38,358 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,359 - INFO - [generated in 0.00034s] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 6, 30), 'param_1': 1}
+2026-12-21 00:53:38,363 - INFO - ROLLBACK
+2026-12-21 00:53:38,363 - ERROR - Balance sheet insertion failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\database\database_operations.py", line 245, in insert_balance_sheet
+    balance_sheet_record = BalanceSheet(**records_data)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated __init__ for class src.models.balance_sheet_model.BalanceSheet>", line 4, in __init__
+    return new_state._initialize_instance(self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\orm\state.py", line 597, in _initialize_instance
+    with util.safe_reraise():
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\orm\state.py", line 595, in _initialize_instance
+    manager.original_init(*mixed[1:], **kwargs)
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 2361, in _declarative_constructor
+    raise TypeError(
+TypeError: 'total_dept' is an invalid keyword argument for BalanceSheet
+2026-12-21 00:53:38,367 - INFO - Cash flow insertion started
+2026-12-21 00:53:38,369 - INFO - BEGIN (implicit)
+2026-12-21 00:53:38,370 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,370 - INFO - [cached since 0.07069s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:53:38,373 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,373 - INFO - [generated in 0.00036s] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 6, 30), 'param_1': 1}
+2026-12-21 00:53:38,373 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,373 - INFO - [cached since 0.004168s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2025, 6, 30), 'param_1': 1}
+2026-12-21 00:53:38,379 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,379 - INFO - [cached since 0.007619s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2024, 6, 30), 'param_1': 1}
+2026-12-21 00:53:38,382 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,382 - INFO - [cached since 0.0102s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2023, 6, 30), 'param_1': 1}
+2026-12-21 00:53:38,384 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,385 - INFO - [cached since 0.01257s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2022, 6, 30), 'param_1': 1}
+2026-12-21 00:53:38,389 - INFO - INSERT INTO cash_flows (company_id, report_date, operating_cash_flow, investing_cash_flow, financing_cash_flow, capital_expenditure) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 2), p3::NUMERIC(20, 2), p4::NUMERIC(20, 2), p5::NUMERIC(20, 2) FROM (VA ... 801 characters truncated ... 1, p2, p3, p4, p5, sen_counter) ORDER BY sen_counter RETURNING cash_flows.id, cash_flows.id AS id__1
+2026-12-21 00:53:38,389 - INFO - [generated in 0.00017s (insertmanyvalues) 1/1 (ordered)] {'report_date__0': datetime.date(2026, 6, 30), 'capital_expenditure__0': Decimal('-115948000000.0'), 'investing_cash_flow__0': Decimal('-139500000000.0'), 'operating_cash_flow__0': Decimal('182935000000.0'), 'financing_cash_flow__0': Decimal('-52546000000.0'), 'company_id__0': 2, 'report_date__1': datetime.date(2025, 6, 30), 'capital_expenditure__1': Decimal('-64551000000.0'), 'investing_cash_flow__1': Decimal('-72599000000.0'), 'operating_cash_flow__1': Decimal('136162000000.0'), 'financing_cash_flow__1': Decimal('-51699000000.0'), 'company_id__1': 2, 'report_date__2': datetime.date(2024, 6, 30), 'capital_expenditure__2': Decimal('-44477000000.0'), 'investing_cash_flow__2': Decimal('-96970000000.0'), 'operating_cash_flow__2': Decimal('118548000000.0'), 'financing_cash_flow__2': Decimal('-37757000000.0'), 'company_id__2': 2, 'report_date__3': datetime.date(2023, 6, 30), 'capital_expenditure__3': Decimal('-28107000000.0'), 'investing_cash_flow__3': Decimal('-22680000000.0'), 'operating_cash_flow__3': Decimal('87582000000.0'), 'financing_cash_flow__3': Decimal('-43935000000.0'), 'company_id__3': 2, 'report_date__4': datetime.date(2022, 6, 30), 'capital_expenditure__4': None, 'investing_cash_flow__4': None, 'operating_cash_flow__4': None, 'financing_cash_flow__4': None, 'company_id__4': 2}
+2026-12-21 00:53:38,393 - INFO - COMMIT
+2026-12-21 00:53:38,395 - INFO - 5 cash flow records inserted successfully
+2026-12-21 00:53:38,395 - INFO - Stock data insertion started
+2026-12-21 00:53:38,397 - INFO - BEGIN (implicit)
+2026-12-21 00:53:38,398 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:53:38,398 - INFO - [cached since 0.1001s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:53:38,402 - INFO - ROLLBACK
+2026-12-21 00:53:38,404 - ERROR - Stock data insertion failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\sql\base.py", line 2801, in _entity_namespace_key
+    return getattr(ns, key)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^
+AttributeError: type object 'StockPrice' has no attribute 'date'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\database\database_operations.py", line 389, in insert_stock_data
+    ).filter_by(
+      ^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2020, in filter_by
+    clauses = [
+              ^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2021, in <listcomp>
+    _entity_namespace_key(from_entity, key) == value
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\sql\base.py", line 2803, in _entity_namespace_key
+    raise exc.InvalidRequestError(
+sqlalchemy.exc.InvalidRequestError: Entity namespace for "stock_prices" has no property "date"
+2026-12-21 00:53:38,411 - INFO - Database insertion process completed
+2026-12-21 00:53:38,411 - INFO - database engine connection closed
+2026-12-21 00:53:38,413 - INFO - Database connection closed
+2026-12-21 00:59:14,649 - INFO - Collector initialized: MSFT
+2026-12-21 00:59:14,653 - INFO - Collector initialized: MSFT
+2026-12-21 00:59:14,653 - INFO - company info collecting started..
+2026-12-21 00:59:15,247 - INFO - company info collected successfully
+2026-12-21 00:59:15,247 - INFO - company income statement collecting started...
+2026-12-21 00:59:15,433 - INFO - company balance sheet data collecting started..
+2026-12-21 00:59:15,655 - INFO - company cash flow statement data collecting started....
+2026-12-21 00:59:15,848 - INFO - company ohlcv data collecting started...
+2026-12-21 00:59:16,093 - INFO - Company Info Validator initialized:MSFT
+2026-12-21 00:59:16,093 - INFO - Income Statement Validator initialized for MSFT
+2026-12-21 00:59:16,093 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-21 00:59:16,093 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-21 00:59:16,093 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-21 00:59:16,095 - INFO - Validation Manager initialized for MSFT
+2026-12-21 00:59:16,095 - INFO - Starting all validations for MSFT
+2026-12-21 00:59:16,095 - INFO - income statement empty data checking started..
+2026-12-21 00:59:16,095 - INFO - starting data validation
+2026-12-21 00:59:16,095 - INFO - data is available
+2026-12-21 00:59:16,095 - INFO - income empty check:[]
+2026-12-21 00:59:16,095 - INFO - income statement data missing value checking started...
+2026-12-21 00:59:16,095 - INFO - data missing values checking started..
+2026-12-21 00:59:16,095 - INFO - missing values are not found
+2026-12-21 00:59:16,095 - INFO - income missing value checking:True
+2026-12-21 00:59:16,095 - INFO - income statement data duplicate index checking started..
+2026-12-21 00:59:16,095 - INFO - duplicate index checking started..
+2026-12-21 00:59:16,095 - INFO - no duplicate values found
+2026-12-21 00:59:16,095 - INFO - Income duplicate index: True
+2026-12-21 00:59:16,095 - INFO - income statement data duplicate columns checking started..
+2026-12-21 00:59:16,095 - INFO - duplicate columns checking started..
+2026-12-21 00:59:16,095 - INFO - no duplicate columns are found
+2026-12-21 00:59:16,095 - INFO - Income duplicate columns: True
+2026-12-21 00:59:16,095 - INFO - Income statement validation completed
+2026-12-21 00:59:16,095 - INFO - Balance Sheet empty data checking started..
+2026-12-21 00:59:16,095 - INFO - starting data validation
+2026-12-21 00:59:16,095 - INFO - data is available
+2026-12-21 00:59:16,095 - INFO - Balance empty check: True
+2026-12-21 00:59:16,095 - INFO - Balance Sheet data missing value checking started...
+2026-12-21 00:59:16,095 - INFO - data missing values checking started..
+2026-12-21 00:59:16,095 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 00:59:16,095 - INFO - Balance missing check: True
+2026-12-21 00:59:16,095 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-21 00:59:16,095 - INFO - duplicate index checking started..
+2026-12-21 00:59:16,095 - INFO - no duplicate values found
+2026-12-21 00:59:16,095 - INFO - Balance duplicate index: True
+2026-12-21 00:59:16,095 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-21 00:59:16,095 - INFO - duplicate columns checking started..
+2026-12-21 00:59:16,095 - INFO - no duplicate columns are found
+2026-12-21 00:59:16,095 - INFO - Balance duplicate columns: True
+2026-12-21 00:59:16,095 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-21 00:59:16,095 - INFO - starting data validation
+2026-12-21 00:59:16,095 - INFO - data is available
+2026-12-21 00:59:16,095 - INFO - Cash flow empty check: True
+2026-12-21 00:59:16,095 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-21 00:59:16,095 - INFO - data missing values checking started..
+2026-12-21 00:59:16,095 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 00:59:16,095 - INFO - Cash flow missing check: True
+2026-12-21 00:59:16,095 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-21 00:59:16,095 - INFO - duplicate index checking started..
+2026-12-21 00:59:16,095 - INFO - no duplicate values found
+2026-12-21 00:59:16,095 - INFO - Cash flow duplicate index: True
+2026-12-21 00:59:16,095 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-21 00:59:16,095 - INFO - duplicate columns checking started..
+2026-12-21 00:59:16,095 - INFO - no duplicate columns are found
+2026-12-21 00:59:16,095 - INFO - Cash flow duplicate columns: True
+2026-12-21 00:59:16,095 - INFO - OHLCV empty data checking started..
+2026-12-21 00:59:16,095 - INFO - starting data validation
+2026-12-21 00:59:16,095 - INFO - data is available
+2026-12-21 00:59:16,095 - INFO - Stock empty check: True
+2026-12-21 00:59:16,095 - INFO - OHLCV data missing value checking started...
+2026-12-21 00:59:16,095 - INFO - data missing values checking started..
+2026-12-21 00:59:16,100 - INFO - missing values are not found
+2026-12-21 00:59:16,100 - INFO - Stock missing check: True
+2026-12-21 00:59:16,100 - INFO - OHLCV data duplicate index checking started..
+2026-12-21 00:59:16,100 - INFO - duplicate index checking started..
+2026-12-21 00:59:16,100 - INFO - no duplicate values found
+2026-12-21 00:59:16,100 - INFO - Stock duplicate index: True
+2026-12-21 00:59:16,100 - INFO - OHLCV data duplicate columns checking started..
+2026-12-21 00:59:16,100 - INFO - duplicate columns checking started..
+2026-12-21 00:59:16,100 - INFO - no duplicate columns are found
+2026-12-21 00:59:16,100 - INFO - Stock duplicate columns: True
+2026-12-21 00:59:16,100 - INFO - All validations completed for MSFT
+2026-12-21 00:59:16,100 - INFO - All validation results: [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+2026-12-21 00:59:16,100 - INFO - Final validation result: True
+2026-12-21 00:59:16,100 - INFO - Data validation successful
+2026-12-21 00:59:16,136 - INFO - database engine created successfully
+2026-12-21 00:59:16,136 - INFO - Company information insertion started
+2026-12-21 00:59:16,305 - INFO - select pg_catalog.version()
+2026-12-21 00:59:16,305 - INFO - [raw sql] {}
+2026-12-21 00:59:16,305 - INFO - select current_schema()
+2026-12-21 00:59:16,305 - INFO - [raw sql] {}
+2026-12-21 00:59:16,305 - INFO - show standard_conforming_strings
+2026-12-21 00:59:16,305 - INFO - [raw sql] {}
+2026-12-21 00:59:16,305 - INFO - BEGIN (implicit)
+2026-12-21 00:59:16,309 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,311 - INFO - [generated in 0.00043s] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:59:16,315 - WARNING - Company information already exists
+2026-12-21 00:59:16,315 - INFO - Income statement insertion started
+2026-12-21 00:59:16,316 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,316 - INFO - [cached since 0.005799s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:59:16,319 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,319 - INFO - [generated in 0.00036s] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,325 - WARNING - Income statement already exists: 2026-06-30
+2026-12-21 00:59:16,325 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,325 - INFO - [cached since 0.006265s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2025, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,327 - WARNING - Income statement already exists: 2025-06-30
+2026-12-21 00:59:16,327 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,329 - INFO - [cached since 0.009386s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2024, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,330 - WARNING - Income statement already exists: 2024-06-30
+2026-12-21 00:59:16,331 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,331 - INFO - [cached since 0.01219s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2023, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,332 - WARNING - Income statement already exists: 2023-06-30
+2026-12-21 00:59:16,334 - INFO - No new income statement records to insert
+2026-12-21 00:59:16,334 - INFO - Balance sheet insertion started
+2026-12-21 00:59:16,334 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,334 - INFO - [cached since 0.0232s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:59:16,337 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,338 - INFO - [generated in 0.00056s] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,342 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,342 - INFO - [cached since 0.005406s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2025, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,344 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,344 - INFO - [cached since 0.007385s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2024, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,344 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,344 - INFO - [cached since 0.009718s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2023, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,348 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,348 - INFO - [cached since 0.01188s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2022, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,351 - INFO - INSERT INTO balance_sheets (company_id, report_date, total_assets, total_liabilities, cash, total_debt, stockholders_equity) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 2), p3::NUMERIC(20, 2), p4::NUMERIC(20, 2), p5::NUMERIC(20, 2), p6::NUMERIC(20, ... 800 characters truncated ... 4, p5, p6, sen_counter) ORDER BY sen_counter RETURNING balance_sheets.id, balance_sheets.id AS id__1
+2026-12-21 00:59:16,351 - INFO - [generated in 0.00009s (insertmanyvalues) 1/1 (ordered)] {'company_id__0': 2, 'total_debt__0': Decimal('56826000000.0'), 'stockholders_equity__0': Decimal('442387000000.0'), 'cash__0': None, 'report_date__0': datetime.date(2026, 6, 30), 'total_assets__0': Decimal('758376000000.0'), 'total_liabilities__0': None, 'company_id__1': 2, 'total_debt__1': Decimal('60588000000.0'), 'stockholders_equity__1': Decimal('343479000000.0'), 'cash__1': None, 'report_date__1': datetime.date(2025, 6, 30), 'total_assets__1': Decimal('619003000000.0'), 'total_liabilities__1': None, 'company_id__2': 2, 'total_debt__2': Decimal('67127000000.0'), 'stockholders_equity__2': Decimal('268477000000.0'), 'cash__2': None, 'report_date__2': datetime.date(2024, 6, 30), 'total_assets__2': Decimal('512163000000.0'), 'total_liabilities__2': None, 'company_id__3': 2, 'total_debt__3': Decimal('59965000000.0'), 'stockholders_equity__3': Decimal('206223000000.0'), 'cash__3': None, 'report_date__3': datetime.date(2023, 6, 30), 'total_assets__3': Decimal('411976000000.0'), 'total_liabilities__3': None, 'company_id__4': 2, 'total_debt__4': None, 'stockholders_equity__4': None, 'cash__4': None, 'report_date__4': datetime.date(2022, 6, 30), 'total_assets__4': None, 'total_liabilities__4': None}
+2026-12-21 00:59:16,358 - INFO - COMMIT
+2026-12-21 00:59:16,359 - INFO - 5 balance sheet records inserted successfully
+2026-12-21 00:59:16,359 - INFO - Cash flow insertion started
+2026-12-21 00:59:16,359 - INFO - BEGIN (implicit)
+2026-12-21 00:59:16,359 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,359 - INFO - [cached since 0.05184s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:59:16,366 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,366 - INFO - [generated in 0.00044s] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,368 - WARNING - Cash flow data already exists: 2026-06-30
+2026-12-21 00:59:16,368 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,368 - INFO - [cached since 0.00331s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2025, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,368 - WARNING - Cash flow data already exists: 2025-06-30
+2026-12-21 00:59:16,368 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,371 - INFO - [cached since 0.005587s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2024, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,372 - WARNING - Cash flow data already exists: 2024-06-30
+2026-12-21 00:59:16,373 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,373 - INFO - [cached since 0.007773s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2023, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,374 - WARNING - Cash flow data already exists: 2023-06-30
+2026-12-21 00:59:16,375 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,375 - INFO - [cached since 0.01002s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2022, 6, 30), 'param_1': 1}
+2026-12-21 00:59:16,375 - WARNING - Cash flow data already exists: 2022-06-30
+2026-12-21 00:59:16,375 - INFO - No new cash flow records to insert
+2026-12-21 00:59:16,375 - INFO - Stock data insertion started
+2026-12-21 00:59:16,375 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 00:59:16,375 - INFO - [cached since 0.06664s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 00:59:16,379 - INFO - ROLLBACK
+2026-12-21 00:59:16,380 - ERROR - Stock data insertion failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\sql\base.py", line 2801, in _entity_namespace_key
+    return getattr(ns, key)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^
+AttributeError: type object 'StockPrice' has no attribute 'date'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\database\database_operations.py", line 389, in insert_stock_data
+    ).filter_by(
+      ^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2020, in filter_by
+    clauses = [
+              ^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2021, in <listcomp>
+    _entity_namespace_key(from_entity, key) == value
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\sqlalchemy\sql\base.py", line 2803, in _entity_namespace_key
+    raise exc.InvalidRequestError(
+sqlalchemy.exc.InvalidRequestError: Entity namespace for "stock_prices" has no property "date"
+2026-12-21 00:59:16,386 - INFO - Database insertion process completed
+2026-12-21 00:59:16,387 - INFO - database engine connection closed
+2026-12-21 00:59:16,387 - INFO - Database connection closed
+2026-12-21 01:03:18,440 - INFO - Collector initialized: MSFT
+2026-12-21 01:03:18,440 - INFO - Collector initialized: MSFT
+2026-12-21 01:03:18,440 - INFO - company info collecting started..
+2026-12-21 01:03:18,997 - INFO - company info collected successfully
+2026-12-21 01:03:18,997 - INFO - company income statement collecting started...
+2026-12-21 01:03:19,154 - INFO - company balance sheet data collecting started..
+2026-12-21 01:03:19,401 - INFO - company cash flow statement data collecting started....
+2026-12-21 01:03:19,611 - INFO - company ohlcv data collecting started...
+2026-12-21 01:03:19,831 - INFO - Company Info Validator initialized:MSFT
+2026-12-21 01:03:19,831 - INFO - Income Statement Validator initialized for MSFT
+2026-12-21 01:03:19,831 - INFO - Balance sheet Validator initialized for MSFT
+2026-12-21 01:03:19,831 - INFO - Cash flow  Validator initialized for MSFT
+2026-12-21 01:03:19,831 - INFO - Ohlcv data Validator initialized for MSFT
+2026-12-21 01:03:19,831 - INFO - Validation Manager initialized for MSFT
+2026-12-21 01:03:19,831 - INFO - Starting all validations for MSFT
+2026-12-21 01:03:19,832 - INFO - income statement empty data checking started..
+2026-12-21 01:03:19,832 - INFO - starting data validation
+2026-12-21 01:03:19,832 - INFO - data is available
+2026-12-21 01:03:19,832 - INFO - income empty check:[]
+2026-12-21 01:03:19,832 - INFO - income statement data missing value checking started...
+2026-12-21 01:03:19,832 - INFO - data missing values checking started..
+2026-12-21 01:03:19,833 - INFO - missing values are not found
+2026-12-21 01:03:19,833 - INFO - income missing value checking:True
+2026-12-21 01:03:19,833 - INFO - income statement data duplicate index checking started..
+2026-12-21 01:03:19,833 - INFO - duplicate index checking started..
+2026-12-21 01:03:19,833 - INFO - no duplicate values found
+2026-12-21 01:03:19,833 - INFO - Income duplicate index: True
+2026-12-21 01:03:19,833 - INFO - income statement data duplicate columns checking started..
+2026-12-21 01:03:19,833 - INFO - duplicate columns checking started..
+2026-12-21 01:03:19,833 - INFO - no duplicate columns are found
+2026-12-21 01:03:19,833 - INFO - Income duplicate columns: True
+2026-12-21 01:03:19,834 - INFO - Income statement validation completed
+2026-12-21 01:03:19,834 - INFO - Balance Sheet empty data checking started..
+2026-12-21 01:03:19,834 - INFO - starting data validation
+2026-12-21 01:03:19,834 - INFO - data is available
+2026-12-21 01:03:19,834 - INFO - Balance empty check: True
+2026-12-21 01:03:19,834 - INFO - Balance Sheet data missing value checking started...
+2026-12-21 01:03:19,834 - INFO - data missing values checking started..
+2026-12-21 01:03:19,834 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     4
+2024-06-30     1
+2023-06-30     2
+2022-06-30    75
+dtype: int64
+2026-12-21 01:03:19,835 - INFO - Balance missing check: True
+2026-12-21 01:03:19,835 - INFO - Balance Sheet data duplicate index checking started..
+2026-12-21 01:03:19,835 - INFO - duplicate index checking started..
+2026-12-21 01:03:19,835 - INFO - no duplicate values found
+2026-12-21 01:03:19,835 - INFO - Balance duplicate index: True
+2026-12-21 01:03:19,835 - INFO - Balance Sheet data duplicate columns checking started..
+2026-12-21 01:03:19,835 - INFO - duplicate columns checking started..
+2026-12-21 01:03:19,835 - INFO - no duplicate columns are found
+2026-12-21 01:03:19,835 - INFO - Balance duplicate columns: True
+2026-12-21 01:03:19,835 - INFO - MSFT Cash Flow Statement empty data checking started..
+2026-12-21 01:03:19,835 - INFO - starting data validation
+2026-12-21 01:03:19,835 - INFO - data is available
+2026-12-21 01:03:19,835 - INFO - Cash flow empty check: True
+2026-12-21 01:03:19,835 - INFO - Cash Flow Statement data missing value checking started...
+2026-12-21 01:03:19,835 - INFO - data missing values checking started..
+2026-12-21 01:03:19,835 - WARNING - Missing values detected: 2026-06-30     6
+2025-06-30     3
+2022-06-30    53
+dtype: int64
+2026-12-21 01:03:19,837 - INFO - Cash flow missing check: True
+2026-12-21 01:03:19,837 - INFO - Cash Flow Statement data duplicate index checking started..
+2026-12-21 01:03:19,837 - INFO - duplicate index checking started..
+2026-12-21 01:03:19,837 - INFO - no duplicate values found
+2026-12-21 01:03:19,837 - INFO - Cash flow duplicate index: True
+2026-12-21 01:03:19,837 - INFO - Cash Flow Statement data duplicate columns checking started..
+2026-12-21 01:03:19,837 - INFO - duplicate columns checking started..
+2026-12-21 01:03:19,838 - INFO - no duplicate columns are found
+2026-12-21 01:03:19,838 - INFO - Cash flow duplicate columns: True
+2026-12-21 01:03:19,838 - INFO - OHLCV empty data checking started..
+2026-12-21 01:03:19,838 - INFO - starting data validation
+2026-12-21 01:03:19,838 - INFO - data is available
+2026-12-21 01:03:19,838 - INFO - Stock empty check: True
+2026-12-21 01:03:19,838 - INFO - OHLCV data missing value checking started...
+2026-12-21 01:03:19,838 - INFO - data missing values checking started..
+2026-12-21 01:03:19,839 - INFO - missing values are not found
+2026-12-21 01:03:19,839 - INFO - Stock missing check: True
+2026-12-21 01:03:19,839 - INFO - OHLCV data duplicate index checking started..
+2026-12-21 01:03:19,839 - INFO - duplicate index checking started..
+2026-12-21 01:03:19,839 - INFO - no duplicate values found
+2026-12-21 01:03:19,839 - INFO - Stock duplicate index: True
+2026-12-21 01:03:19,839 - INFO - OHLCV data duplicate columns checking started..
+2026-12-21 01:03:19,839 - INFO - duplicate columns checking started..
+2026-12-21 01:03:19,839 - INFO - no duplicate columns are found
+2026-12-21 01:03:19,839 - INFO - Stock duplicate columns: True
+2026-12-21 01:03:19,839 - INFO - All validations completed for MSFT
+2026-12-21 01:03:19,839 - INFO - All validation results: [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+2026-12-21 01:03:19,839 - INFO - Final validation result: True
+2026-12-21 01:03:19,839 - INFO - Data validation successful
+2026-12-21 01:03:19,874 - INFO - database engine created successfully
+2026-12-21 01:03:19,875 - INFO - Company information insertion started
+2026-12-21 01:03:19,934 - INFO - select pg_catalog.version()
+2026-12-21 01:03:19,934 - INFO - [raw sql] {}
+2026-12-21 01:03:19,935 - INFO - select current_schema()
+2026-12-21 01:03:19,936 - INFO - [raw sql] {}
+2026-12-21 01:03:19,936 - INFO - show standard_conforming_strings
+2026-12-21 01:03:19,937 - INFO - [raw sql] {}
+2026-12-21 01:03:19,938 - INFO - BEGIN (implicit)
+2026-12-21 01:03:19,940 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,940 - INFO - [generated in 0.00038s] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 01:03:19,944 - WARNING - Company information already exists
+2026-12-21 01:03:19,944 - INFO - Income statement insertion started
+2026-12-21 01:03:19,944 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,945 - INFO - [cached since 0.005388s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 01:03:19,948 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,948 - INFO - [generated in 0.00067s] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,951 - WARNING - Income statement already exists: 2026-06-30
+2026-12-21 01:03:19,953 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,954 - INFO - [cached since 0.004588s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2025, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,954 - WARNING - Income statement already exists: 2025-06-30
+2026-12-21 01:03:19,955 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,955 - INFO - [cached since 0.006369s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2024, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,956 - WARNING - Income statement already exists: 2024-06-30
+2026-12-21 01:03:19,956 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,957 - INFO - [cached since 0.00832s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2023, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,957 - WARNING - Income statement already exists: 2023-06-30
+2026-12-21 01:03:19,957 - INFO - No new income statement records to insert
+2026-12-21 01:03:19,957 - INFO - Balance sheet insertion started
+2026-12-21 01:03:19,957 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,957 - INFO - [cached since 0.0193s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 01:03:19,962 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,962 - INFO - [generated in 0.00054s] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,964 - WARNING - Balance sheet already exists: 2026-06-30
+2026-12-21 01:03:19,966 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,967 - INFO - [cached since 0.003936s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2025, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,968 - WARNING - Balance sheet already exists: 2025-06-30
+2026-12-21 01:03:19,968 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,969 - INFO - [cached since 0.006928s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2024, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,970 - WARNING - Balance sheet already exists: 2024-06-30
+2026-12-21 01:03:19,970 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,971 - INFO - [cached since 0.008862s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2023, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,972 - WARNING - Balance sheet already exists: 2023-06-30
+2026-12-21 01:03:19,972 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,972 - INFO - [cached since 0.01061s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2022, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,974 - WARNING - Balance sheet already exists: 2022-06-30
+2026-12-21 01:03:19,974 - INFO - No new balance sheet records to insert
+2026-12-21 01:03:19,974 - INFO - Cash flow insertion started
+2026-12-21 01:03:19,974 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,974 - INFO - [cached since 0.03564s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 01:03:19,978 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,979 - INFO - [generated in 0.00060s] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,979 - WARNING - Cash flow data already exists: 2026-06-30
+2026-12-21 01:03:19,979 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,979 - INFO - [cached since 0.003679s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2025, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,982 - WARNING - Cash flow data already exists: 2025-06-30
+2026-12-21 01:03:19,983 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,983 - INFO - [cached since 0.005494s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2024, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,983 - WARNING - Cash flow data already exists: 2024-06-30
+2026-12-21 01:03:19,985 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,985 - INFO - [cached since 0.007061s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2023, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,985 - WARNING - Cash flow data already exists: 2023-06-30
+2026-12-21 01:03:19,987 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,987 - INFO - [cached since 0.009174s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2022, 6, 30), 'param_1': 1}
+2026-12-21 01:03:19,988 - WARNING - Cash flow data already exists: 2022-06-30
+2026-12-21 01:03:19,988 - INFO - No new cash flow records to insert
+2026-12-21 01:03:19,988 - INFO - Stock data insertion started
+2026-12-21 01:03:19,988 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,990 - INFO - [cached since 0.05022s ago] {'symbol_1': 'MSFT', 'param_1': 1}
+2026-12-21 01:03:19,994 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,994 - INFO - [generated in 0.00036s] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 11, 19), 'param_1': 1}
+2026-12-21 01:03:19,994 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:19,994 - INFO - [cached since 0.005392s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 11, 20), 'param_1': 1}
+2026-12-21 01:03:20,002 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,002 - INFO - [cached since 0.007727s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 11, 23), 'param_1': 1}
+2026-12-21 01:03:20,003 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,003 - INFO - [cached since 0.009662s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 11, 24), 'param_1': 1}
+2026-12-21 01:03:20,006 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,007 - INFO - [cached since 0.01215s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 11, 25), 'param_1': 1}
+2026-12-21 01:03:20,009 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,009 - INFO - [cached since 0.01474s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 11, 27), 'param_1': 1}
+2026-12-21 01:03:20,011 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,011 - INFO - [cached since 0.01681s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 11, 30), 'param_1': 1}
+2026-12-21 01:03:20,013 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,013 - INFO - [cached since 0.01919s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 1), 'param_1': 1}
+2026-12-21 01:03:20,015 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,015 - INFO - [cached since 0.02222s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 2), 'param_1': 1}
+2026-12-21 01:03:20,018 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,019 - INFO - [cached since 0.02449s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 3), 'param_1': 1}
+2026-12-21 01:03:20,020 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,020 - INFO - [cached since 0.02625s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 4), 'param_1': 1}
+2026-12-21 01:03:20,021 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,022 - INFO - [cached since 0.02811s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 7), 'param_1': 1}
+2026-12-21 01:03:20,023 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,023 - INFO - [cached since 0.03041s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 8), 'param_1': 1}
+2026-12-21 01:03:20,026 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,026 - INFO - [cached since 0.03241s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 9), 'param_1': 1}
+2026-12-21 01:03:20,028 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,029 - INFO - [cached since 0.03434s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 10), 'param_1': 1}
+2026-12-21 01:03:20,030 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,030 - INFO - [cached since 0.0361s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 11), 'param_1': 1}
+2026-12-21 01:03:20,032 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,032 - INFO - [cached since 0.03788s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 14), 'param_1': 1}
+2026-12-21 01:03:20,033 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,033 - INFO - [cached since 0.04012s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 15), 'param_1': 1}
+2026-12-21 01:03:20,033 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,033 - INFO - [cached since 0.04203s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 16), 'param_1': 1}
+2026-12-21 01:03:20,033 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,038 - INFO - [cached since 0.04388s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 17), 'param_1': 1}
+2026-12-21 01:03:20,040 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-21 01:03:20,041 - INFO - [cached since 0.047s ago] {'company_id_1': 2, 'report_date_1': datetime.date(2026, 12, 18), 'param_1': 1}
+2026-12-21 01:03:20,043 - INFO - INSERT INTO stock_prices (company_id, report_date, open, high, low, close, volume) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 4), p3::NUMERIC(20, 4), p4::NUMERIC(20, 4), p5::NUMERIC(20, 4), p6::BIGINT FROM (VALUES (%(company_id__0)s, %(report_date ... 2410 characters truncated ... 3, p4, p5, p6, sen_counter) ORDER BY sen_counter RETURNING stock_prices.id, stock_prices.id AS id__1
+2026-12-21 01:03:20,044 - INFO - [generated in 0.00014s (insertmanyvalues) 1/1 (ordered)] {'report_date__0': datetime.date(2026, 11, 19), 'open__0': 519.5, 'low__0': 498.1600036621094, 'close__0': 498.29998779296875, 'high__0': 526.489990234375, 'volume__0': 29350600, 'company_id__0': 2, 'report_date__1': datetime.date(2026, 11, 20), 'open__1': 493.739990234375, 'low__1': 481.0299987792969, 'close__1': 484.5199890136719, 'high__1': 503.79998779296875, 'volume__1': 47200000, 'company_id__1': 2, 'report_date__2': datetime.date(2026, 11, 23), 'open__2': 506.05999755859375, 'low__2': 492.0199890136719, 'close__2': 492.5, 'high__2': 509.1499938964844, 'volume__2': 30404400, 'company_id__2': 2, 'report_date__3': datetime.date(2026, 11, 24), 'open__3': 490.1300048828125, 'low__3': 488.42999267578125, 'close__3': 496.1300048828125, 'high__3': 501.82000732421875, 'volume__3': 23104500, 'company_id__3': 2, 'report_date__4': datetime.date(2026, 11, 25), 'open__4': 485.2300109863281, 'low__4': 477.3900146484375, 'close__4': 489.92999267578125, 'high__4': 493.44000244140625, 'volume__4': 26759500, 'company_id__4': 2, 'report_date__5': datetime.date(2026, 11, 27), 'open__5': 499.760009765625, 'low__5': 488.8299865722656, 'close__5': 492.8500061035156, 'high__5': 500.4700012207031, 'volume__5': 12489400, 'company_id__5': 2, 'report_date__6': datetime.date(2026, 11, 30), 'open__6': 494.0, 'low__6': 485.7900085449219, 'close__6': 487.20001220703125, 'high__6': 495.8999938964844, 'volume__6': 40284300, 'company_id__6': 2, 'report_date__7': datetime.date(2026, 12, 1) ... 47 parameters truncated ... 'company_id__13': 2, 'report_date__14': datetime.date(2026, 12, 10), 'open__14': 452.7200012207031, 'low__14': 440.6499938964844, 'close__14': 441.6000061035156, 'high__14': 463.3599853515625, 'volume__14': 25867600, 'company_id__14': 2, 'report_date__15': datetime.date(2026, 12, 11), 'open__15': 436.989990234375, 'low__15': 435.70001220703125, 'close__15': 439.9100036621094, 'high__15': 443.25, 'volume__15': 26942600, 'company_id__15': 2, 'report_date__16': datetime.date(2026, 12, 14), 'open__16': 441.0, 'low__16': 427.95001220703125, 'close__16': 428.19000244140625, 'high__16': 443.04998779296875, 'volume__16': 27137700, 'company_id__16': 2, 'report_date__17': datetime.date(2026, 12, 15), 'open__17': 434.04998779296875, 'low__17': 421.4200134277344, 'close__17': 422.2799987792969, 'high__17': 436.29998779296875, 'volume__17': 31118000, 'company_id__17': 2, 'report_date__18': datetime.date(2026, 12, 16), 'open__18': 423.3999938964844, 'low__18': 418.6700134277344, 'close__18': 422.2900085449219, 'high__18': 426.29998779296875, 'volume__18': 31134600, 'company_id__18': 2, 'report_date__19': datetime.date(2026, 12, 17), 'open__19': 431.2900085449219, 'low__19': 430.9100036621094, 'close__19': 439.20001220703125, 'high__19': 441.9599914550781, 'volume__19': 35646300, 'company_id__19': 2, 'report_date__20': datetime.date(2026, 12, 18), 'open__20': 445.2200012207031, 'low__20': 441.7799987792969, 'close__20': 452.1499938964844, 'high__20': 453.760009765625, 'volume__20': 62650500, 'company_id__20': 2}
+2026-12-21 01:03:20,051 - INFO - COMMIT
+2026-12-21 01:03:20,051 - INFO - 21 stock records inserted successfully
+2026-12-21 01:03:20,053 - INFO - Database insertion process completed
+2026-12-21 01:03:20,054 - INFO - database engine connection closed
+2026-12-21 01:03:20,054 - INFO - Database connection closed
