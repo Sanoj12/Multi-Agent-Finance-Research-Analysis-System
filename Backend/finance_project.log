@@ -2706,3 +2706,1133 @@ WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = 
 2026-12-21 01:03:20,053 - INFO - Database insertion process completed
 2026-12-21 01:03:20,054 - INFO - database engine connection closed
 2026-12-21 01:03:20,054 - INFO - Database connection closed
+2026-12-21 15:52:09,459 - INFO - database engine created successfully
+2026-12-21 15:52:09,459 - INFO - checking company:GOOGL
+2026-12-21 15:52:09,807 - INFO - select pg_catalog.version()
+2026-12-21 15:52:09,807 - INFO - [raw sql] {}
+2026-12-21 15:52:09,816 - INFO - select current_schema()
+2026-12-21 15:52:09,816 - INFO - [raw sql] {}
+2026-12-21 15:52:09,823 - INFO - show standard_conforming_strings
+2026-12-21 15:52:09,825 - INFO - [raw sql] {}
+2026-12-21 15:52:09,827 - INFO - BEGIN (implicit)
+2026-12-21 15:52:09,841 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-21 15:52:09,843 - INFO - [generated in 0.00107s] {'symbol_1': 'GOOGL'}
+2026-12-21 15:52:09,869 - INFO - GOOGL found in database
+2026-12-21 15:52:09,869 - INFO - ROLLBACK
+2026-12-21 18:15:25,485 - INFO - database engine created successfully
+2026-12-21 18:15:25,485 - INFO - database engine created successfully
+2026-12-21 18:19:24,617 - INFO - database engine created successfully
+2026-12-21 18:19:24,617 - INFO - database engine created successfully
+2026-12-22 11:53:35,282 - INFO - database engine created successfully
+2026-12-22 12:03:25,636 - INFO - database engine created successfully
+2026-12-22 12:03:53,113 - INFO - database engine created successfully
+2026-12-22 12:03:55,727 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 12:03:55,792 - INFO - Fundamental tool started for AAPL
+2026-12-22 12:03:55,792 - INFO - company data service started
+2026-12-22 12:03:55,792 - INFO - checking company:AAPL
+2026-12-22 12:03:56,024 - INFO - select pg_catalog.version()
+2026-12-22 12:03:56,025 - INFO - [raw sql] {}
+2026-12-22 12:03:56,032 - INFO - select current_schema()
+2026-12-22 12:03:56,032 - INFO - [raw sql] {}
+2026-12-22 12:03:56,038 - INFO - show standard_conforming_strings
+2026-12-22 12:03:56,038 - INFO - [raw sql] {}
+2026-12-22 12:03:56,042 - INFO - BEGIN (implicit)
+2026-12-22 12:03:56,056 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 12:03:56,056 - INFO - [generated in 0.00134s] {'symbol_1': 'AAPL'}
+2026-12-22 12:03:56,084 - WARNING - company doesnt exists
+2026-12-22 12:03:56,086 - INFO - ROLLBACK
+2026-12-22 12:03:56,087 - WARNING - company not found in database
+2026-12-22 12:03:56,105 - INFO - Collector initialized: AAPL
+2026-12-22 12:03:56,105 - INFO - company info collecting started..
+2026-12-22 12:03:58,485 - INFO - company info collected successfully
+2026-12-22 12:03:58,485 - INFO - company income statement collecting started...
+2026-12-22 12:03:58,737 - INFO - company balance sheet data collecting started..
+2026-12-22 12:03:59,027 - INFO - company cash flow statement data collecting started....
+2026-12-22 12:03:59,288 - INFO - Collector initialized: AAPL
+2026-12-22 12:03:59,288 - INFO - company ohlcv data collecting started...
+2026-12-22 12:03:59,977 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-12-22 12:03:59,977 - ERROR - fundamental agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\fundamental_agent.py", line 34, in run
+    result = self.agent.invoke({
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4078, in invoke
+    for chunk in self.stream(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3126, in stream
+    for _ in runner.tick(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 215, in tick
+    run_with_retry(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 626, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 788, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 476, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1557, in model_node
+    model_response = _execute_model_sync(request)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1527, in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6006, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 581, in invoke
+    self.generate_prompt(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2099, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1839, in generate
+    self._generate_with_cache(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2256, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.APIStatusError: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01jm1nbeg9ezqa3sbpvywpbhc8` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8714, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+During task with name 'model' and id 'ca56a229-80bd-58c7-e531-08632b9f85c8'
+2026-12-22 13:03:11,453 - INFO - database engine created successfully
+2026-12-22 13:03:12,391 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:03:12,424 - ERROR - fundamental agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\fundamental_agent.py", line 41, in run
+    return result["message"][-1].content
+           ~~~~~~^^^^^^^^^^^
+KeyError: 'message'
+2026-12-22 13:04:55,899 - INFO - database engine created successfully
+2026-12-22 13:05:04,786 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:05:04,843 - INFO - Technical tool started for {ticker}
+2026-12-22 13:05:04,846 - INFO - company data service started
+2026-12-22 13:05:04,847 - INFO - checking company:TCS
+2026-12-22 13:05:05,144 - INFO - select pg_catalog.version()
+2026-12-22 13:05:05,145 - INFO - [raw sql] {}
+2026-12-22 13:05:05,150 - INFO - select current_schema()
+2026-12-22 13:05:05,150 - INFO - [raw sql] {}
+2026-12-22 13:05:05,159 - INFO - show standard_conforming_strings
+2026-12-22 13:05:05,159 - INFO - [raw sql] {}
+2026-12-22 13:05:05,163 - INFO - BEGIN (implicit)
+2026-12-22 13:05:05,203 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:05:05,209 - INFO - [generated in 0.00255s] {'symbol_1': 'TCS'}
+2026-12-22 13:05:05,254 - WARNING - company doesnt exists
+2026-12-22 13:05:05,255 - INFO - ROLLBACK
+2026-12-22 13:05:05,258 - WARNING - company not found in database
+2026-12-22 13:05:05,359 - INFO - Collector initialized: TCS
+2026-12-22 13:05:05,359 - INFO - company info collecting started..
+2026-12-22 13:05:08,198 - INFO - company info collected successfully
+2026-12-22 13:05:08,198 - INFO - company income statement collecting started...
+2026-12-22 13:05:09,398 - INFO - company balance sheet data collecting started..
+2026-12-22 13:05:09,791 - INFO - company cash flow statement data collecting started....
+2026-12-22 13:05:09,959 - INFO - Collector initialized: TCS
+2026-12-22 13:05:09,961 - INFO - company ohlcv data collecting started...
+2026-12-22 13:05:12,147 - ERROR - $TCS: No data found, symbol may be delisted
+2026-12-22 13:05:12,898 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:05:12,905 - INFO - Technical tool started for {ticker}
+2026-12-22 13:05:12,906 - INFO - company data service started
+2026-12-22 13:05:12,906 - INFO - checking company:TCS.NS
+2026-12-22 13:05:12,911 - INFO - BEGIN (implicit)
+2026-12-22 13:05:12,924 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:05:12,925 - INFO - [cached since 7.721s ago] {'symbol_1': 'TCS.NS'}
+2026-12-22 13:05:12,929 - WARNING - company doesnt exists
+2026-12-22 13:05:12,930 - INFO - ROLLBACK
+2026-12-22 13:05:12,934 - WARNING - company not found in database
+2026-12-22 13:05:12,934 - INFO - Collector initialized: TCS.NS
+2026-12-22 13:05:12,934 - INFO - company info collecting started..
+2026-12-22 13:05:15,734 - INFO - company info collected successfully
+2026-12-22 13:05:15,734 - INFO - company income statement collecting started...
+2026-12-22 13:05:16,058 - INFO - company balance sheet data collecting started..
+2026-12-22 13:05:16,578 - INFO - company cash flow statement data collecting started....
+2026-12-22 13:05:16,883 - INFO - Collector initialized: TCS.NS
+2026-12-22 13:05:16,883 - INFO - company ohlcv data collecting started...
+2026-12-22 13:05:19,844 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:05:19,844 - ERROR - technical agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\technical_agent.py", line 40, in run
+    return result["message"][-1].content
+           ~~~~~~^^^^^^^^^^^
+KeyError: 'message'
+2026-12-22 13:26:46,568 - INFO - database engine created successfully
+2026-12-22 13:26:47,566 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:26:47,601 - INFO - Technical tool started for {ticker}
+2026-12-22 13:26:47,601 - INFO - company data service started
+2026-12-22 13:26:47,601 - INFO - checking company:TCS
+2026-12-22 13:26:47,823 - INFO - select pg_catalog.version()
+2026-12-22 13:26:47,825 - INFO - [raw sql] {}
+2026-12-22 13:26:47,832 - INFO - select current_schema()
+2026-12-22 13:26:47,832 - INFO - [raw sql] {}
+2026-12-22 13:26:47,838 - INFO - show standard_conforming_strings
+2026-12-22 13:26:47,838 - INFO - [raw sql] {}
+2026-12-22 13:26:47,838 - INFO - BEGIN (implicit)
+2026-12-22 13:26:47,852 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:26:47,852 - INFO - [generated in 0.00095s] {'symbol_1': 'TCS'}
+2026-12-22 13:26:47,869 - WARNING - company doesnt exists
+2026-12-22 13:26:47,869 - INFO - ROLLBACK
+2026-12-22 13:26:47,869 - WARNING - company not found in database
+2026-12-22 13:26:47,886 - INFO - Collector initialized: TCS
+2026-12-22 13:26:47,888 - INFO - company info collecting started..
+2026-12-22 13:26:50,322 - INFO - company info collected successfully
+2026-12-22 13:26:50,322 - INFO - company income statement collecting started...
+2026-12-22 13:26:50,492 - INFO - company balance sheet data collecting started..
+2026-12-22 13:26:50,656 - INFO - company cash flow statement data collecting started....
+2026-12-22 13:26:50,812 - INFO - Collector initialized: TCS
+2026-12-22 13:26:50,812 - INFO - company ohlcv data collecting started...
+2026-12-22 13:26:52,651 - ERROR - $TCS: No data found, symbol may be delisted
+2026-12-22 13:26:53,334 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:26:53,340 - INFO - Technical tool started for {ticker}
+2026-12-22 13:26:53,340 - INFO - company data service started
+2026-12-22 13:26:53,340 - INFO - checking company:TCS.NS
+2026-12-22 13:26:53,342 - INFO - BEGIN (implicit)
+2026-12-22 13:26:53,344 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:26:53,344 - INFO - [cached since 5.493s ago] {'symbol_1': 'TCS.NS'}
+2026-12-22 13:26:53,344 - WARNING - company doesnt exists
+2026-12-22 13:26:53,344 - INFO - ROLLBACK
+2026-12-22 13:26:53,348 - WARNING - company not found in database
+2026-12-22 13:26:53,348 - INFO - Collector initialized: TCS.NS
+2026-12-22 13:26:53,348 - INFO - company info collecting started..
+2026-12-22 13:26:53,907 - INFO - company info collected successfully
+2026-12-22 13:26:53,907 - INFO - company income statement collecting started...
+2026-12-22 13:26:54,159 - INFO - company balance sheet data collecting started..
+2026-12-22 13:26:54,468 - INFO - company cash flow statement data collecting started....
+2026-12-22 13:26:54,829 - INFO - Collector initialized: TCS.NS
+2026-12-22 13:26:54,829 - INFO - company ohlcv data collecting started...
+2026-12-22 13:26:55,552 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-12-22 13:26:55,552 - ERROR - technical agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\technical_agent.py", line 34, in run
+    result = self.agent.invoke({
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4078, in invoke
+    for chunk in self.stream(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3126, in stream
+    for _ in runner.tick(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 215, in tick
+    run_with_retry(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 626, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 788, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 476, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1557, in model_node
+    model_response = _execute_model_sync(request)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1527, in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6006, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 581, in invoke
+    self.generate_prompt(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2099, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1839, in generate
+    self._generate_with_cache(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2256, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.APIStatusError: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01jm1nbeg9ezqa3sbpvywpbhc8` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8052, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+During task with name 'model' and id 'dae60526-b982-de88-415a-9f4cd47fb9f1'
+2026-12-22 13:27:21,240 - INFO - database engine created successfully
+2026-12-22 13:27:21,942 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:27:21,973 - INFO - Technical tool started for {ticker}
+2026-12-22 13:27:21,973 - INFO - company data service started
+2026-12-22 13:27:21,973 - INFO - checking company:GOOG
+2026-12-22 13:27:22,090 - INFO - select pg_catalog.version()
+2026-12-22 13:27:22,090 - INFO - [raw sql] {}
+2026-12-22 13:27:22,090 - INFO - select current_schema()
+2026-12-22 13:27:22,090 - INFO - [raw sql] {}
+2026-12-22 13:27:22,090 - INFO - show standard_conforming_strings
+2026-12-22 13:27:22,097 - INFO - [raw sql] {}
+2026-12-22 13:27:22,099 - INFO - BEGIN (implicit)
+2026-12-22 13:27:22,106 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:27:22,106 - INFO - [generated in 0.00091s] {'symbol_1': 'GOOG'}
+2026-12-22 13:27:22,130 - WARNING - company doesnt exists
+2026-12-22 13:27:22,130 - INFO - ROLLBACK
+2026-12-22 13:27:22,132 - WARNING - company not found in database
+2026-12-22 13:27:22,135 - INFO - Collector initialized: GOOG
+2026-12-22 13:27:22,135 - INFO - company info collecting started..
+2026-12-22 13:27:27,432 - INFO - company info collected successfully
+2026-12-22 13:27:27,432 - INFO - company income statement collecting started...
+2026-12-22 13:27:28,542 - INFO - company balance sheet data collecting started..
+2026-12-22 13:27:29,049 - INFO - company cash flow statement data collecting started....
+2026-12-22 13:27:29,580 - INFO - Collector initialized: GOOG
+2026-12-22 13:27:29,580 - INFO - company ohlcv data collecting started...
+2026-12-22 13:27:33,810 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:27:33,817 - ERROR - technical agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\technical_agent.py", line 40, in run
+    return result["message"][-1].content
+           ~~~~~~^^^^^^^^^^^
+KeyError: 'message'
+2026-12-22 13:33:11,562 - INFO - database engine created successfully
+2026-12-22 13:33:12,773 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:33:12,798 - INFO - Technical tool started for {ticker}
+2026-12-22 13:33:12,798 - INFO - Company data service started
+2026-12-22 13:33:12,798 - INFO - Database data retrieval started
+2026-12-22 13:33:12,935 - INFO - select pg_catalog.version()
+2026-12-22 13:33:12,935 - INFO - [raw sql] {}
+2026-12-22 13:33:12,939 - INFO - select current_schema()
+2026-12-22 13:33:12,939 - INFO - [raw sql] {}
+2026-12-22 13:33:12,941 - INFO - show standard_conforming_strings
+2026-12-22 13:33:12,943 - INFO - [raw sql] {}
+2026-12-22 13:33:12,945 - INFO - BEGIN (implicit)
+2026-12-22 13:33:12,953 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:33:12,953 - INFO - [generated in 0.00088s] {'symbol_1': 'GOOG'}
+2026-12-22 13:33:12,973 - WARNING - GOOG not found in database
+2026-12-22 13:33:12,973 - INFO - ROLLBACK
+2026-12-22 13:33:12,976 - WARNING - GOOG not found in database. Fetching from API
+2026-12-22 13:33:12,987 - INFO - Collector initialized: GOOG
+2026-12-22 13:33:12,987 - INFO - company info collecting started..
+2026-12-22 13:33:17,009 - INFO - company info collected successfully
+2026-12-22 13:33:17,009 - INFO - company income statement collecting started...
+2026-12-22 13:33:17,546 - INFO - company balance sheet data collecting started..
+2026-12-22 13:33:17,963 - INFO - company cash flow statement data collecting started....
+2026-12-22 13:33:18,462 - INFO - Collector initialized: GOOG
+2026-12-22 13:33:18,462 - INFO - company ohlcv data collecting started...
+2026-12-22 13:33:22,132 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:33:22,133 - ERROR - technical agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\technical_agent.py", line 40, in run
+    return result["message"][-1].content
+           ~~~~~~^^^^^^^^^^^
+KeyError: 'message'
+2026-12-22 13:35:57,867 - INFO - database engine created successfully
+2026-12-22 13:35:58,583 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:35:58,606 - INFO - Technical tool started for {ticker}
+2026-12-22 13:35:58,606 - INFO - Company data service started
+2026-12-22 13:35:58,606 - INFO - Database data retrieval started
+2026-12-22 13:35:58,691 - INFO - select pg_catalog.version()
+2026-12-22 13:35:58,691 - INFO - [raw sql] {}
+2026-12-22 13:35:58,691 - INFO - select current_schema()
+2026-12-22 13:35:58,691 - INFO - [raw sql] {}
+2026-12-22 13:35:58,691 - INFO - show standard_conforming_strings
+2026-12-22 13:35:58,691 - INFO - [raw sql] {}
+2026-12-22 13:35:58,706 - INFO - BEGIN (implicit)
+2026-12-22 13:35:58,714 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:35:58,714 - INFO - [generated in 0.00060s] {'symbol_1': 'GOOG'}
+2026-12-22 13:35:58,724 - WARNING - GOOG not found in database
+2026-12-22 13:35:58,724 - INFO - ROLLBACK
+2026-12-22 13:35:58,726 - WARNING - GOOG not found in database. Fetching from API
+2026-12-22 13:35:58,726 - INFO - Collector initialized: GOOG
+2026-12-22 13:35:58,728 - INFO - company info collecting started..
+2026-12-22 13:35:59,995 - INFO - company info collected successfully
+2026-12-22 13:35:59,995 - INFO - company income statement collecting started...
+2026-12-22 13:36:00,232 - INFO - company balance sheet data collecting started..
+2026-12-22 13:36:00,723 - INFO - company cash flow statement data collecting started....
+2026-12-22 13:36:01,055 - INFO - Collector initialized: GOOG
+2026-12-22 13:36:01,055 - INFO - company ohlcv data collecting started...
+2026-12-22 13:36:01,517 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-12-22 13:36:01,521 - ERROR - technical agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\technical_agent.py", line 35, in run
+    result = self.agent.invoke({
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4078, in invoke
+    for chunk in self.stream(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3126, in stream
+    for _ in runner.tick(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 215, in tick
+    run_with_retry(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 626, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 788, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 476, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1557, in model_node
+    model_response = _execute_model_sync(request)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1527, in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6006, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 581, in invoke
+    self.generate_prompt(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2099, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1839, in generate
+    self._generate_with_cache(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2256, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.APIStatusError: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01jm1nbeg9ezqa3sbpvywpbhc8` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9698, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+During task with name 'model' and id '4702d4ed-c0f1-801d-ce16-1ba6e24a75d1'
+2026-12-22 13:39:33,600 - INFO - database engine created successfully
+2026-12-22 13:39:34,426 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:39:34,448 - INFO - Technical tool started for GOOG
+2026-12-22 13:39:34,448 - INFO - Company data service started
+2026-12-22 13:39:34,448 - INFO - Database data retrieval started
+2026-12-22 13:39:34,557 - INFO - select pg_catalog.version()
+2026-12-22 13:39:34,557 - INFO - [raw sql] {}
+2026-12-22 13:39:34,562 - INFO - select current_schema()
+2026-12-22 13:39:34,562 - INFO - [raw sql] {}
+2026-12-22 13:39:34,564 - INFO - show standard_conforming_strings
+2026-12-22 13:39:34,564 - INFO - [raw sql] {}
+2026-12-22 13:39:34,565 - INFO - BEGIN (implicit)
+2026-12-22 13:39:34,578 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:39:34,583 - INFO - [generated in 0.00177s] {'symbol_1': 'GOOG'}
+2026-12-22 13:39:34,593 - WARNING - GOOG not found in database
+2026-12-22 13:39:34,593 - INFO - ROLLBACK
+2026-12-22 13:39:34,593 - WARNING - GOOG not found in database. Fetching from API
+2026-12-22 13:39:34,593 - INFO - Collector initialized: GOOG
+2026-12-22 13:39:34,593 - INFO - company info collecting started..
+2026-12-22 13:39:36,194 - INFO - company info collected successfully
+2026-12-22 13:39:36,194 - INFO - company income statement collecting started...
+2026-12-22 13:39:36,400 - INFO - company balance sheet data collecting started..
+2026-12-22 13:39:36,692 - INFO - company cash flow statement data collecting started....
+2026-12-22 13:39:36,963 - INFO - Collector initialized: GOOG
+2026-12-22 13:39:36,963 - INFO - company ohlcv data collecting started...
+2026-12-22 13:39:37,476 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-12-22 13:39:37,476 - ERROR - technical agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\technical_agent.py", line 35, in run
+    result = self.agent.invoke({
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4078, in invoke
+    for chunk in self.stream(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3126, in stream
+    for _ in runner.tick(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 215, in tick
+    run_with_retry(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 626, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 788, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 476, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1557, in model_node
+    model_response = _execute_model_sync(request)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1527, in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6006, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 581, in invoke
+    self.generate_prompt(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2099, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1839, in generate
+    self._generate_with_cache(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2256, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.APIStatusError: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01jm1nbeg9ezqa3sbpvywpbhc8` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9697, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+During task with name 'model' and id 'a1c768d3-e6ef-a325-15c9-37591f5e5d33'
+2026-12-22 13:48:33,848 - INFO - database engine created successfully
+2026-12-22 13:48:33,856 - INFO - user question:Analyze the recent price movement of Google stock.
+2026-12-22 13:48:33,856 - INFO - question length 50
+2026-12-22 13:48:35,325 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:48:35,353 - INFO - Technical tool started for GOOG
+2026-12-22 13:48:35,356 - INFO - Company data service started
+2026-12-22 13:48:35,356 - INFO - Database data retrieval started
+2026-12-22 13:48:35,497 - INFO - select pg_catalog.version()
+2026-12-22 13:48:35,497 - INFO - [raw sql] {}
+2026-12-22 13:48:35,505 - INFO - select current_schema()
+2026-12-22 13:48:35,507 - INFO - [raw sql] {}
+2026-12-22 13:48:35,510 - INFO - show standard_conforming_strings
+2026-12-22 13:48:35,510 - INFO - [raw sql] {}
+2026-12-22 13:48:35,511 - INFO - BEGIN (implicit)
+2026-12-22 13:48:35,522 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:48:35,525 - INFO - [generated in 0.00071s] {'symbol_1': 'GOOG'}
+2026-12-22 13:48:35,542 - WARNING - GOOG not found in database
+2026-12-22 13:48:35,544 - INFO - ROLLBACK
+2026-12-22 13:48:35,548 - WARNING - GOOG not found in database. Fetching from API
+2026-12-22 13:48:35,562 - INFO - Collector initialized: GOOG
+2026-12-22 13:48:35,562 - INFO - company info collecting started..
+2026-12-22 13:48:46,581 - INFO - company info collected successfully
+2026-12-22 13:48:46,583 - INFO - company income statement collecting started...
+2026-12-22 13:48:47,160 - INFO - company balance sheet data collecting started..
+2026-12-22 13:48:47,478 - INFO - company cash flow statement data collecting started....
+2026-12-22 13:48:48,380 - INFO - Collector initialized: GOOG
+2026-12-22 13:48:48,380 - INFO - company ohlcv data collecting started...
+2026-12-22 13:48:49,591 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-12-22 13:48:49,594 - ERROR - technical agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\technical_agent.py", line 38, in run
+    result = self.agent.invoke({
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4078, in invoke
+    for chunk in self.stream(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3126, in stream
+    for _ in runner.tick(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 215, in tick
+    run_with_retry(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 626, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 788, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 476, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1557, in model_node
+    model_response = _execute_model_sync(request)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1527, in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6006, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 581, in invoke
+    self.generate_prompt(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2099, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1839, in generate
+    self._generate_with_cache(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2256, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.APIStatusError: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01jm1nbeg9ezqa3sbpvywpbhc8` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9126, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+During task with name 'model' and id 'fa3506df-c5cf-d45c-c8f5-a015713ad8e6'
+2026-12-22 13:58:22,513 - INFO - database engine created successfully
+2026-12-22 13:58:22,515 - INFO - Technical data retrieval started for GOOGL
+2026-12-22 13:58:22,707 - INFO - select pg_catalog.version()
+2026-12-22 13:58:22,709 - INFO - [raw sql] {}
+2026-12-22 13:58:22,711 - INFO - select current_schema()
+2026-12-22 13:58:22,713 - INFO - [raw sql] {}
+2026-12-22 13:58:22,715 - INFO - show standard_conforming_strings
+2026-12-22 13:58:22,716 - INFO - [raw sql] {}
+2026-12-22 13:58:22,718 - INFO - BEGIN (implicit)
+2026-12-22 13:58:22,733 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:58:22,733 - INFO - [generated in 0.00080s] {'symbol_1': 'GOOGL'}
+2026-12-22 13:58:22,745 - INFO - SELECT stock_prices.id, stock_prices.company_id, stock_prices.report_date, stock_prices.open, stock_prices.high, stock_prices.low, stock_prices.close, stock_prices.volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s ORDER BY stock_prices.report_date DESC 
+ LIMIT %(param_1)s
+2026-12-22 13:58:22,747 - INFO - [generated in 0.00121s] {'company_id_1': 1, 'param_1': 100}
+2026-12-22 13:58:22,759 - INFO - ROLLBACK
+2026-12-22 13:58:22,759 - WARNING - GOOGL not found in database. Fetching technical data from API
+2026-12-22 13:58:22,774 - INFO - Collector initialized: GOOGL
+2026-12-22 13:58:22,774 - INFO - company ohlcv data collecting started...
+2026-12-22 13:59:00,252 - INFO - database engine created successfully
+2026-12-22 13:59:00,252 - INFO - Technical data retrieval started for MSFT
+2026-12-22 13:59:00,343 - INFO - select pg_catalog.version()
+2026-12-22 13:59:00,343 - INFO - [raw sql] {}
+2026-12-22 13:59:00,344 - INFO - select current_schema()
+2026-12-22 13:59:00,346 - INFO - [raw sql] {}
+2026-12-22 13:59:00,346 - INFO - show standard_conforming_strings
+2026-12-22 13:59:00,346 - INFO - [raw sql] {}
+2026-12-22 13:59:00,349 - INFO - BEGIN (implicit)
+2026-12-22 13:59:00,354 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:59:00,354 - INFO - [generated in 0.00063s] {'symbol_1': 'MSFT'}
+2026-12-22 13:59:00,365 - INFO - SELECT stock_prices.id, stock_prices.company_id, stock_prices.report_date, stock_prices.open, stock_prices.high, stock_prices.low, stock_prices.close, stock_prices.volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s ORDER BY stock_prices.report_date DESC 
+ LIMIT %(param_1)s
+2026-12-22 13:59:00,365 - INFO - [generated in 0.00085s] {'company_id_1': 2, 'param_1': 100}
+2026-12-22 13:59:00,380 - INFO - Technical data retrieved from database for MSFT
+2026-12-22 13:59:00,380 - INFO - ROLLBACK
+2026-12-22 13:59:19,486 - INFO - database engine created successfully
+2026-12-22 13:59:19,486 - INFO - Technical data retrieval started for GOOGL
+2026-12-22 13:59:19,615 - INFO - select pg_catalog.version()
+2026-12-22 13:59:19,615 - INFO - [raw sql] {}
+2026-12-22 13:59:19,625 - INFO - select current_schema()
+2026-12-22 13:59:19,625 - INFO - [raw sql] {}
+2026-12-22 13:59:19,627 - INFO - show standard_conforming_strings
+2026-12-22 13:59:19,627 - INFO - [raw sql] {}
+2026-12-22 13:59:19,629 - INFO - BEGIN (implicit)
+2026-12-22 13:59:19,639 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:59:19,639 - INFO - [generated in 0.00065s] {'symbol_1': 'GOOGL'}
+2026-12-22 13:59:19,648 - INFO - SELECT stock_prices.id, stock_prices.company_id, stock_prices.report_date, stock_prices.open, stock_prices.high, stock_prices.low, stock_prices.close, stock_prices.volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s ORDER BY stock_prices.report_date DESC 
+ LIMIT %(param_1)s
+2026-12-22 13:59:19,651 - INFO - [generated in 0.00070s] {'company_id_1': 1, 'param_1': 100}
+2026-12-22 13:59:19,654 - INFO - ROLLBACK
+2026-12-22 13:59:19,654 - WARNING - GOOGL not found in database. Fetching technical data from API
+2026-12-22 13:59:19,659 - INFO - Collector initialized: GOOGL
+2026-12-22 13:59:19,659 - INFO - company ohlcv data collecting started...
+2026-12-22 13:59:43,494 - INFO - database engine created successfully
+2026-12-22 13:59:43,511 - INFO - user question:Analyze the recent price movement of Google stock.
+2026-12-22 13:59:43,511 - INFO - question length 50
+2026-12-22 13:59:44,259 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:59:44,285 - INFO - Technical tool started for GOOG
+2026-12-22 13:59:44,285 - INFO - Company data service started
+2026-12-22 13:59:44,285 - INFO - Database data retrieval started
+2026-12-22 13:59:44,375 - INFO - select pg_catalog.version()
+2026-12-22 13:59:44,375 - INFO - [raw sql] {}
+2026-12-22 13:59:44,376 - INFO - select current_schema()
+2026-12-22 13:59:44,376 - INFO - [raw sql] {}
+2026-12-22 13:59:44,376 - INFO - show standard_conforming_strings
+2026-12-22 13:59:44,376 - INFO - [raw sql] {}
+2026-12-22 13:59:44,376 - INFO - BEGIN (implicit)
+2026-12-22 13:59:44,394 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 13:59:44,394 - INFO - [generated in 0.00100s] {'symbol_1': 'GOOG'}
+2026-12-22 13:59:44,401 - WARNING - GOOG not found in database
+2026-12-22 13:59:44,401 - INFO - ROLLBACK
+2026-12-22 13:59:44,402 - WARNING - GOOG not found in database. Fetching from API
+2026-12-22 13:59:44,404 - INFO - Collector initialized: GOOG
+2026-12-22 13:59:44,404 - INFO - company info collecting started..
+2026-12-22 13:59:49,031 - INFO - company info collected successfully
+2026-12-22 13:59:49,031 - INFO - company income statement collecting started...
+2026-12-22 13:59:49,584 - INFO - company balance sheet data collecting started..
+2026-12-22 13:59:49,959 - INFO - company cash flow statement data collecting started....
+2026-12-22 13:59:50,301 - INFO - Collector initialized: GOOG
+2026-12-22 13:59:50,301 - INFO - company ohlcv data collecting started...
+2026-12-22 13:59:54,358 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 13:59:54,361 - INFO - total message returned :4
+2026-12-22 15:37:14,971 - INFO - database engine created successfully
+2026-12-22 15:37:16,421 - INFO - database engine created successfully
+2026-12-22 15:37:16,437 - INFO - fundamental node started
+2026-12-22 15:37:17,265 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:37:17,294 - INFO - Fundamental tool started for MSFT
+2026-12-22 15:37:17,294 - INFO - Company data service started
+2026-12-22 15:37:17,294 - INFO - Database data retrieval started
+2026-12-22 15:37:17,466 - INFO - select pg_catalog.version()
+2026-12-22 15:37:17,466 - INFO - [raw sql] {}
+2026-12-22 15:37:17,477 - INFO - select current_schema()
+2026-12-22 15:37:17,477 - INFO - [raw sql] {}
+2026-12-22 15:37:17,486 - INFO - show standard_conforming_strings
+2026-12-22 15:37:17,486 - INFO - [raw sql] {}
+2026-12-22 15:37:17,489 - INFO - BEGIN (implicit)
+2026-12-22 15:37:17,501 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 15:37:17,501 - INFO - [generated in 0.00123s] {'symbol_1': 'MSFT'}
+2026-12-22 15:37:17,528 - INFO - SELECT income_statements.id, income_statements.company_id, income_statements.report_date, income_statements.operating_revenue, income_statements.gross_profit, income_statements.operating_income, income_statements.net_income, income_statements.cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s
+2026-12-22 15:37:17,529 - INFO - [generated in 0.00113s] {'company_id_1': 2}
+2026-12-22 15:37:17,540 - INFO - SELECT balance_sheets.id, balance_sheets.company_id, balance_sheets.report_date, balance_sheets.total_assets, balance_sheets.total_liabilities, balance_sheets.cash, balance_sheets.total_debt, balance_sheets.stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s
+2026-12-22 15:37:17,540 - INFO - [generated in 0.00085s] {'company_id_1': 2}
+2026-12-22 15:37:17,552 - INFO - SELECT cash_flows.id, cash_flows.company_id, cash_flows.report_date, cash_flows.operating_cash_flow, cash_flows.investing_cash_flow, cash_flows.financing_cash_flow, cash_flows.capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s
+2026-12-22 15:37:17,552 - INFO - [generated in 0.00089s] {'company_id_1': 2}
+2026-12-22 15:37:17,558 - INFO - SELECT stock_prices.id, stock_prices.company_id, stock_prices.report_date, stock_prices.open, stock_prices.high, stock_prices.low, stock_prices.close, stock_prices.volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s ORDER BY stock_prices.report_date DESC 
+ LIMIT %(param_1)s
+2026-12-22 15:37:17,561 - INFO - [generated in 0.00099s] {'company_id_1': 2, 'param_1': 100}
+2026-12-22 15:37:17,570 - INFO - ROLLBACK
+2026-12-22 15:37:20,166 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:37:20,172 - INFO - fundamental node completed
+2026-12-22 15:37:20,180 - INFO - technical node started
+2026-12-22 15:37:20,180 - INFO - user question:Analyse the financial performance 
+ company ticker:MSFT
+2026-12-22 15:37:20,180 - INFO - question length 55
+2026-12-22 15:37:20,764 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:37:20,772 - INFO - Technical tool started for MSFT
+2026-12-22 15:37:20,773 - INFO - Company data service started
+2026-12-22 15:37:20,773 - INFO - Database data retrieval started
+2026-12-22 15:37:20,870 - INFO - select pg_catalog.version()
+2026-12-22 15:37:20,870 - INFO - [raw sql] {}
+2026-12-22 15:37:20,870 - INFO - select current_schema()
+2026-12-22 15:37:20,870 - INFO - [raw sql] {}
+2026-12-22 15:37:20,870 - INFO - show standard_conforming_strings
+2026-12-22 15:37:20,878 - INFO - [raw sql] {}
+2026-12-22 15:37:20,878 - INFO - BEGIN (implicit)
+2026-12-22 15:37:20,881 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 15:37:20,882 - INFO - [generated in 0.00089s] {'symbol_1': 'MSFT'}
+2026-12-22 15:37:20,887 - INFO - SELECT income_statements.id, income_statements.company_id, income_statements.report_date, income_statements.operating_revenue, income_statements.gross_profit, income_statements.operating_income, income_statements.net_income, income_statements.cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s
+2026-12-22 15:37:20,887 - INFO - [generated in 0.00077s] {'company_id_1': 2}
+2026-12-22 15:37:20,893 - INFO - SELECT balance_sheets.id, balance_sheets.company_id, balance_sheets.report_date, balance_sheets.total_assets, balance_sheets.total_liabilities, balance_sheets.cash, balance_sheets.total_debt, balance_sheets.stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s
+2026-12-22 15:37:20,893 - INFO - [generated in 0.00061s] {'company_id_1': 2}
+2026-12-22 15:37:20,899 - INFO - SELECT cash_flows.id, cash_flows.company_id, cash_flows.report_date, cash_flows.operating_cash_flow, cash_flows.investing_cash_flow, cash_flows.financing_cash_flow, cash_flows.capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s
+2026-12-22 15:37:20,899 - INFO - [generated in 0.00076s] {'company_id_1': 2}
+2026-12-22 15:37:20,904 - INFO - SELECT stock_prices.id, stock_prices.company_id, stock_prices.report_date, stock_prices.open, stock_prices.high, stock_prices.low, stock_prices.close, stock_prices.volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s ORDER BY stock_prices.report_date DESC 
+ LIMIT %(param_1)s
+2026-12-22 15:37:20,904 - INFO - [generated in 0.00058s] {'company_id_1': 2, 'param_1': 100}
+2026-12-22 15:37:20,908 - INFO - ROLLBACK
+2026-12-22 15:37:23,175 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:37:23,181 - INFO - total message returned :4
+2026-12-22 15:37:23,183 - INFO - technical node completed
+2026-12-22 15:39:29,472 - INFO - database engine created successfully
+2026-12-22 15:39:31,200 - INFO - database engine created successfully
+2026-12-22 15:39:31,216 - INFO - fundamental node started
+2026-12-22 15:39:32,275 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:39:32,289 - INFO - fundamental node completed
+2026-12-22 15:39:32,289 - INFO - technical node started
+2026-12-22 15:39:32,289 - INFO - user question:how RELIANCE historical stock prices
+2026-12-22 15:39:32,289 - INFO - question length 36
+2026-12-22 15:39:32,865 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:39:32,872 - INFO - Technical tool started for RELIANCE.NS
+2026-12-22 15:39:32,872 - INFO - Company data service started
+2026-12-22 15:39:32,872 - INFO - Database data retrieval started
+2026-12-22 15:39:32,991 - INFO - select pg_catalog.version()
+2026-12-22 15:39:32,991 - INFO - [raw sql] {}
+2026-12-22 15:39:33,000 - INFO - select current_schema()
+2026-12-22 15:39:33,000 - INFO - [raw sql] {}
+2026-12-22 15:39:33,003 - INFO - show standard_conforming_strings
+2026-12-22 15:39:33,004 - INFO - [raw sql] {}
+2026-12-22 15:39:33,012 - INFO - BEGIN (implicit)
+2026-12-22 15:39:33,028 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 15:39:33,030 - INFO - [generated in 0.00117s] {'symbol_1': 'RELIANCE.NS'}
+2026-12-22 15:39:33,035 - WARNING - RELIANCE.NS not found in database
+2026-12-22 15:39:33,035 - INFO - ROLLBACK
+2026-12-22 15:39:33,038 - WARNING - RELIANCE.NS not found in database. Fetching from API
+2026-12-22 15:39:33,055 - INFO - Collector initialized: RELIANCE.NS
+2026-12-22 15:39:33,055 - INFO - company info collecting started..
+2026-12-22 15:39:33,904 - INFO - company info collected successfully
+2026-12-22 15:39:33,904 - INFO - company income statement collecting started...
+2026-12-22 15:39:34,210 - INFO - company balance sheet data collecting started..
+2026-12-22 15:39:34,536 - INFO - company cash flow statement data collecting started....
+2026-12-22 15:39:34,789 - INFO - Collector initialized: RELIANCE.NS
+2026-12-22 15:39:34,789 - INFO - company ohlcv data collecting started...
+2026-12-22 15:39:35,757 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-12-22 15:39:35,759 - ERROR - technical agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\technical_agent.py", line 38, in run
+    result = self.agent.invoke({
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4078, in invoke
+    for chunk in self.stream(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3126, in stream
+    for _ in runner.tick(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 215, in tick
+    run_with_retry(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 626, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 788, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 476, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1557, in model_node
+    model_response = _execute_model_sync(request)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1527, in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6006, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 581, in invoke
+    self.generate_prompt(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2099, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1839, in generate
+    self._generate_with_cache(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2256, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.APIStatusError: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01jm1nbeg9ezqa3sbpvywpbhc8` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8343, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+During task with name 'model' and id 'f9e7fd27-e063-cfe9-5b57-9118551c49a4'
+2026-12-22 15:43:49,910 - INFO - database engine created successfully
+2026-12-22 15:43:51,363 - INFO - database engine created successfully
+2026-12-22 15:43:51,378 - INFO - fundamental node started
+2026-12-22 15:43:52,375 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:43:52,409 - INFO - Fundamental tool started for TCS.NS
+2026-12-22 15:43:52,410 - INFO - Company data service started
+2026-12-22 15:43:52,410 - INFO - Database data retrieval started
+2026-12-22 15:43:52,554 - INFO - select pg_catalog.version()
+2026-12-22 15:43:52,554 - INFO - [raw sql] {}
+2026-12-22 15:43:52,554 - INFO - select current_schema()
+2026-12-22 15:43:52,554 - INFO - [raw sql] {}
+2026-12-22 15:43:52,559 - INFO - show standard_conforming_strings
+2026-12-22 15:43:52,560 - INFO - [raw sql] {}
+2026-12-22 15:43:52,561 - INFO - BEGIN (implicit)
+2026-12-22 15:43:52,576 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 15:43:52,576 - INFO - [generated in 0.00091s] {'symbol_1': 'TCS.NS'}
+2026-12-22 15:43:52,584 - WARNING - TCS.NS not found in database
+2026-12-22 15:43:52,584 - INFO - ROLLBACK
+2026-12-22 15:43:52,585 - WARNING - TCS.NS not found in database. Fetching from API
+2026-12-22 15:43:52,588 - INFO - Collector initialized: TCS.NS
+2026-12-22 15:43:52,588 - INFO - company info collecting started..
+2026-12-22 15:43:53,685 - INFO - company info collected successfully
+2026-12-22 15:43:53,685 - INFO - company income statement collecting started...
+2026-12-22 15:43:54,002 - INFO - company balance sheet data collecting started..
+2026-12-22 15:43:54,425 - INFO - company cash flow statement data collecting started....
+2026-12-22 15:43:54,676 - INFO - Collector initialized: TCS.NS
+2026-12-22 15:43:54,676 - INFO - company ohlcv data collecting started...
+2026-12-22 15:43:55,317 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-12-22 15:43:55,319 - ERROR - fundamental agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\fundamental_agent.py", line 34, in run
+    result = self.agent.invoke({
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4078, in invoke
+    for chunk in self.stream(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3126, in stream
+    for _ in runner.tick(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 215, in tick
+    run_with_retry(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 626, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 788, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 476, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1557, in model_node
+    model_response = _execute_model_sync(request)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1527, in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6006, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 581, in invoke
+    self.generate_prompt(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2099, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1839, in generate
+    self._generate_with_cache(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2256, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.APIStatusError: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01jm1nbeg9ezqa3sbpvywpbhc8` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8819, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+During task with name 'model' and id 'c1a51d67-8385-abf3-84c1-a5e86a0df1fd'
+2026-12-22 15:43:55,333 - INFO - fundamental node completed
+2026-12-22 15:43:55,333 - INFO - technical node started
+2026-12-22 15:43:55,333 - INFO - user question:What was TCS closing price last month?
+2026-12-22 15:43:55,333 - INFO - question length 38
+2026-12-22 15:43:56,261 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:43:56,267 - INFO - Technical tool started for TCS
+2026-12-22 15:43:56,267 - INFO - Company data service started
+2026-12-22 15:43:56,267 - INFO - Database data retrieval started
+2026-12-22 15:43:56,357 - INFO - select pg_catalog.version()
+2026-12-22 15:43:56,357 - INFO - [raw sql] {}
+2026-12-22 15:43:56,357 - INFO - select current_schema()
+2026-12-22 15:43:56,357 - INFO - [raw sql] {}
+2026-12-22 15:43:56,357 - INFO - show standard_conforming_strings
+2026-12-22 15:43:56,357 - INFO - [raw sql] {}
+2026-12-22 15:43:56,357 - INFO - BEGIN (implicit)
+2026-12-22 15:43:56,368 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 15:43:56,368 - INFO - [generated in 0.00117s] {'symbol_1': 'TCS'}
+2026-12-22 15:43:56,372 - WARNING - TCS not found in database
+2026-12-22 15:43:56,372 - INFO - ROLLBACK
+2026-12-22 15:43:56,375 - WARNING - TCS not found in database. Fetching from API
+2026-12-22 15:43:56,375 - INFO - Collector initialized: TCS
+2026-12-22 15:43:56,375 - INFO - company info collecting started..
+2026-12-22 15:43:56,923 - INFO - company info collected successfully
+2026-12-22 15:43:56,923 - INFO - company income statement collecting started...
+2026-12-22 15:43:57,070 - INFO - company balance sheet data collecting started..
+2026-12-22 15:43:57,210 - INFO - company cash flow statement data collecting started....
+2026-12-22 15:43:57,476 - INFO - Collector initialized: TCS
+2026-12-22 15:43:57,476 - INFO - company ohlcv data collecting started...
+2026-12-22 15:43:58,192 - ERROR - $TCS: No data found, symbol may be delisted
+2026-12-22 15:43:58,779 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:43:58,784 - INFO - Technical tool started for TCS.NS
+2026-12-22 15:43:58,784 - INFO - Company data service started
+2026-12-22 15:43:58,784 - INFO - Database data retrieval started
+2026-12-22 15:43:58,786 - INFO - BEGIN (implicit)
+2026-12-22 15:43:58,786 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 15:43:58,786 - INFO - [cached since 2.42s ago] {'symbol_1': 'TCS.NS'}
+2026-12-22 15:43:58,788 - WARNING - TCS.NS not found in database
+2026-12-22 15:43:58,790 - INFO - ROLLBACK
+2026-12-22 15:43:58,790 - WARNING - TCS.NS not found in database. Fetching from API
+2026-12-22 15:43:58,791 - INFO - Collector initialized: TCS.NS
+2026-12-22 15:43:58,791 - INFO - company info collecting started..
+2026-12-22 15:43:59,169 - INFO - company info collected successfully
+2026-12-22 15:43:59,169 - INFO - company income statement collecting started...
+2026-12-22 15:43:59,221 - INFO - company balance sheet data collecting started..
+2026-12-22 15:43:59,393 - INFO - company cash flow statement data collecting started....
+2026-12-22 15:43:59,474 - INFO - Collector initialized: TCS.NS
+2026-12-22 15:43:59,474 - INFO - company ohlcv data collecting started...
+2026-12-22 15:43:59,728 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-12-22 15:43:59,728 - ERROR - technical agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\technical_agent.py", line 38, in run
+    result = self.agent.invoke({
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4078, in invoke
+    for chunk in self.stream(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3126, in stream
+    for _ in runner.tick(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 215, in tick
+    run_with_retry(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 626, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 788, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 476, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1557, in model_node
+    model_response = _execute_model_sync(request)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1527, in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6006, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 581, in invoke
+    self.generate_prompt(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2099, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1839, in generate
+    self._generate_with_cache(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2256, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.APIStatusError: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01jm1nbeg9ezqa3sbpvywpbhc8` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9053, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+During task with name 'model' and id '3cc39dbe-3d36-3f72-017f-0dfad004d30d'
+2026-12-22 15:45:24,254 - INFO - database engine created successfully
+2026-12-22 15:45:25,870 - INFO - database engine created successfully
+2026-12-22 15:45:25,878 - INFO - fundamental node started
+2026-12-22 15:45:26,517 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:45:26,549 - INFO - fundamental node completed
+2026-12-22 15:45:26,549 - INFO - technical node started
+2026-12-22 15:45:26,549 - INFO - user question:What was TCS closing price last month?
+2026-12-22 15:45:26,549 - INFO - question length 38
+2026-12-22 15:45:27,136 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:45:27,146 - INFO - Technical tool started for TCS.NS
+2026-12-22 15:45:27,146 - INFO - Company data service started
+2026-12-22 15:45:27,146 - INFO - Database data retrieval started
+2026-12-22 15:45:27,326 - INFO - select pg_catalog.version()
+2026-12-22 15:45:27,326 - INFO - [raw sql] {}
+2026-12-22 15:45:27,332 - INFO - select current_schema()
+2026-12-22 15:45:27,334 - INFO - [raw sql] {}
+2026-12-22 15:45:27,339 - INFO - show standard_conforming_strings
+2026-12-22 15:45:27,339 - INFO - [raw sql] {}
+2026-12-22 15:45:27,344 - INFO - BEGIN (implicit)
+2026-12-22 15:45:27,352 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 15:45:27,356 - INFO - [generated in 0.00116s] {'symbol_1': 'TCS.NS'}
+2026-12-22 15:45:27,368 - WARNING - TCS.NS not found in database
+2026-12-22 15:45:27,368 - INFO - ROLLBACK
+2026-12-22 15:45:27,370 - WARNING - TCS.NS not found in database. Fetching from API
+2026-12-22 15:45:27,379 - INFO - Collector initialized: TCS.NS
+2026-12-22 15:45:27,379 - INFO - company info collecting started..
+2026-12-22 15:45:28,239 - INFO - company info collected successfully
+2026-12-22 15:45:28,239 - INFO - company income statement collecting started...
+2026-12-22 15:45:28,507 - INFO - company balance sheet data collecting started..
+2026-12-22 15:45:28,920 - INFO - company cash flow statement data collecting started....
+2026-12-22 15:45:29,178 - INFO - Collector initialized: TCS.NS
+2026-12-22 15:45:29,178 - INFO - company ohlcv data collecting started...
+2026-12-22 15:45:29,816 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 15:45:29,821 - INFO - Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-22 15:45:31,742 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:45:31,746 - INFO - Technical tool started for TCS.NS
+2026-12-22 15:45:31,746 - INFO - Company data service started
+2026-12-22 15:45:31,746 - INFO - Database data retrieval started
+2026-12-22 15:45:31,746 - INFO - BEGIN (implicit)
+2026-12-22 15:45:31,752 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-22 15:45:31,752 - INFO - [cached since 4.398s ago] {'symbol_1': 'TCS.NS'}
+2026-12-22 15:45:31,754 - WARNING - TCS.NS not found in database
+2026-12-22 15:45:31,755 - INFO - ROLLBACK
+2026-12-22 15:45:31,755 - WARNING - TCS.NS not found in database. Fetching from API
+2026-12-22 15:45:31,755 - INFO - Collector initialized: TCS.NS
+2026-12-22 15:45:31,755 - INFO - company info collecting started..
+2026-12-22 15:45:32,160 - INFO - company info collected successfully
+2026-12-22 15:45:32,160 - INFO - company income statement collecting started...
+2026-12-22 15:45:32,195 - INFO - company balance sheet data collecting started..
+2026-12-22 15:45:32,288 - INFO - company cash flow statement data collecting started....
+2026-12-22 15:45:32,332 - INFO - Collector initialized: TCS.NS
+2026-12-22 15:45:32,332 - INFO - company ohlcv data collecting started...
+2026-12-22 15:45:32,591 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2026-12-22 15:45:32,591 - ERROR - technical agent run failed
+Traceback (most recent call last):
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\src\agents\technical_agent.py", line 38, in run
+    result = self.agent.invoke({
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4078, in invoke
+    for chunk in self.stream(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3126, in stream
+    for _ in runner.tick(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 215, in tick
+    run_with_retry(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 626, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 788, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 476, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1557, in model_node
+    model_response = _execute_model_sync(request)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain\agents\factory.py", line 1527, in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6006, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 581, in invoke
+    self.generate_prompt(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2099, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1839, in generate
+    self._generate_with_cache(
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2256, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sanoj\Multi-Agent-Finance-Research-Analysis-System\Backend\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.APIStatusError: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-120b` in organization `org_01jm1nbeg9ezqa3sbpvywpbhc8` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 14618, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+During task with name 'model' and id 'f81ede09-61d3-7e91-ebd2-fec18093a7a6'
