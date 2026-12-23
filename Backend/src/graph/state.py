@@ -6,10 +6,12 @@ class FinanceState(TypedDict,total=False):
 
     ticker:str
 
+    route:str
+
     fundamental_data:dict
 
     technical_data:dict
 
-    final_report: str
+    report: str
 
     error:str

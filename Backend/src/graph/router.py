@@ -18,7 +18,7 @@ class FinanceQueryRouter:
         )
 
 
-    def routes(self,question):
+    def route(self,question):
 
         result = self.router_llm.invoke([
             {

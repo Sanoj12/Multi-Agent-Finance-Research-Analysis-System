@@ -4,7 +4,7 @@ ROUTER_PROMPT = """
 
 you are a query router for a financial research system.
 
-your task is to identify with financial agent is rquired to answer the users question.
+your task is to identify with financial agent is required to answer the users question.
 
 routes:
 

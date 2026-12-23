@@ -69,3 +69,28 @@ def route_node(state:FinanceState):
     return{
         "route":route
     }
+
+
+
+def report_generator_node(state: FinanceState):
+
+    logger.info("Report generator started")
+
+    user_query = state.get("user_query")
+    ticker = state.get("ticker")
+    fundamental_data = state.get("fundamental_data")
+    technical_data = state.get("technical_data")
+
+    report={
+        "user_query":user_query,
+        "ticker":ticker,
+        "fundamental_analysis":fundamental_data,
+        "technical_analysis":technical_data,
+        "summary":None
+    }
+
+    logger.info("financial final report generated succesfully")
+
+    return{
+        "report":report
+    }
