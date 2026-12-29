@@ -26,8 +26,8 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Setup uv
-        uses: astral-sh/setup-uv@v10
+      -  name: Setup uv
+         uses: astral-sh/setup-uv@v6
 
       - name: Install Backend Dependencies
         working-directory: ./Backend

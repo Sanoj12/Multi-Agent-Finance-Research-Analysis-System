@@ -13,7 +13,13 @@ export type ChartItem = {
     volume?: FinancialValue;
 };
 
+export type CompanyInfo = {
+  longName?: string;
+  sector?: string;
+  industry?: string;
+};
 export type ChartData = {
+    company_info:CompanyInfo;
     income_statement?: ChartItem[];
     balance_sheet?: ChartItem[];
     cash_flow?: ChartItem[];

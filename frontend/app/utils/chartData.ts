@@ -2,7 +2,7 @@ import type {
     ChartResponse,
     ChartItem,
     ChartPoint,
-    FinancialValue
+    
 } from "@/app/types/finance";
 
 export function getChartData(

@@ -6,9 +6,23 @@ import Navbar from "../components/Navbar";
 
 import { useEffect, useState } from "react";
 import FinancialChart from "../components/charts/FinancialChart";
+import type {
+  FinancialValue,
+  ChartResponse
+} from "@/app/types/finance";
+
+
+type AnalysisResponse = ChartResponse & {
+   fundamental_analysis?:ChartResponse["fundamental_data"]
+   technical_analysis?:ChartResponse["technical_data"];
+   report?:{
+    summary?:string
+   };
+   sumaary?:string;
+}
 
 type Saved = {
-  data: any;
+  data?: AnalysisResponse;
   ticker: string;
   query: string;
 };
@@ -56,7 +70,7 @@ export default function DashboardPage() {
   const { ticker, query } = saved;
 
   // Extract complete API response
-  const response = saved.data?.data ?? saved.data;
+  const response = saved.data;
 
   // Fundamental data
   const fundamental =
@@ -134,7 +148,7 @@ export default function DashboardPage() {
   ];
 
   // Financial value formatter
-  const formatCrores = (value: any) => {
+  const formatCrores = (value?: FinancialValue) => {
     if (value == null || !Number.isFinite(Number(value))) {
       return "N/A";
     }
@@ -147,7 +161,7 @@ export default function DashboardPage() {
   };
 
   // Technical value formatter
-  const formatTechnicalValue = (value: any) => {
+  const formatTechnicalValue = (value?: FinancialValue) => {
     if (value == null || !Number.isFinite(Number(value))) {
       return "N/A";
     }
@@ -160,7 +174,7 @@ export default function DashboardPage() {
   // AI summary
   const summary =
     response.report?.summary ??
-    response.summary ??
+    response.report?.summary ??
     saved.data?.report?.summary ??
     "No summary returned";
 

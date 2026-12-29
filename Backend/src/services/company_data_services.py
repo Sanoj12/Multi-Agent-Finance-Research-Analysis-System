@@ -312,11 +312,13 @@ class CompanyDataService:
                     stock_data = [
                         {
                             "date": str(record.report_date),
-                            "open": float(record.open),
-                            "high": float(record.high),
-                            "low": float(record.low),
-                            "close": float(record.close),
-                            "volume": record.volume
+                            "open": float(record.open) if record.open is not None else None,
+                            "high": float(record.high) if record.high is not None else None,
+                            "low": float(record.low) if record.low is not None else None,
+
+                            "close": float(record.close) if record.close is not None else None,
+
+                            "volume": int(record.volume) if record.volume is not None else None
                         }
                         for record in stock
                     ]
