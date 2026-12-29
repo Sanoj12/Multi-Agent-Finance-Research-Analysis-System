@@ -33,9 +33,10 @@ const card =
 export default function DashboardPage() {
   const [saved, setSaved] = useState<Saved | null>(null);
   const [loading, setLoading] = useState(true);
+  
 
-  // Load financial data
   useEffect(() => {
+  const timer = setTimeout(() => {
     try {
       const storedData = sessionStorage.getItem("financeResult");
 
@@ -47,7 +48,11 @@ export default function DashboardPage() {
     } finally {
       setLoading(false);
     }
-  }, []);
+  }, 0);
+
+  return () => clearTimeout(timer);
+}, []);
+ 
 
   // Loading state
   if (loading) {
