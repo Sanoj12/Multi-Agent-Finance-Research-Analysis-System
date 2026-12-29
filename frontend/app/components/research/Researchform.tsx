@@ -33,8 +33,11 @@ export default function ResearchForm() {
   setError("");
   
   try {
+    
+    const API_URL = process.env.NEXT_PUBLIC_API_URL?.replace(/\/+$/, "");
+    
     const response = await fetch(
-      `${process.env.NEXT_PUBLIC_API_URL}/api/analyze`,
+      `${API_URL}/api/analyze`,
       {
         method: "POST",
         headers: {
