@@ -15373,3 +15373,679 @@ WHERE stock_prices.company_id = %(company_id_1)s ORDER BY stock_prices.report_da
 2026-12-29 16:31:52,885 - INFO - Report generator started
 2026-12-29 16:31:54,026 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 2026-12-29 16:31:54,026 - INFO - financial final report generated succesfully
+2026-12-29 16:44:48,250 - INFO - query router started
+2026-12-29 16:44:48,844 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:44:48,859 - INFO - selected route:fundamental
+2026-12-29 16:44:48,865 - INFO - fundamental node started
+2026-12-29 16:44:48,865 - INFO - Company data service started
+2026-12-29 16:44:48,865 - INFO - Database data retrieval started
+2026-12-29 16:44:49,068 - INFO - select pg_catalog.version()
+2026-12-29 16:44:49,068 - INFO - [raw sql] {}
+2026-12-29 16:44:49,086 - INFO - select current_schema()
+2026-12-29 16:44:49,086 - INFO - [raw sql] {}
+2026-12-29 16:44:49,088 - INFO - show standard_conforming_strings
+2026-12-29 16:44:49,088 - INFO - [raw sql] {}
+2026-12-29 16:44:49,088 - INFO - BEGIN (implicit)
+2026-12-29 16:44:49,101 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-29 16:44:49,101 - INFO - [generated in 0.00098s] {'symbol_1': 'RELIANCE.NS'}
+2026-12-29 16:44:49,106 - WARNING - RELIANCE.NS not found in database
+2026-12-29 16:44:49,106 - INFO - ROLLBACK
+2026-12-29 16:44:49,108 - WARNING - RELIANCE.NS not found in database. Fetching from API
+2026-12-29 16:44:49,129 - INFO - Collector initialized: RELIANCE.NS
+2026-12-29 16:44:49,129 - INFO - company info collecting started..
+2026-12-29 16:44:50,029 - INFO - company info collected successfully
+2026-12-29 16:44:50,029 - INFO - company income statement collecting started...
+2026-12-29 16:44:50,446 - INFO - company balance sheet data collecting started..
+2026-12-29 16:44:50,694 - INFO - company cash flow statement data collecting started....
+2026-12-29 16:44:51,042 - INFO - Collector initialized: RELIANCE.NS
+2026-12-29 16:44:51,042 - INFO - company ohlcv data collecting started...
+2026-12-29 16:44:51,481 - INFO - database engine created successfully
+2026-12-29 16:44:51,482 - INFO - Saving company data to PostgreSQL
+2026-12-29 16:44:51,482 - INFO - Company information insertion started
+2026-12-29 16:44:51,550 - INFO - select pg_catalog.version()
+2026-12-29 16:44:51,550 - INFO - [raw sql] {}
+2026-12-29 16:44:51,551 - INFO - select current_schema()
+2026-12-29 16:44:51,551 - INFO - [raw sql] {}
+2026-12-29 16:44:51,554 - INFO - show standard_conforming_strings
+2026-12-29 16:44:51,554 - INFO - [raw sql] {}
+2026-12-29 16:44:51,556 - INFO - BEGIN (implicit)
+2026-12-29 16:44:51,561 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,561 - INFO - [generated in 0.00068s] {'symbol_1': 'RELIANCE.NS', 'param_1': 1}
+2026-12-29 16:44:51,572 - INFO - INSERT INTO company_info (symbol, "longName", sector, industry) VALUES (%(symbol)s, %(longName)s, %(sector)s, %(industry)s) RETURNING company_info.id
+2026-12-29 16:44:51,575 - INFO - [generated in 0.00048s] {'symbol': 'RELIANCE.NS', 'longName': 'Reliance Industries Limited', 'sector': 'Energy', 'industry': 'Oil & Gas Refining & Marketing'}
+2026-12-29 16:44:51,584 - INFO - COMMIT
+2026-12-29 16:44:51,591 - INFO - Company information inserted successfully
+2026-12-29 16:44:51,591 - INFO - Income statement insertion started
+2026-12-29 16:44:51,593 - INFO - BEGIN (implicit)
+2026-12-29 16:44:51,593 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,593 - INFO - [cached since 0.03323s ago] {'symbol_1': 'RELIANCE.NS', 'param_1': 1}
+2026-12-29 16:44:51,600 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,600 - INFO - [generated in 0.00087s] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,606 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,606 - INFO - [cached since 0.007714s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2025, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,611 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,611 - INFO - [cached since 0.01075s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2024, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,613 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,614 - INFO - [cached since 0.01369s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2023, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,617 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,617 - INFO - [cached since 0.01744s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2022, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,622 - INFO - INSERT INTO income_statements (company_id, report_date, operating_revenue, gross_profit, operating_income, net_income, cost_of_revenue) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 2), p3::NUMERIC(20, 2), p4::NUMERIC(20, 2), p5::NUMERIC(20, 2), p6:: ... 857 characters truncated ...  p6, sen_counter) ORDER BY sen_counter RETURNING income_statements.id, income_statements.id AS id__1
+2026-12-29 16:44:51,622 - INFO - [generated in 0.00024s (insertmanyvalues) 1/1 (ordered)] {'operating_income__0': Decimal('1213770000000.0'), 'operating_revenue__0': Decimal('10572190000000.0'), 'gross_profit__0': Decimal('2703950000000.0'), 'cost_of_revenue__0': Decimal('7868240000000.0'), 'report_date__0': datetime.date(2026, 3, 31), 'company_id__0': 9, 'net_income__0': Decimal('807750000000.0'), 'operating_income__1': Decimal('1124620000000.0'), 'operating_revenue__1': Decimal('9646930000000.0'), 'gross_profit__1': Decimal('2420060000000.0'), 'cost_of_revenue__1': Decimal('7226870000000.0'), 'report_date__1': datetime.date(2025, 3, 31), 'company_id__1': 9, 'net_income__1': Decimal('696480000000.0'), 'operating_income__2': Decimal('1116660000000.0'), 'operating_revenue__2': Decimal('9010640000000.0'), 'gross_profit__2': Decimal('2264650000000.0'), 'cost_of_revenue__2': Decimal('6745990000000.0'), 'report_date__2': datetime.date(2024, 3, 31), 'company_id__2': 9, 'net_income__2': Decimal('696210000000.0'), 'operating_income__3': Decimal('1020150000000.0'), 'operating_revenue__3': Decimal('8778350000000.0'), 'gross_profit__3': Decimal('2059370000000.0'), 'cost_of_revenue__3': Decimal('6718980000000.0'), 'report_date__3': datetime.date(2023, 3, 31), 'company_id__3': 9, 'net_income__3': Decimal('667020000000.0'), 'operating_income__4': None, 'operating_revenue__4': None, 'gross_profit__4': None, 'cost_of_revenue__4': None, 'report_date__4': datetime.date(2022, 3, 31), 'company_id__4': 9, 'net_income__4': None}
+2026-12-29 16:44:51,632 - INFO - COMMIT
+2026-12-29 16:44:51,632 - INFO - 5 income statement records inserted successfully
+2026-12-29 16:44:51,632 - INFO - Balance sheet insertion started
+2026-12-29 16:44:51,636 - INFO - BEGIN (implicit)
+2026-12-29 16:44:51,638 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,638 - INFO - [cached since 0.07683s ago] {'symbol_1': 'RELIANCE.NS', 'param_1': 1}
+2026-12-29 16:44:51,643 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,643 - INFO - [generated in 0.00051s] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,643 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,643 - INFO - [cached since 0.003888s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2025, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,649 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,649 - INFO - [cached since 0.006505s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2024, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,649 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,649 - INFO - [cached since 0.009566s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2023, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,657 - INFO - INSERT INTO balance_sheets (company_id, report_date, total_assets, total_liabilities, cash, total_debt, stockholders_equity) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 2), p3::NUMERIC(20, 2), p4::NUMERIC(20, 2), p5::NUMERIC(20, 2), p6::NUMERIC(20, ... 649 characters truncated ... 4, p5, p6, sen_counter) ORDER BY sen_counter RETURNING balance_sheets.id, balance_sheets.id AS id__1
+2026-12-29 16:44:51,657 - INFO - [generated in 0.00018s (insertmanyvalues) 1/1 (ordered)] {'total_liabilities__0': None, 'report_date__0': datetime.date(2026, 3, 31), 'company_id__0': 9, 'cash__0': None, 'total_assets__0': Decimal('21781400000000.0'), 'stockholders_equity__0': Decimal('9040300000000.0'), 'total_debt__0': Decimal('3980000000000.0'), 'total_liabilities__1': None, 'report_date__1': datetime.date(2025, 3, 31), 'company_id__1': 9, 'cash__1': None, 'total_assets__1': Decimal('19501210000000.0'), 'stockholders_equity__1': Decimal('8432000000000.0'), 'total_debt__1': Decimal('3695750000000.0'), 'total_liabilities__2': None, 'report_date__2': datetime.date(2024, 3, 31), 'company_id__2': 9, 'cash__2': None, 'total_assets__2': Decimal('17559860000000.0'), 'stockholders_equity__2': Decimal('7934810000000.0'), 'total_debt__2': Decimal('3461420000000.0'), 'total_liabilities__3': None, 'report_date__3': datetime.date(2023, 3, 31), 'company_id__3': 9, 'cash__3': None, 'total_assets__3': Decimal('16074310000000.0'), 'stockholders_equity__3': Decimal('7158720000000.0'), 'total_debt__3': Decimal('3343920000000.0')}
+2026-12-29 16:44:51,662 - INFO - COMMIT
+2026-12-29 16:44:51,664 - INFO - 4 balance sheet records inserted successfully
+2026-12-29 16:44:51,664 - INFO - Cash flow insertion started
+2026-12-29 16:44:51,665 - INFO - BEGIN (implicit)
+2026-12-29 16:44:51,666 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,666 - INFO - [cached since 0.1054s ago] {'symbol_1': 'RELIANCE.NS', 'param_1': 1}
+2026-12-29 16:44:51,671 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,671 - INFO - [generated in 0.00045s] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,673 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,673 - INFO - [cached since 0.004642s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2025, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,673 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,673 - INFO - [cached since 0.007105s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2024, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,673 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,682 - INFO - [cached since 0.01013s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2023, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,682 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,682 - INFO - [cached since 0.01269s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2022, 3, 31), 'param_1': 1}
+2026-12-29 16:44:51,688 - INFO - INSERT INTO cash_flows (company_id, report_date, operating_cash_flow, investing_cash_flow, financing_cash_flow, capital_expenditure) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 2), p3::NUMERIC(20, 2), p4::NUMERIC(20, 2), p5::NUMERIC(20, 2) FROM (VA ... 801 characters truncated ... 1, p2, p3, p4, p5, sen_counter) ORDER BY sen_counter RETURNING cash_flows.id, cash_flows.id AS id__1
+2026-12-29 16:44:51,689 - INFO - [generated in 0.00018s (insertmanyvalues) 1/1 (ordered)] {'financing_cash_flow__0': Decimal('-515490000000.0'), 'capital_expenditure__0': Decimal('-1229160000000.0'), 'report_date__0': datetime.date(2026, 3, 31), 'company_id__0': 9, 'operating_cash_flow__0': Decimal('1921130000000.0'), 'investing_cash_flow__0': Decimal('-1010890000000.0'), 'financing_cash_flow__1': Decimal('-318910000000.0'), 'capital_expenditure__1': Decimal('-1399670000000.0'), 'report_date__1': datetime.date(2025, 3, 31), 'company_id__1': 9, 'operating_cash_flow__1': Decimal('1787030000000.0'), 'investing_cash_flow__1': Decimal('-1375350000000.0'), 'financing_cash_flow__2': Decimal('-166460000000.0'), 'capital_expenditure__2': Decimal('-1528830000000.0'), 'report_date__2': datetime.date(2024, 3, 31), 'company_id__2': 9, 'operating_cash_flow__2': Decimal('1587880000000.0'), 'investing_cash_flow__2': Decimal('-1135810000000.0'), 'financing_cash_flow__3': Decimal('104550000000.0'), 'capital_expenditure__3': Decimal('-1409880000000.0'), 'report_date__3': datetime.date(2023, 3, 31), 'company_id__3': 9, 'operating_cash_flow__3': Decimal('1150320000000.0'), 'investing_cash_flow__3': Decimal('-912350000000.0'), 'financing_cash_flow__4': None, 'capital_expenditure__4': None, 'report_date__4': datetime.date(2022, 3, 31), 'company_id__4': 9, 'operating_cash_flow__4': None, 'investing_cash_flow__4': None}
+2026-12-29 16:44:51,691 - INFO - COMMIT
+2026-12-29 16:44:51,693 - INFO - 5 cash flow records inserted successfully
+2026-12-29 16:44:51,693 - INFO - Stock data insertion started
+2026-12-29 16:44:51,693 - INFO - BEGIN (implicit)
+2026-12-29 16:44:51,693 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,693 - INFO - [cached since 0.1347s ago] {'symbol_1': 'RELIANCE.NS', 'param_1': 1}
+2026-12-29 16:44:51,693 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,693 - INFO - [generated in 0.00051s] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 11, 30), 'param_1': 1}
+2026-12-29 16:44:51,693 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,693 - INFO - [cached since 0.004783s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 1), 'param_1': 1}
+2026-12-29 16:44:51,707 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,707 - INFO - [cached since 0.007812s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 2), 'param_1': 1}
+2026-12-29 16:44:51,707 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,707 - INFO - [cached since 0.01068s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 3), 'param_1': 1}
+2026-12-29 16:44:51,714 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,715 - INFO - [cached since 0.01365s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 4), 'param_1': 1}
+2026-12-29 16:44:51,715 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,715 - INFO - [cached since 0.0173s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 7), 'param_1': 1}
+2026-12-29 16:44:51,715 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,715 - INFO - [cached since 0.01974s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 8), 'param_1': 1}
+2026-12-29 16:44:51,723 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,723 - INFO - [cached since 0.02292s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 9), 'param_1': 1}
+2026-12-29 16:44:51,726 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,726 - INFO - [cached since 0.02537s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 10), 'param_1': 1}
+2026-12-29 16:44:51,726 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,726 - INFO - [cached since 0.02828s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 11), 'param_1': 1}
+2026-12-29 16:44:51,731 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,732 - INFO - [cached since 0.03104s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 14), 'param_1': 1}
+2026-12-29 16:44:51,732 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,732 - INFO - [cached since 0.03408s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 15), 'param_1': 1}
+2026-12-29 16:44:51,738 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,738 - INFO - [cached since 0.03697s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 16), 'param_1': 1}
+2026-12-29 16:44:51,741 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,741 - INFO - [cached since 0.04116s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 17), 'param_1': 1}
+2026-12-29 16:44:51,741 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,741 - INFO - [cached since 0.0437s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 18), 'param_1': 1}
+2026-12-29 16:44:51,741 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,741 - INFO - [cached since 0.04665s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 21), 'param_1': 1}
+2026-12-29 16:44:51,749 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,749 - INFO - [cached since 0.04912s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 22), 'param_1': 1}
+2026-12-29 16:44:51,751 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,751 - INFO - [cached since 0.05173s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 23), 'param_1': 1}
+2026-12-29 16:44:51,754 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,754 - INFO - [cached since 0.05415s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 24), 'param_1': 1}
+2026-12-29 16:44:51,757 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,757 - INFO - [cached since 0.05681s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 28), 'param_1': 1}
+2026-12-29 16:44:51,757 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:44:51,757 - INFO - [cached since 0.05938s ago] {'company_id_1': 9, 'report_date_1': datetime.date(2026, 12, 29), 'param_1': 1}
+2026-12-29 16:44:51,765 - INFO - INSERT INTO stock_prices (company_id, report_date, open, high, low, close, volume) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 4), p3::NUMERIC(20, 4), p4::NUMERIC(20, 4), p5::NUMERIC(20, 4), p6::BIGINT FROM (VALUES (%(company_id__0)s, %(report_date ... 2410 characters truncated ... 3, p4, p5, p6, sen_counter) ORDER BY sen_counter RETURNING stock_prices.id, stock_prices.id AS id__1
+2026-12-29 16:44:51,765 - INFO - [generated in 0.00025s (insertmanyvalues) 1/1 (ordered)] {'high__0': 1391.0, 'report_date__0': datetime.date(2026, 11, 30), 'company_id__0': 9, 'close__0': 1383.4000244140625, 'volume__0': 13388167, 'low__0': 1373.699951171875, 'open__0': 1389.0, 'high__1': 1388.0, 'report_date__1': datetime.date(2026, 12, 1), 'company_id__1': 9, 'close__1': 1369.0999755859375, 'volume__1': 20591561, 'low__1': 1367.699951171875, 'open__1': 1378.0, 'high__2': 1368.0, 'report_date__2': datetime.date(2026, 12, 2), 'company_id__2': 9, 'close__2': 1349.0999755859375, 'volume__2': 16139138, 'low__2': 1340.0, 'open__2': 1362.0999755859375, 'high__3': 1360.4000244140625, 'report_date__3': datetime.date(2026, 12, 3), 'company_id__3': 9, 'close__3': 1335.699951171875, 'volume__3': 25838580, 'low__3': 1330.5, 'open__3': 1358.0999755859375, 'high__4': 1346.699951171875, 'report_date__4': datetime.date(2026, 12, 4), 'company_id__4': 9, 'close__4': 1341.5999755859375, 'volume__4': 16641669, 'low__4': 1322.5999755859375, 'open__4': 1335.5, 'high__5': 1348.800048828125, 'report_date__5': datetime.date(2026, 12, 7), 'company_id__5': 9, 'close__5': 1339.0, 'volume__5': 18515939, 'low__5': 1319.300048828125, 'open__5': 1337.199951171875, 'high__6': 1341.5, 'report_date__6': datetime.date(2026, 12, 8), 'company_id__6': 9, 'close__6': 1327.0999755859375, 'volume__6': 23141171, 'low__6': 1321.0, 'open__6': 1329.9000244140625, 'high__7': 1326.4000244140625 ... 47 parameters truncated ... 'open__13': 1241.0999755859375, 'high__14': 1261.0, 'report_date__14': datetime.date(2026, 12, 18), 'company_id__14': 9, 'close__14': 1246.0, 'volume__14': 14151721, 'low__14': 1239.199951171875, 'open__14': 1247.9000244140625, 'high__15': 1247.5999755859375, 'report_date__15': datetime.date(2026, 12, 21), 'company_id__15': 9, 'close__15': 1235.5, 'volume__15': 11049162, 'low__15': 1229.199951171875, 'open__15': 1244.5999755859375, 'high__16': 1237.5, 'report_date__16': datetime.date(2026, 12, 22), 'company_id__16': 9, 'close__16': 1235.0, 'volume__16': 8660628, 'low__16': 1219.199951171875, 'open__16': 1234.5999755859375, 'high__17': 1235.800048828125, 'report_date__17': datetime.date(2026, 12, 23), 'company_id__17': 9, 'close__17': 1235.0, 'volume__17': 6463204, 'low__17': 1223.4000244140625, 'open__17': 1235.0, 'high__18': 1235.5999755859375, 'report_date__18': datetime.date(2026, 12, 24), 'company_id__18': 9, 'close__18': 1228.800048828125, 'volume__18': 8846107, 'low__18': 1223.0, 'open__18': 1235.0, 'high__19': 1237.699951171875, 'report_date__19': datetime.date(2026, 12, 28), 'company_id__19': 9, 'close__19': 1230.4000244140625, 'volume__19': 7298496, 'low__19': 1220.0999755859375, 'open__19': 1228.0, 'high__20': 1231.0, 'report_date__20': datetime.date(2026, 12, 29), 'company_id__20': 9, 'close__20': 1221.0, 'volume__20': 10427872, 'low__20': 1212.800048828125, 'open__20': 1231.0}
+2026-12-29 16:44:51,771 - INFO - COMMIT
+2026-12-29 16:44:51,771 - INFO - 21 stock records inserted successfully
+2026-12-29 16:44:51,771 - INFO - RELIANCE.NS data saved successfully
+2026-12-29 16:44:51,774 - INFO - database engine connection closed
+2026-12-29 16:44:51,774 - INFO - Database connection closed
+2026-12-29 16:44:52,390 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:44:52,398 - INFO - fundamental node completed
+2026-12-29 16:44:52,423 - INFO - Report generator started
+2026-12-29 16:44:54,590 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:44:54,590 - INFO - financial final report generated succesfully
+2026-12-29 16:45:28,039 - INFO - query router started
+2026-12-29 16:45:28,374 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:45:28,374 - INFO - selected route:fundamental
+2026-12-29 16:45:28,374 - INFO - fundamental node started
+2026-12-29 16:45:28,374 - INFO - Company data service started
+2026-12-29 16:45:28,374 - INFO - Database data retrieval started
+2026-12-29 16:45:28,374 - INFO - BEGIN (implicit)
+2026-12-29 16:45:28,374 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-29 16:45:28,374 - INFO - [cached since 39.28s ago] {'symbol_1': 'MSFT'}
+2026-12-29 16:45:28,393 - INFO - SELECT income_statements.id, income_statements.company_id, income_statements.report_date, income_statements.operating_revenue, income_statements.gross_profit, income_statements.operating_income, income_statements.net_income, income_statements.cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s
+2026-12-29 16:45:28,393 - INFO - [generated in 0.00045s] {'company_id_1': 2}
+2026-12-29 16:45:28,393 - INFO - SELECT balance_sheets.id, balance_sheets.company_id, balance_sheets.report_date, balance_sheets.total_assets, balance_sheets.total_liabilities, balance_sheets.cash, balance_sheets.total_debt, balance_sheets.stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s
+2026-12-29 16:45:28,393 - INFO - [generated in 0.00036s] {'company_id_1': 2}
+2026-12-29 16:45:28,393 - INFO - SELECT cash_flows.id, cash_flows.company_id, cash_flows.report_date, cash_flows.operating_cash_flow, cash_flows.investing_cash_flow, cash_flows.financing_cash_flow, cash_flows.capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s
+2026-12-29 16:45:28,393 - INFO - [generated in 0.00038s] {'company_id_1': 2}
+2026-12-29 16:45:28,405 - INFO - SELECT stock_prices.id, stock_prices.company_id, stock_prices.report_date, stock_prices.open, stock_prices.high, stock_prices.low, stock_prices.close, stock_prices.volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s ORDER BY stock_prices.report_date DESC 
+ LIMIT %(param_1)s
+2026-12-29 16:45:28,405 - INFO - [generated in 0.00054s] {'company_id_1': 2, 'param_1': 100}
+2026-12-29 16:45:28,407 - INFO - ROLLBACK
+2026-12-29 16:45:28,938 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:45:28,938 - INFO - fundamental node completed
+2026-12-29 16:45:28,938 - INFO - Report generator started
+2026-12-29 16:45:31,251 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:45:31,276 - INFO - financial final report generated succesfully
+2026-12-29 16:45:46,755 - INFO - query router started
+2026-12-29 16:45:46,977 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:45:46,980 - INFO - selected route:fundamental
+2026-12-29 16:45:46,982 - INFO - fundamental node started
+2026-12-29 16:45:46,982 - INFO - Company data service started
+2026-12-29 16:45:46,982 - INFO - Database data retrieval started
+2026-12-29 16:45:46,983 - INFO - BEGIN (implicit)
+2026-12-29 16:45:46,984 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-29 16:45:46,984 - INFO - [cached since 57.88s ago] {'symbol_1': 'WIPRO.NS'}
+2026-12-29 16:45:46,985 - WARNING - WIPRO.NS not found in database
+2026-12-29 16:45:46,985 - INFO - ROLLBACK
+2026-12-29 16:45:46,985 - WARNING - WIPRO.NS not found in database. Fetching from API
+2026-12-29 16:45:46,985 - INFO - Collector initialized: WIPRO.NS
+2026-12-29 16:45:46,985 - INFO - company info collecting started..
+2026-12-29 16:45:47,408 - INFO - company info collected successfully
+2026-12-29 16:45:47,408 - INFO - company income statement collecting started...
+2026-12-29 16:45:47,662 - INFO - company balance sheet data collecting started..
+2026-12-29 16:45:48,203 - INFO - company cash flow statement data collecting started....
+2026-12-29 16:45:48,452 - INFO - Collector initialized: WIPRO.NS
+2026-12-29 16:45:48,452 - INFO - company ohlcv data collecting started...
+2026-12-29 16:45:48,737 - INFO - database engine created successfully
+2026-12-29 16:45:48,737 - INFO - Saving company data to PostgreSQL
+2026-12-29 16:45:48,737 - INFO - Company information insertion started
+2026-12-29 16:45:48,786 - INFO - select pg_catalog.version()
+2026-12-29 16:45:48,786 - INFO - [raw sql] {}
+2026-12-29 16:45:48,796 - INFO - select current_schema()
+2026-12-29 16:45:48,796 - INFO - [raw sql] {}
+2026-12-29 16:45:48,796 - INFO - show standard_conforming_strings
+2026-12-29 16:45:48,796 - INFO - [raw sql] {}
+2026-12-29 16:45:48,796 - INFO - BEGIN (implicit)
+2026-12-29 16:45:48,799 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,799 - INFO - [generated in 0.00051s] {'symbol_1': 'WIPRO.NS', 'param_1': 1}
+2026-12-29 16:45:48,802 - INFO - INSERT INTO company_info (symbol, "longName", sector, industry) VALUES (%(symbol)s, %(longName)s, %(sector)s, %(industry)s) RETURNING company_info.id
+2026-12-29 16:45:48,802 - INFO - [generated in 0.00044s] {'symbol': 'WIPRO.NS', 'longName': 'Wipro Limited', 'sector': 'Technology', 'industry': 'Information Technology Services'}
+2026-12-29 16:45:48,802 - INFO - COMMIT
+2026-12-29 16:45:48,802 - INFO - Company information inserted successfully
+2026-12-29 16:45:48,802 - INFO - Income statement insertion started
+2026-12-29 16:45:48,809 - INFO - BEGIN (implicit)
+2026-12-29 16:45:48,809 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,811 - INFO - [cached since 0.01073s ago] {'symbol_1': 'WIPRO.NS', 'param_1': 1}
+2026-12-29 16:45:48,813 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,813 - INFO - [generated in 0.00047s] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,818 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,818 - INFO - [cached since 0.004307s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2025, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,818 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,822 - INFO - [cached since 0.007999s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2024, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,826 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,826 - INFO - [cached since 0.01258s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2023, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,830 - INFO - SELECT income_statements.id AS income_statements_id, income_statements.company_id AS income_statements_company_id, income_statements.report_date AS income_statements_report_date, income_statements.operating_revenue AS income_statements_operating_revenue, income_statements.gross_profit AS income_statements_gross_profit, income_statements.operating_income AS income_statements_operating_income, income_statements.net_income AS income_statements_net_income, income_statements.cost_of_revenue AS income_statements_cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s AND income_statements.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,830 - INFO - [cached since 0.01656s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2022, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,838 - INFO - INSERT INTO income_statements (company_id, report_date, operating_revenue, gross_profit, operating_income, net_income, cost_of_revenue) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 2), p3::NUMERIC(20, 2), p4::NUMERIC(20, 2), p5::NUMERIC(20, 2), p6:: ... 857 characters truncated ...  p6, sen_counter) ORDER BY sen_counter RETURNING income_statements.id, income_statements.id AS id__1
+2026-12-29 16:45:48,840 - INFO - [generated in 0.00020s (insertmanyvalues) 1/1 (ordered)] {'operating_income__0': Decimal('149126000000.0'), 'operating_revenue__0': Decimal('926240000000.0'), 'gross_profit__0': Decimal('270048000000.0'), 'cost_of_revenue__0': Decimal('656192000000.0'), 'report_date__0': datetime.date(2026, 3, 31), 'company_id__0': 10, 'net_income__0': Decimal('131974000000.0'), 'operating_income__1': Decimal('150686000000.0'), 'operating_revenue__1': Decimal('890884000000.0'), 'gross_profit__1': Decimal('273082000000.0'), 'cost_of_revenue__1': Decimal('617802000000.0'), 'report_date__1': datetime.date(2025, 3, 31), 'company_id__1': 10, 'net_income__1': Decimal('131354000000.0'), 'operating_income__2': Decimal('135759000000.0'), 'operating_revenue__2': Decimal('897603000000.0'), 'gross_profit__2': Decimal('266106000000.0'), 'cost_of_revenue__2': Decimal('631497000000.0'), 'report_date__2': datetime.date(2024, 3, 31), 'company_id__2': 10, 'net_income__2': Decimal('110452000000.0'), 'operating_income__3': Decimal('135134000000.0'), 'operating_revenue__3': Decimal('904876000000.0'), 'gross_profit__3': Decimal('259430000000.0'), 'cost_of_revenue__3': Decimal('645446000000.0'), 'report_date__3': datetime.date(2023, 3, 31), 'company_id__3': 10, 'net_income__3': Decimal('113500000000.0'), 'operating_income__4': None, 'operating_revenue__4': None, 'gross_profit__4': None, 'cost_of_revenue__4': None, 'report_date__4': datetime.date(2022, 3, 31), 'company_id__4': 10, 'net_income__4': None}
+2026-12-29 16:45:48,848 - INFO - COMMIT
+2026-12-29 16:45:48,854 - INFO - 5 income statement records inserted successfully
+2026-12-29 16:45:48,854 - INFO - Balance sheet insertion started
+2026-12-29 16:45:48,854 - INFO - BEGIN (implicit)
+2026-12-29 16:45:48,856 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,859 - INFO - [cached since 0.05928s ago] {'symbol_1': 'WIPRO.NS', 'param_1': 1}
+2026-12-29 16:45:48,863 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,863 - INFO - [generated in 0.00077s] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,869 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,869 - INFO - [cached since 0.006943s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2025, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,876 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,876 - INFO - [cached since 0.01276s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2024, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,879 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,879 - INFO - [cached since 0.01676s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2023, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,883 - INFO - SELECT balance_sheets.id AS balance_sheets_id, balance_sheets.company_id AS balance_sheets_company_id, balance_sheets.report_date AS balance_sheets_report_date, balance_sheets.total_assets AS balance_sheets_total_assets, balance_sheets.total_liabilities AS balance_sheets_total_liabilities, balance_sheets.cash AS balance_sheets_cash, balance_sheets.total_debt AS balance_sheets_total_debt, balance_sheets.stockholders_equity AS balance_sheets_stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s AND balance_sheets.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,885 - INFO - [cached since 0.02085s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2022, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,887 - INFO - INSERT INTO balance_sheets (company_id, report_date, total_assets, total_liabilities, cash, total_debt, stockholders_equity) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 2), p3::NUMERIC(20, 2), p4::NUMERIC(20, 2), p5::NUMERIC(20, 2), p6::NUMERIC(20, ... 800 characters truncated ... 4, p5, p6, sen_counter) ORDER BY sen_counter RETURNING balance_sheets.id, balance_sheets.id AS id__1
+2026-12-29 16:45:48,894 - INFO - [generated in 0.00015s (insertmanyvalues) 1/1 (ordered)] {'total_liabilities__0': None, 'report_date__0': datetime.date(2026, 3, 31), 'company_id__0': 10, 'cash__0': None, 'total_assets__0': Decimal('1419262000000.0'), 'stockholders_equity__0': Decimal('885368000000.0'), 'total_debt__0': Decimal('202910000000.0'), 'total_liabilities__1': None, 'report_date__1': datetime.date(2025, 3, 31), 'company_id__1': 10, 'cash__1': None, 'total_assets__1': Decimal('1286520000000.0'), 'stockholders_equity__1': Decimal('828309000000.0'), 'total_debt__1': Decimal('192035000000.0'), 'total_liabilities__2': None, 'report_date__2': datetime.date(2024, 3, 31), 'company_id__2': 10, 'cash__2': None, 'total_assets__2': Decimal('1152459000000.0'), 'stockholders_equity__2': Decimal('749883000000.0'), 'total_debt__2': Decimal('164649000000.0'), 'total_liabilities__3': None, 'report_date__3': datetime.date(2023, 3, 31), 'company_id__3': 10, 'cash__3': None, 'total_assets__3': Decimal('1175822000000.0'), 'stockholders_equity__3': Decimal('781164000000.0'), 'total_debt__3': Decimal('174666000000.0'), 'total_liabilities__4': None, 'report_date__4': datetime.date(2022, 3, 31), 'company_id__4': 10, 'cash__4': None, 'total_assets__4': None, 'stockholders_equity__4': None, 'total_debt__4': None}
+2026-12-29 16:45:48,905 - INFO - COMMIT
+2026-12-29 16:45:48,911 - INFO - 5 balance sheet records inserted successfully
+2026-12-29 16:45:48,911 - INFO - Cash flow insertion started
+2026-12-29 16:45:48,913 - INFO - BEGIN (implicit)
+2026-12-29 16:45:48,915 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,921 - INFO - [cached since 0.1206s ago] {'symbol_1': 'WIPRO.NS', 'param_1': 1}
+2026-12-29 16:45:48,927 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,933 - INFO - [generated in 0.00603s] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,937 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,939 - INFO - [cached since 0.01189s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2025, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,941 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,942 - INFO - [cached since 0.01552s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2024, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,944 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,944 - INFO - [cached since 0.01882s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2023, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,947 - INFO - SELECT cash_flows.id AS cash_flows_id, cash_flows.company_id AS cash_flows_company_id, cash_flows.report_date AS cash_flows_report_date, cash_flows.operating_cash_flow AS cash_flows_operating_cash_flow, cash_flows.investing_cash_flow AS cash_flows_investing_cash_flow, cash_flows.financing_cash_flow AS cash_flows_financing_cash_flow, cash_flows.capital_expenditure AS cash_flows_capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s AND cash_flows.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,947 - INFO - [cached since 0.02121s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2022, 3, 31), 'param_1': 1}
+2026-12-29 16:45:48,951 - INFO - INSERT INTO cash_flows (company_id, report_date, operating_cash_flow, investing_cash_flow, financing_cash_flow, capital_expenditure) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 2), p3::NUMERIC(20, 2), p4::NUMERIC(20, 2), p5::NUMERIC(20, 2) FROM (VA ... 801 characters truncated ... 1, p2, p3, p4, p5, sen_counter) ORDER BY sen_counter RETURNING cash_flows.id, cash_flows.id AS id__1
+2026-12-29 16:45:48,951 - INFO - [generated in 0.00014s (insertmanyvalues) 1/1 (ordered)] {'financing_cash_flow__0': Decimal('-141260000000.0'), 'capital_expenditure__0': Decimal('-15603000000.0'), 'report_date__0': datetime.date(2026, 3, 31), 'company_id__0': 10, 'operating_cash_flow__0': Decimal('149316000000.0'), 'investing_cash_flow__0': Decimal('-33423000000.0'), 'financing_cash_flow__1': Decimal('-63963000000.0'), 'capital_expenditure__1': Decimal('-15037000000.0'), 'report_date__1': datetime.date(2025, 3, 31), 'company_id__1': 10, 'operating_cash_flow__1': Decimal('169426000000.0'), 'investing_cash_flow__1': Decimal('-80730000000.0'), 'financing_cash_flow__2': Decimal('-182567000000.0'), 'capital_expenditure__2': Decimal('-10510000000.0'), 'report_date__2': datetime.date(2024, 3, 31), 'company_id__2': 10, 'operating_cash_flow__2': Decimal('176216000000.0'), 'investing_cash_flow__2': Decimal('11680000000.0'), 'financing_cash_flow__3': Decimal('-60881000000.0'), 'capital_expenditure__3': Decimal('-14834000000.0'), 'report_date__3': datetime.date(2023, 3, 31), 'company_id__3': 10, 'operating_cash_flow__3': Decimal('130601000000.0'), 'investing_cash_flow__3': Decimal('-84065000000.0'), 'financing_cash_flow__4': None, 'capital_expenditure__4': None, 'report_date__4': datetime.date(2022, 3, 31), 'company_id__4': 10, 'operating_cash_flow__4': None, 'investing_cash_flow__4': None}
+2026-12-29 16:45:48,955 - INFO - COMMIT
+2026-12-29 16:45:48,955 - INFO - 5 cash flow records inserted successfully
+2026-12-29 16:45:48,955 - INFO - Stock data insertion started
+2026-12-29 16:45:48,958 - INFO - BEGIN (implicit)
+2026-12-29 16:45:48,958 - INFO - SELECT company_info.id AS company_info_id, company_info.symbol AS company_info_symbol, company_info."longName" AS "company_info_longName", company_info.sector AS company_info_sector, company_info.industry AS company_info_industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,958 - INFO - [cached since 0.1596s ago] {'symbol_1': 'WIPRO.NS', 'param_1': 1}
+2026-12-29 16:45:48,962 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,964 - INFO - [generated in 0.00118s] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 11, 30), 'param_1': 1}
+2026-12-29 16:45:48,968 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,970 - INFO - [cached since 0.005437s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 1), 'param_1': 1}
+2026-12-29 16:45:48,972 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,976 - INFO - [cached since 0.0131s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 2), 'param_1': 1}
+2026-12-29 16:45:48,980 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,988 - INFO - [cached since 0.02454s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 3), 'param_1': 1}
+2026-12-29 16:45:48,992 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,992 - INFO - [cached since 0.02824s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 4), 'param_1': 1}
+2026-12-29 16:45:48,994 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,994 - INFO - [cached since 0.03067s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 7), 'param_1': 1}
+2026-12-29 16:45:48,996 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,998 - INFO - [cached since 0.03366s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 8), 'param_1': 1}
+2026-12-29 16:45:48,999 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:48,999 - INFO - [cached since 0.03619s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 9), 'param_1': 1}
+2026-12-29 16:45:49,003 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,003 - INFO - [cached since 0.03909s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 10), 'param_1': 1}
+2026-12-29 16:45:49,005 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,006 - INFO - [cached since 0.04182s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 11), 'param_1': 1}
+2026-12-29 16:45:49,008 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,008 - INFO - [cached since 0.04434s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 14), 'param_1': 1}
+2026-12-29 16:45:49,008 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,008 - INFO - [cached since 0.04677s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 15), 'param_1': 1}
+2026-12-29 16:45:49,008 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,008 - INFO - [cached since 0.04941s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 16), 'param_1': 1}
+2026-12-29 16:45:49,014 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,014 - INFO - [cached since 0.05192s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 17), 'param_1': 1}
+2026-12-29 16:45:49,017 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,017 - INFO - [cached since 0.05421s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 18), 'param_1': 1}
+2026-12-29 16:45:49,017 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,017 - INFO - [cached since 0.0569s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 21), 'param_1': 1}
+2026-12-29 16:45:49,023 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,023 - INFO - [cached since 0.05939s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 22), 'param_1': 1}
+2026-12-29 16:45:49,025 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,025 - INFO - [cached since 0.06163s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 23), 'param_1': 1}
+2026-12-29 16:45:49,028 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,028 - INFO - [cached since 0.06446s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 24), 'param_1': 1}
+2026-12-29 16:45:49,030 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,030 - INFO - [cached since 0.06648s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 28), 'param_1': 1}
+2026-12-29 16:45:49,030 - INFO - SELECT stock_prices.id AS stock_prices_id, stock_prices.company_id AS stock_prices_company_id, stock_prices.report_date AS stock_prices_report_date, stock_prices.open AS stock_prices_open, stock_prices.high AS stock_prices_high, stock_prices.low AS stock_prices_low, stock_prices.close AS stock_prices_close, stock_prices.volume AS stock_prices_volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s AND stock_prices.report_date = %(report_date_1)s 
+ LIMIT %(param_1)s
+2026-12-29 16:45:49,030 - INFO - [cached since 0.06897s ago] {'company_id_1': 10, 'report_date_1': datetime.date(2026, 12, 29), 'param_1': 1}
+2026-12-29 16:45:49,037 - INFO - INSERT INTO stock_prices (company_id, report_date, open, high, low, close, volume) SELECT p0::INTEGER, p1::DATE, p2::NUMERIC(20, 4), p3::NUMERIC(20, 4), p4::NUMERIC(20, 4), p5::NUMERIC(20, 4), p6::BIGINT FROM (VALUES (%(company_id__0)s, %(report_date ... 2410 characters truncated ... 3, p4, p5, p6, sen_counter) ORDER BY sen_counter RETURNING stock_prices.id, stock_prices.id AS id__1
+2026-12-29 16:45:49,037 - INFO - [generated in 0.00021s (insertmanyvalues) 1/1 (ordered)] {'high__0': 196.10000610351562, 'report_date__0': datetime.date(2026, 11, 30), 'company_id__0': 10, 'close__0': 193.55999755859375, 'volume__0': 23133833, 'low__0': 190.47999572753906, 'open__0': 193.0, 'high__1': 196.5, 'report_date__1': datetime.date(2026, 12, 1), 'company_id__1': 10, 'close__1': 195.67999267578125, 'volume__1': 8518319, 'low__1': 190.5500030517578, 'open__1': 192.58999633789062, 'high__2': 193.99000549316406, 'report_date__2': datetime.date(2026, 12, 2), 'company_id__2': 10, 'close__2': 193.02000427246094, 'volume__2': 6254970, 'low__2': 191.10000610351562, 'open__2': 192.94000244140625, 'high__3': 194.97000122070312, 'report_date__3': datetime.date(2026, 12, 3), 'company_id__3': 10, 'close__3': 190.5500030517578, 'volume__3': 7051240, 'low__3': 189.89999389648438, 'open__3': 194.00999450683594, 'high__4': 195.49000549316406, 'report_date__4': datetime.date(2026, 12, 4), 'company_id__4': 10, 'close__4': 195.49000549316406, 'volume__4': 13644738, 'low__4': 191.5, 'open__4': 192.0, 'high__5': 201.9499969482422, 'report_date__5': datetime.date(2026, 12, 7), 'company_id__5': 10, 'close__5': 200.89999389648438, 'volume__5': 21456416, 'low__5': 195.50999450683594, 'open__5': 195.50999450683594, 'high__6': 203.10000610351562, 'report_date__6': datetime.date(2026, 12, 8), 'company_id__6': 10, 'close__6': 202.36000061035156, 'volume__6': 12656209, 'low__6': 196.77000427246094, 'open__6': 199.6999969482422, 'high__7': 205.1699981689453 ... 47 parameters truncated ... 'open__13': 185.89999389648438, 'high__14': 189.58999633789062, 'report_date__14': datetime.date(2026, 12, 18), 'company_id__14': 10, 'close__14': 186.8000030517578, 'volume__14': 9237082, 'low__14': 185.61000061035156, 'open__14': 189.2899932861328, 'high__15': 190.8000030517578, 'report_date__15': datetime.date(2026, 12, 21), 'company_id__15': 10, 'close__15': 189.60000610351562, 'volume__15': 5496602, 'low__15': 187.49000549316406, 'open__15': 187.8000030517578, 'high__16': 192.50999450683594, 'report_date__16': datetime.date(2026, 12, 22), 'company_id__16': 10, 'close__16': 189.35000610351562, 'volume__16': 3946234, 'low__16': 187.63999938964844, 'open__16': 190.10000610351562, 'high__17': 190.47000122070312, 'report_date__17': datetime.date(2026, 12, 23), 'company_id__17': 10, 'close__17': 187.05999755859375, 'volume__17': 4149462, 'low__17': 185.6699981689453, 'open__17': 189.35000610351562, 'high__18': 187.3000030517578, 'report_date__18': datetime.date(2026, 12, 24), 'company_id__18': 10, 'close__18': 182.1300048828125, 'volume__18': 5404701, 'low__18': 181.25999450683594, 'open__18': 186.8000030517578, 'high__19': 183.2899932861328, 'report_date__19': datetime.date(2026, 12, 28), 'company_id__19': 10, 'close__19': 183.24000549316406, 'volume__19': 3716968, 'low__19': 181.02999877929688, 'open__19': 181.94000244140625, 'high__20': 183.3000030517578, 'report_date__20': datetime.date(2026, 12, 29), 'company_id__20': 10, 'close__20': 183.17999267578125, 'volume__20': 4763578, 'low__20': 181.4199981689453, 'open__20': 182.60000610351562}
+2026-12-29 16:45:49,040 - INFO - COMMIT
+2026-12-29 16:45:49,042 - INFO - 21 stock records inserted successfully
+2026-12-29 16:45:49,042 - INFO - WIPRO.NS data saved successfully
+2026-12-29 16:45:49,043 - INFO - database engine connection closed
+2026-12-29 16:45:49,043 - INFO - Database connection closed
+2026-12-29 16:45:49,550 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:45:49,552 - INFO - fundamental node completed
+2026-12-29 16:45:49,568 - INFO - Report generator started
+2026-12-29 16:45:51,354 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:45:51,371 - INFO - financial final report generated succesfully
+2026-12-29 16:47:30,350 - INFO - query router started
+2026-12-29 16:47:30,850 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:47:30,856 - INFO - selected route:fundamental
+2026-12-29 16:47:30,856 - INFO - fundamental node started
+2026-12-29 16:47:30,856 - INFO - Company data service started
+2026-12-29 16:47:30,866 - INFO - Database data retrieval started
+2026-12-29 16:47:30,876 - INFO - BEGIN (implicit)
+2026-12-29 16:47:30,878 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-29 16:47:30,878 - INFO - [cached since 161.8s ago] {'symbol_1': 'WIPRO.NS'}
+2026-12-29 16:47:30,889 - INFO - SELECT income_statements.id, income_statements.company_id, income_statements.report_date, income_statements.operating_revenue, income_statements.gross_profit, income_statements.operating_income, income_statements.net_income, income_statements.cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s
+2026-12-29 16:47:30,894 - INFO - [cached since 122.5s ago] {'company_id_1': 10}
+2026-12-29 16:47:30,897 - INFO - SELECT balance_sheets.id, balance_sheets.company_id, balance_sheets.report_date, balance_sheets.total_assets, balance_sheets.total_liabilities, balance_sheets.cash, balance_sheets.total_debt, balance_sheets.stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s
+2026-12-29 16:47:30,898 - INFO - [cached since 122.5s ago] {'company_id_1': 10}
+2026-12-29 16:47:30,900 - INFO - SELECT cash_flows.id, cash_flows.company_id, cash_flows.report_date, cash_flows.operating_cash_flow, cash_flows.investing_cash_flow, cash_flows.financing_cash_flow, cash_flows.capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s
+2026-12-29 16:47:30,900 - INFO - [cached since 122.5s ago] {'company_id_1': 10}
+2026-12-29 16:47:30,902 - INFO - SELECT stock_prices.id, stock_prices.company_id, stock_prices.report_date, stock_prices.open, stock_prices.high, stock_prices.low, stock_prices.close, stock_prices.volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s ORDER BY stock_prices.report_date DESC 
+ LIMIT %(param_1)s
+2026-12-29 16:47:30,904 - INFO - [cached since 122.5s ago] {'company_id_1': 10, 'param_1': 100}
+2026-12-29 16:47:30,904 - INFO - ROLLBACK
+2026-12-29 16:47:31,422 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:47:31,454 - INFO - Fundamental tool started for WIPRO.NS
+2026-12-29 16:47:31,454 - INFO - Company data service started
+2026-12-29 16:47:31,454 - INFO - Database data retrieval started
+2026-12-29 16:47:31,456 - INFO - BEGIN (implicit)
+2026-12-29 16:47:31,456 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-29 16:47:31,456 - INFO - [cached since 162.4s ago] {'symbol_1': 'WIPRO.NS'}
+2026-12-29 16:47:31,459 - INFO - SELECT income_statements.id, income_statements.company_id, income_statements.report_date, income_statements.operating_revenue, income_statements.gross_profit, income_statements.operating_income, income_statements.net_income, income_statements.cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s
+2026-12-29 16:47:31,459 - INFO - [cached since 123.1s ago] {'company_id_1': 10}
+2026-12-29 16:47:31,461 - INFO - SELECT balance_sheets.id, balance_sheets.company_id, balance_sheets.report_date, balance_sheets.total_assets, balance_sheets.total_liabilities, balance_sheets.cash, balance_sheets.total_debt, balance_sheets.stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s
+2026-12-29 16:47:31,461 - INFO - [cached since 123.1s ago] {'company_id_1': 10}
+2026-12-29 16:47:31,461 - INFO - SELECT cash_flows.id, cash_flows.company_id, cash_flows.report_date, cash_flows.operating_cash_flow, cash_flows.investing_cash_flow, cash_flows.financing_cash_flow, cash_flows.capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s
+2026-12-29 16:47:31,461 - INFO - [cached since 123.1s ago] {'company_id_1': 10}
+2026-12-29 16:47:31,461 - INFO - SELECT stock_prices.id, stock_prices.company_id, stock_prices.report_date, stock_prices.open, stock_prices.high, stock_prices.low, stock_prices.close, stock_prices.volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s ORDER BY stock_prices.report_date DESC 
+ LIMIT %(param_1)s
+2026-12-29 16:47:31,461 - INFO - [cached since 123.1s ago] {'company_id_1': 10, 'param_1': 100}
+2026-12-29 16:47:31,461 - INFO - ROLLBACK
+2026-12-29 16:47:32,641 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:47:32,644 - INFO - fundamental node completed
+2026-12-29 16:47:32,646 - INFO - Report generator started
+2026-12-29 16:47:33,996 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:47:34,009 - INFO - financial final report generated succesfully
+2026-12-29 16:48:16,600 - INFO - query router started
+2026-12-29 16:48:17,047 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:48:17,047 - INFO - selected route:fundamental
+2026-12-29 16:48:17,047 - INFO - fundamental node started
+2026-12-29 16:48:17,047 - INFO - Company data service started
+2026-12-29 16:48:17,047 - INFO - Database data retrieval started
+2026-12-29 16:48:17,047 - INFO - BEGIN (implicit)
+2026-12-29 16:48:17,047 - INFO - SELECT company_info.id, company_info.symbol, company_info."longName", company_info.sector, company_info.industry 
+FROM company_info 
+WHERE company_info.symbol = %(symbol_1)s
+2026-12-29 16:48:17,047 - INFO - [cached since 208s ago] {'symbol_1': 'HDFCBANK.NS'}
+2026-12-29 16:48:17,047 - INFO - SELECT income_statements.id, income_statements.company_id, income_statements.report_date, income_statements.operating_revenue, income_statements.gross_profit, income_statements.operating_income, income_statements.net_income, income_statements.cost_of_revenue 
+FROM income_statements 
+WHERE income_statements.company_id = %(company_id_1)s
+2026-12-29 16:48:17,058 - INFO - [cached since 168.7s ago] {'company_id_1': 8}
+2026-12-29 16:48:17,059 - INFO - SELECT balance_sheets.id, balance_sheets.company_id, balance_sheets.report_date, balance_sheets.total_assets, balance_sheets.total_liabilities, balance_sheets.cash, balance_sheets.total_debt, balance_sheets.stockholders_equity 
+FROM balance_sheets 
+WHERE balance_sheets.company_id = %(company_id_1)s
+2026-12-29 16:48:17,059 - INFO - [cached since 168.7s ago] {'company_id_1': 8}
+2026-12-29 16:48:17,062 - INFO - SELECT cash_flows.id, cash_flows.company_id, cash_flows.report_date, cash_flows.operating_cash_flow, cash_flows.investing_cash_flow, cash_flows.financing_cash_flow, cash_flows.capital_expenditure 
+FROM cash_flows 
+WHERE cash_flows.company_id = %(company_id_1)s
+2026-12-29 16:48:17,062 - INFO - [cached since 168.7s ago] {'company_id_1': 8}
+2026-12-29 16:48:17,064 - INFO - SELECT stock_prices.id, stock_prices.company_id, stock_prices.report_date, stock_prices.open, stock_prices.high, stock_prices.low, stock_prices.close, stock_prices.volume 
+FROM stock_prices 
+WHERE stock_prices.company_id = %(company_id_1)s ORDER BY stock_prices.report_date DESC 
+ LIMIT %(param_1)s
+2026-12-29 16:48:17,066 - INFO - [cached since 168.7s ago] {'company_id_1': 8, 'param_1': 100}
+2026-12-29 16:48:17,068 - INFO - ROLLBACK
+2026-12-29 16:48:17,533 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:48:17,535 - INFO - fundamental node completed
+2026-12-29 16:48:17,538 - INFO - Report generator started
+2026-12-29 16:48:19,662 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-29 16:48:19,662 - INFO - financial final report generated succesfully
