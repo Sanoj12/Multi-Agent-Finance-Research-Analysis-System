@@ -1,7 +1,6 @@
 
 name: FinSight AI CI
 
-# Workflow triggers
 on:
   push:
     branches:
@@ -11,7 +10,6 @@ on:
     branches:
       - main
 
-# Jobs
 jobs:
 
   # Backend CI
@@ -20,27 +18,21 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-
-      # Step 1: Checkout repository
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
-      # Step 2: Setup Python
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
-      # Step 3: Setup uv
       - name: Setup uv
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@v10
 
-      # Step 4: Install Backend dependencies
-      - name: Install Dependencies
+      - name: Install Backend Dependencies
         working-directory: ./Backend
         run: uv sync --frozen
 
-      # Step 5: Check Python syntax
       - name: Check Python Syntax
         working-directory: ./Backend
         run: uv run python -m compileall src
@@ -52,30 +44,24 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-
-      # Step 1: Checkout repository
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
-      # Step 2: Setup Node.js
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: "20"
           cache: npm
-          cache-dependency-path: Frontend/package-lock.json
+          cache-dependency-path: frontend/package-lock.json
 
-      # Step 3: Install Frontend dependencies
-      - name: Install Dependencies
-        working-directory: ./Frontend
+      - name: Install Frontend Dependencies
+        working-directory: ./frontend
         run: npm ci
 
-      # Step 4: Run ESLint
       - name: Run Lint
-        working-directory: ./Frontend
+        working-directory: ./frontend
         run: npm run lint
 
-      # Step 5: Build Next.js application
       - name: Build Next.js
-        working-directory: ./Frontend
+        working-directory: ./frontend
         run: npm run build
