@@ -11,7 +11,7 @@ export default function ResearchForm() {
   const [company, setCompany] = useState("");
   const [question, setQuestion] = useState("");
   const [loading,setLoading] = useState(false);
-  const [result,setResult] = useState<any>(null);
+
   const [error,setError] = useState("");
 
   const router = useRouter();
@@ -23,6 +23,7 @@ export default function ResearchForm() {
   console.log("Company:", company);
   console.log("Question:", question);
 
+
   console.log(
     "API URL:",
     process.env.NEXT_PUBLIC_API_URL
@@ -30,8 +31,7 @@ export default function ResearchForm() {
 
   setLoading(true);
   setError("");
-  setResult(null);
-
+  
   try {
     const response = await fetch(
       `${process.env.NEXT_PUBLIC_API_URL}/api/analyze`,
@@ -69,7 +69,7 @@ export default function ResearchForm() {
     );
 
 
-    setResult(result.data);
+  
     console.log(result)
 
     //navigate to result dashboard
