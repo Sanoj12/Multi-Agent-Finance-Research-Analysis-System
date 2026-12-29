@@ -12,6 +12,6 @@ class FinanceState(TypedDict,total=False):
 
     technical_data:dict
 
-    report: str
+    report: dict
 
     error:str

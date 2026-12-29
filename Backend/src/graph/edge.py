@@ -9,14 +9,14 @@ def router_query(state):
     route = state.get("route","none")
 
     if route == "both":
-        return ["fundamental","technical"]
+        return ["fundamental"]
 
 
     if route in ["fundamental","technical"]:
         return route
     
 
-    return None
+    return "none"
 
 
 def get_route_map():

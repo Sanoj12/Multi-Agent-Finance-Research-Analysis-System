@@ -20,6 +20,7 @@ class TechnicalAgent:
 
         self.tool = technical_tool.get_tools()
 
+        self.company_service = technical_tool.company_service
 
         self.agent = create_agent(
             model = self.llm,
@@ -27,6 +28,8 @@ class TechnicalAgent:
             system_prompt = TECHNICAL_PROMPT
         )
 
+    def get_data(self,ticker):
+        return self.company_service.get_company_data(ticker)
 
 
     def run(self,question):

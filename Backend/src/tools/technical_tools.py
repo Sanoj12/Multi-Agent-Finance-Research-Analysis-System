@@ -19,13 +19,13 @@ class TechnicalTool:
 
         logger.info(f"Technical tool started for {ticker}")
 
-        data = self.company_service.get_company_data(ticker)
+        data = self.company_service.get_technical_data(ticker)
 
         if data is None:
             logger.warning(f"Technical data unavailable for {ticker}")
             return f"Technical data not available for {ticker}"
 
-        return str(data)
+        return data
 
     def get_tools(self):
         return [tool(self.get_technical_data)]

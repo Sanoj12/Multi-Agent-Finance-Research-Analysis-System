@@ -8,4 +8,4 @@ class RouterDecision(BaseModel):
         "technical",
         "both",
         "none"
-    ] = Field(description="slect the correct finance agent based on the user's query")
+    ] = Field(description="select the correct finance agent based on the user's query")

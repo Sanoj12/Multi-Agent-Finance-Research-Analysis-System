@@ -2,6 +2,9 @@
 from sqlalchemy import select
 
 from src.database.connection import DatabaseManager
+from src.database.database_operations import DatabaseOperations
+
+
 from src.database.models.company_info_model import CompanyInfo
 from src.database.models.income_statement_model import IncomeStatement
 from src.database.models.balance_sheet_model import BalanceSheet
@@ -17,6 +20,7 @@ class CompanyDataService:
 
     def __init__(self):
         self.db = DatabaseManager()
+        self.storage = DatabaseOperations()
 
     # Check whether company exists
     def check_company_exists(self, ticker):
@@ -104,10 +108,18 @@ class CompanyDataService:
             income_data = [
                 {
                     "report_date": str(record.report_date),
-                    "operating_revenue": str(record.operating_revenue),
+                    "operating_revenue": (
+                        float(record.operating_revenue)
+                        if record.operating_revenue is not None
+                        else None
+                    ),
                     "gross_profit": str(record.gross_profit),
                     "operating_income": str(record.operating_income),
-                    "net_income": str(record.net_income)
+                    "net_income": (
+                        float(record.net_income)
+                        if record.net_income is not None
+                        else None
+                    ),
                 }
                 for record in income
             ]
@@ -115,7 +127,11 @@ class CompanyDataService:
             balance_data = [
                 {
                     "report_date": str(record.report_date),
-                    "total_assets": str(record.total_assets),
+                    "total_assets": (
+                        float(record.total_assets)
+                        if record.total_assets is not None
+                        else None
+                    ),
                     "total_liabilities": str(record.total_liabilities),
                     "cash": str(record.cash),
                     "total_debt": str(record.total_debt),
@@ -135,27 +151,40 @@ class CompanyDataService:
                 for record in cash
             ]
 
-            stock_data = [
-                {
+            stock_data = []
+
+ 
+            for record in stock:
+
+    
+                if any(value is None for value in [
+                  record.open,
+                 record.high,
+                 record.low,
+                 record.close,
+                 record.volume
+                ]):
+                 continue
+
+                stock_data.append({
                     "report_date": str(record.report_date),
-                    "open": str(record.open),
-                    "high": str(record.high),
-                    "low": str(record.low),
-                    "close": str(record.close),
-                    "volume": record.volume
+                    "open": float(record.open),
+                    "high": float(record.high),
+                    "low": float(record.low),
+                    "close": float(record.close),
+                    "volume": int(record.volume),
+                })
+
+
+                stock_data.reverse()
+       
+                return {
+                    "company_info": self.company_to_dict(company),
+                    "income_statement": income_data,
+                    "balance_sheet": balance_data,
+                     "cash_flow": cash_data,
+                     "stock_data": stock_data
                 }
-                for record in stock
-            ]
-
-            stock_data.reverse()
-
-            return {
-                "company_info": self.company_to_dict(company),
-                "income_statement": income_data,
-                "balance_sheet": balance_data,
-                "cash_flow": cash_data,
-                "stock_data": stock_data
-            }
 
         except Exception:
             logger.exception("Database retrieval failed")
@@ -164,6 +193,53 @@ class CompanyDataService:
         finally:
             session.close()
 
+
+
+     ##save company data 
+        # Save company data
+    def save_company_data(self, company_info, income_statement, balance_sheet, cash_flow, stock_data):
+
+        storage = DatabaseOperations()
+
+        try:
+            logger.info("Saving company data to PostgreSQL")
+
+            ticker = company_info["symbol"]
+
+            # Save company information
+            if not storage.insert_company_info(company_info):
+                raise Exception("Company information insertion failed")
+
+            # Save income statement
+            if income_statement is not None:
+                if not storage.insert_income_statement(ticker, income_statement):
+                    raise Exception("Income statement insertion failed")
+
+            # Save balance sheet
+            if balance_sheet is not None:
+                if not storage.insert_balance_sheet(ticker, balance_sheet):
+                    raise Exception("Balance sheet insertion failed")
+
+            # Save cash flow
+            if cash_flow is not None:
+                if not storage.insert_cash_flow(ticker, cash_flow):
+                    raise Exception("Cash flow insertion failed")
+
+            # Save stock data
+            if stock_data is not None:
+                if not storage.insert_stock_data(ticker, stock_data):
+                    raise Exception("Stock data insertion failed")
+
+            logger.info(f"{ticker} data saved successfully")
+
+            return True
+
+        except Exception:
+            logger.exception("Company data storage failed")
+            raise
+
+        finally:
+            storage.close_connection()
     # Complete company data for fundamental analysis
     def get_company_data(self, ticker):
 
@@ -177,6 +253,7 @@ class CompanyDataService:
 
             logger.warning(f"{ticker} not found in database. Fetching from API")
 
+            ###fetch from yfinance pai
             collector = FundamentalDataCollector(ticker)
 
             company_info = collector.get_company_info()
@@ -192,6 +269,9 @@ class CompanyDataService:
 
             stock_data = technical_collector.get_ohlcv_historial_data()
 
+
+            ##save collected data to postgresql
+            self.save_company_data(company_info,income_statement,balance_sheet,cash_flow,stock_data)
             return {
                 "company_info": company_info,
                 "income_statement": income_statement,

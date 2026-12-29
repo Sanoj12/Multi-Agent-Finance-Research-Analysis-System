@@ -3,6 +3,9 @@ import decimal
 import pandas as pd
 
 from src.database.connection import DatabaseManager
+
+
+
 from src.database.models.company_info_model import CompanyInfo
 from src.database.models.income_statement_model import IncomeStatement
 from src.database.models.balance_sheet_model import BalanceSheet
@@ -16,6 +19,7 @@ class DatabaseOperations:
     def __init__(self):
 
         self.db = DatabaseManager()
+
         self.session = self.db.get_session()
 
 
@@ -234,7 +238,7 @@ class DatabaseOperations:
                     ),
 
                     "total_debt": self.convert_decimal(
-                        row.get("TotalDept", row.get("TotalDebt"))
+                        row.get("TotalDebt", row.get("TotalDebt"))
                     ),
 
                     "stockholders_equity": self.convert_decimal(

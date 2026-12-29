@@ -19,6 +19,8 @@ class FundamentalAgent:
 
         self.tool = fundamental_tool.get_tools()
 
+        ##reuse company service 
+        self.company_service = fundamental_tool.company_service
 
         self.agent = create_agent(
             model =self.llm,
@@ -26,7 +28,12 @@ class FundamentalAgent:
             system_prompt = FUNDAMENTAL_AGENT_PROMPT
         )
 
+    ##retrive actual numerical data
+    def get_data(self,ticker):
+        return self.company_service.get_company_data(ticker)
 
+
+    
     def run(self,question):
 
         try:

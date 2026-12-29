@@ -36,7 +36,7 @@ class FundamentalTool:
 
                 return f"Financial data not available for {ticker}"
 
-            return str(data)
+            return data
 
 
 

@@ -1,5 +1,9 @@
 from src.graph.state import FinanceState
 
+
+from langchain_groq import ChatGroq
+
+from src.prompts.report_prompt import get_report_prompt
 from src.agents.fundamental_agent import FundamentalAgent
 from src.agents.technical_agent import TechnicalAgent
 
@@ -11,46 +15,59 @@ fundamental_agent = FundamentalAgent()
 technical_agent = TechnicalAgent()
 query_router = FinanceQueryRouter()
 
+
+
+summary_llm = ChatGroq(
+    model="openai/gpt-oss-20b",
+    temperature=0.2
+)
+
+
 def fundamental_node(state:FinanceState):
 
     logger.info("fundamental node started")
 
-    question =state['user_query']
+    
 
     ticker = state.get("ticker")
 
-    if ticker:
+    ##financial data
 
-        question= f"{question} \n company ticker:{ticker}"
+    data = fundamental_agent.get_data(ticker)
 
 
-    result =fundamental_agent.run(question)
+
+
+    result = fundamental_agent.run(
+        state["user_query"]
+    )
 
     logger.info("fundamental node completed")
     return {
-        "fundamental_data":result
+        "fundamental_data":data,
+        "fundamental_analysis":result
     }
 
 def technical_node(state:FinanceState):
 
     logger.info("technical node started")
 
-    question = state["user_query"]
+    
 
     ticker = state.get("ticker")
 
-    if ticker:
+     ##orginal data for grpahical reperesentation
+    data = technical_agent.get_data(ticker)
 
-        question = f"{question} \n company ticker:{ticker}"
-
-
-    result = technical_agent.run(question)
+    ##agent result text response
+    result = technical_agent.run(state["user_query"])
 
     logger.info("technical node completed")     
 
 
     return {
-        "technical_data":result
+        "technical_data":data,
+        "technical_analysis":result
     }
 
 
@@ -76,17 +93,18 @@ def report_generator_node(state: FinanceState):
 
     logger.info("Report generator started")
 
-    user_query = state.get("user_query")
-    ticker = state.get("ticker")
-    fundamental_data = state.get("fundamental_data")
-    technical_data = state.get("technical_data")
+    prompt = get_report_prompt(
+        user_query= state["user_query"],
+        route = state["route"],
+        fundamental_data=state.get("fundamental_data"),
+        technical_data = state.get("technical_data")
+    )
+    summary = summary_llm.invoke(prompt).content
 
     report={
-        "user_query":user_query,
-        "ticker":ticker,
-        "fundamental_analysis":fundamental_data,
-        "technical_analysis":technical_data,
-        "summary":None
+       
+        
+        "summary":summary
     }
 
     logger.info("financial final report generated succesfully")
