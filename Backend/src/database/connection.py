@@ -1,11 +1,11 @@
+
 import os
-from src.data_collection.logging_config import logger
 
 from dotenv import load_dotenv
+from sqlalchemy import create_engine, text
+from sqlalchemy.orm import sessionmaker, DeclarativeBase
 
-from sqlalchemy import create_engine,text
-from sqlalchemy.orm import sessionmaker,DeclarativeBase
-
+from src.data_collection.logging_config import logger
 
 load_dotenv()
 
@@ -15,59 +15,75 @@ class Base(DeclarativeBase):
 
 
 class DatabaseManager:
-    
 
-        def __init__(self):
+    def __init__(self):
 
-            self.database_url = os.getenv("DATABASE_URL")
+        self.database_url = os.getenv("DATABASE_URL")
 
-            if not self.database_url:
-                logger.warning("DATABASE URL not found in .env file")
+        if not self.database_url:
+            raise ValueError(
+                "DATABASE_URL environment variable is missing"
+            )
 
-            self.engine = None
-            self.SessionLocal= None
+        # Support Render PostgreSQL URL format
+        if self.database_url.startswith("postgres://"):
+            self.database_url = self.database_url.replace(
+                "postgres://",
+                "postgresql://",
+                1
+            )
 
-            self._create_engine()
+        self.engine = None
+        self.SessionLocal = None
 
+        self._create_engine()
 
-        def _create_engine(self):
+    def _create_engine(self):
 
-            try:
-               ##create engine
-                self.engine = create_engine(
-                    self.database_url,
-                    echo = True,
-                    pool_pre_ping=True
-                )
+        try:
+            self.engine = create_engine(
+                self.database_url,
+                echo=False,
+                pool_pre_ping=True,
+                pool_recycle=300
+            )
 
-                ##session maker
-                self.SessionLocal = sessionmaker(
-                    bind = self.engine
-                )
+            self.SessionLocal = sessionmaker(
+                bind=self.engine,
+                autocommit=False,
+                autoflush=False
+            )
 
-                logger.info("database engine created successfully")
+            logger.info("Database engine created successfully")
 
-            
+        except Exception:
+            logger.exception("Failed to create database engine")
+            raise
 
-            except Exception as e:
+    def get_session(self):
 
-                logger.exception("failed to create database engine")
-    
-        def get_session(self):
+        if self.SessionLocal is None:
+            raise RuntimeError(
+                "Database session is not initialized"
+            )
 
+        return self.SessionLocal()
 
-            if self.SessionLocal is None:
-                
-                raise RuntimeError("database session is not initialized")
-                
-                
-            return self.SessionLocal()
+    def test_connection(self):
 
+        try:
+            with self.engine.connect() as connection:
+                connection.execute(text("SELECT 1"))
 
-        def close_connection(self):
+            logger.info("PostgreSQL connection successful")
+            return True
 
-           if self.engine is not None:
+        except Exception:
+            logger.exception("PostgreSQL connection test failed")
+            raise
 
-              self.engine.dispose()
-              logger.info("database engine connection closed")
+    def close_connection(self):
 
+        if self.engine is not None:
+            self.engine.dispose()
+            logger.info("Database connection closed")

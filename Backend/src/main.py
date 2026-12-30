@@ -32,6 +32,6 @@ app.include_router(router,prefix="/api",tags=["Financial Analysis"])
 
 
 @app.get("/")
+@app.head("/")
 def home():
-   
-    return { "message": "Finance Research API is running"}
+    return {"message": "Finance Research API is running"}
