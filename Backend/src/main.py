@@ -4,31 +4,32 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from src.api.routes import router
 
-
 app = FastAPI(
     title="Finance Research API",
     description="Multi-Agent Financial Research System",
 )
 
-
 # CORS Configuration
-
 origins = [
     "http://localhost:3000",
-    "https://multi-agent-finance-research-analys.vercel.app/"
+    "http://127.0.0.1:3000",
+    "https://multi-agent-finance-research-analys.vercel.app",
 ]
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
     allow_credentials=True,
-    allow_methods=["GET","POST","PUT","DELETE","OPTIONS"],
+    allow_methods=["*"],
     allow_headers=["*"],
 )
 
-
 # Register API Routes
-app.include_router(router,prefix="/api",tags=["Financial Analysis"])
+app.include_router(
+    router,
+    prefix="/api",
+    tags=["Financial Analysis"]
+)
 
 
 @app.get("/")
