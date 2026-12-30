@@ -1,173 +1,162 @@
-# Multi-Agent-Finance-Research-and-Analysis-System
-An AI-powered Multi-Agent Finance Research &amp; Analysis System design to collect,validate,store,and analyze Indian stock market data using multiple specialized agents.
-
-The project aims to combine fundamental analysis,technical analysis,and financial news analysis to generate stock research reports.
+Backend-Multi-Agent Finance Research & Analysis System
 
 
-🚀 Project Overview
+🚀 Overview
 
-The Multi-Agent Finance Research & Analysis System is a Python-based project that automates different stages of stock market research.
+It is developed using Python and FastAPI.it coordinates specialized agents to collect,validate,store and analyze indian stock market financial data.
 
-Instead of manually analyzing financial statements and stock price movements, the system uses specialized agents to perform individual research tasks.
+The system combines fundamental and technical analysis to generate structured financial research reports.
 
-The system focuses on Indian stock market companies and uses Yahoo Finance (yfinance) as its primary data source.
+✨ Features
 
-🎯 Project Objectives
- 
- 1. Automate financial data collection.
- 2. Validate collected financial data before storage.
- 3. Store structured financial information in PostgreSQL.
- 4. Perform fundamental analysis(Income Statement,Balance Sheet,Cash FLow Statement)
- 5. Perform technical analysis using historical stock data
- 6. Integrate financial news analysis.
- 7. Generate comprehensive stock research reports.
+- REST API development using FastAPI.
+- Multi-agent architecture.
+- Agent orchestration using LangGraph.
+- financial data collection using Yahoo Finance      (yfinance)
+- Postgresql database integration
+- Fundamental financial analysis.
+- Technical analysis using historical stock data.
+- AI-powered financial research reports
 
 
-### Prerequisites
+🎯 Problem Solved
 
-Install the following:
+- Reduces manual financial data collection.
+- Separates research tasks using specialized agents.
+- Simplifies stock market research through automated analysis.
 
-- Python (a version supported by the project dependencies)
-- Git
-- PostgreSQL
-- Visual Studio Code (recommended)
-- UV
 
-Check that Python and Git are available:
+🛠️ Technology Stack
 
-```powershell
-python --version
-git --version
+Technology                       Purpose
+
+Python                           Backend programming
+
+FastAPI                          REST API development
+
+LangGraph                        Agent workflow orchestration
+
+yfinance                         Financial data collection
+
+PostgreSQL                       Financial data storage
+
+SQLAlchemy                       Database interaction
+
+Render                           Backend deployment
+
+
+🔄 Multi-Agent Workflow
+
+1. Receive the user's financial research query
+2. Identify the company ticker,company name and required financial data using an AI Agent.
+3. Check PostgreSQL to se whether the required data is available
+4. If data exists in database,fetch it from the database.
+5. If data is not available,collect if from yahoo finance api using yfinance.
+6. Validate the collected financial data and save it to database.
+7. Perform fundamental and technique analysis using agents.
+8. Generate the final research report and return it through the fastapi endpoint
+
+
+The backend exposes REST API endpoints using FastAPI.
+
+Live Backend:
+
+https://multi-agent-finance-research-analysis.onrender.com
+
+
+Database Integration
+
+PostgreSQL is used for structured financial data storage.
+
+Database operations are managed using SQLAlchemy.
+
+Database Configuration
+
+Create a .env file:
+
+DATABASE_URL=your_postgresql_database_url
+
+
+## ⚙️ Installation and Setup
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/Sanoj12/Multi-Agent-Finance-Research-and-Analysis-System.git
 ```
 
-### 1. Clone the GitHub repository
+### 2. Navigate to Backend
 
-Open PowerShell or the VS Code terminal and run:
-
-```powershell
-git clone https://github.com/Sanoj12/Multi-Agent-Finance-Research-Analysis-System
+```bash
+cd Multi-Agent-Finance-Research-and-Analysis-System/Backend
 ```
 
-Move into the cloned repository:
+### 3. Install uv
+
+If uv is not already installed:
 
 ```powershell
-cd Multi-Agent-Finance-Research-Analysis-System
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
-### 2. Open the project in VS Code (optional)
+Verify installation:
 
-```powershell
-code .
-```
-
-### 3. Navigate to the Backend directory
-
-```powershell
-cd Backend
-```
-
-### 4. Install UV
-
-If UV is not already installed:
-
-```powershell
-pip install uv
-```
-
-Check the installation:
-
-```powershell
+```bash
 uv --version
 ```
 
-### 5. Set up the Python environment
+### 4. Install Project Dependencies
 
-If the repository already contains `pyproject.toml` and `uv.lock`, do not run `uv init` again. Create/synchronize the environment from the existing project configuration:
+If your project contains `pyproject.toml` and `uv.lock`:
 
-```powershell
+```bash
 uv sync
 ```
 
-If the project does not yet contain a `pyproject.toml` because you are setting it up for the first time, initialize it with:
+If your project uses `requirements.txt`:
 
-```powershell
-uv init
-```
-
-Then create the environment:
-
-```powershell
+```bash
 uv venv
+uv pip install -r requirements.txt
 ```
 
-You can activate it in PowerShell:
+### 5. Configure Environment Variables
 
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-You can also use `uv run` without manually activating the environment.
-
-### 6. Install dependencies (only if they are not already declared)
-
-Add the required packages to the project:
-
-```powershell
-uv add pandas numpy yfinance sqlalchemy psycopg2-binary python-dotenv pydantic loguru
-uv add --dev pytest
-```
-
-If the dependencies are already listed in `pyproject.toml`, `uv sync` is normally all you need.
-
-`loguru` is optional if the project uses Python's built-in `logging` module.
-
-### 7. Configure environment variables
-
-Create a `.env` file inside `Backend/`:
+Create a `.env` file:
 
 ```env
-DATABASE_URL=postgresql+psycopg2://YOUR_USERNAME:YOUR_PASSWORD@localhost:5432/finance_research_db
+DATABASE_URL=postgresql_database_url
+GROQ_API_KEY=groq_api_key
+LANGSMITH_TRACING=true
+LANGSMITH_API_KEY=langsmith_api_key
+LANGSMITH_PROJECT=multi-agent-finance-research
+LANGSMITH_ENDPOINT=
 ```
 
-Replace the placeholders with your local PostgreSQL username and password. Never commit real credentials.
+Add other required API credentials based on your application configuration.
 
-Make sure `.env` is listed in `.gitignore`:
+### 6. Run Backend Server
 
-```gitignore
-.env
-.venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-*.log
+```bash
+uv run uvicorn main:app --reload
 ```
 
-If the repository does not already have a `.gitignore`, create one in the appropriate project directory.
+If using a requirements.txt-based setup with a virtual environment:
 
-### 8. Create the PostgreSQL database
-
-Open pgAdmin or the PostgreSQL terminal and execute:
-
-```sql
-CREATE DATABASE finance_research_db;
+```bash
+uv run --active uvicorn main:app --reload
 ```
 
-The database must exist before the application connects to it. Create tables through your SQLAlchemy model and table-creation or migration workflow.
+### 7. Open API Documentation
 
-
-### 9. Run the project
-
-From the `Backend/` directory:
-
-```powershell
-uv run python main.py
+```text
+http://localhost:8000/docs
 ```
 
 
-
-
-
-# Goal:
+🎯 Project Goal
 To explore and implement Agentic AI concepts by building a practical, real-world financial research and analysis system.
 
 
+👨‍💻 Project Status
+Under active development.

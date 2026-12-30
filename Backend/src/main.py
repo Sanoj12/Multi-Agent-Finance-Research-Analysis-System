@@ -15,7 +15,7 @@ app = FastAPI(
 
 origins = [
     "http://localhost:3000",
-    "https://multi-agent-finance-research-analys.vercel.app"
+    "https://multi-agent-finance-research-analys.vercel.app/"
 ]
 
 app.add_middleware(
