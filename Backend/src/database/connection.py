@@ -27,10 +27,17 @@ class DatabaseManager:
 
         # Support Render PostgreSQL URL format
         if self.database_url.startswith("postgres://"):
-            self.database_url = self.database_url.replace(
-                "postgres://",
-                "postgresql://",
+           self.database_url = self.database_url.replace(
+               "postgres://",
+               "postgresql+psycopg2://",
                 1
+             )
+
+        elif self.database_url.startswith("postgresql://"):
+           self.database_url = self.database_url.replace(
+                "postgresql://",
+                 "postgresql+psycopg2://",
+                 1
             )
 
         self.engine = None
