@@ -16049,3 +16049,7 @@ WHERE stock_prices.company_id = %(company_id_1)s ORDER BY stock_prices.report_da
 2026-12-29 16:48:17,538 - INFO - Report generator started
 2026-12-29 16:48:19,662 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 2026-12-29 16:48:19,662 - INFO - financial final report generated succesfully
+2026-12-29 18:18:37,698 - INFO - database engine created successfully
+2026-12-29 18:18:37,699 - INFO - database engine created successfully
+2026-12-29 18:18:38,394 - INFO - database engine created successfully
+2026-12-29 18:18:38,394 - INFO - database engine created successfully
