@@ -2,7 +2,8 @@
 
 An AI-powered financial research that  automates company research and financial analysis for the indian stock market.
 
-Builyt using LangGraph,FastAPI,Postgresql,and nextjs,the system uses specialized AI agents to retrieve financial data,perform analysis,and generate research reports
+Built using LangGraph,FastAPI,Postgresql,and nextjs,the system uses specialized AI agents to retrieve financial data,perform analysis,and generate research reports
+
 
 🚀 Live Demo
 
@@ -13,6 +14,7 @@ Builyt using LangGraph,FastAPI,Postgresql,and nextjs,the system uses specialized
 
 
 
+
 🛠️ Technology Stack
 
 Backend: Python, FastAPI, LangGraph, LangChain, Groq, PostgreSQL, SQLAlchemy, yfinance, Pandas, Pydantic.
@@ -20,6 +22,8 @@ Backend: Python, FastAPI, LangGraph, LangChain, Groq, PostgreSQL, SQLAlchemy, yf
 Frontend: Next.js, React, TypeScript, Recharts.
 
 Deployment & Monitoring: Render, Vercel, LangSmith.
+
+
 
 
 🔄 Workflow
@@ -47,6 +51,8 @@ Deployment & Monitoring: Render, Vercel, LangSmith.
 11. Dashboard Display: Present the results through the NextJS dashboard.
 
 
+
+
 ⚙️ Getting Started
 
 Clone the repository:
@@ -55,11 +61,17 @@ git clone https://github.com/Sanoj12/Multi-Agent-Finance-Research-and-Analysis-S
 
 cd Multi-Agent-Finance-Research-and-Analysis-System
 
+
+
 **For complete installation and configuration instructions, refer to:**
 
 [Backend Setup and Documentation](./Backend/README.md)
 
 [Frontend Setup and Documentation](./Frontend/README.md)
+
+
+
+
 
 🌐 Deployment
 
@@ -72,9 +84,14 @@ Backend              Render
 Database             PostgreSQL
 
 
+
+
+
 🎯 Project Goal
 
 To explore and implement Agentic AI concepts by building a practical financial research system using specialized AI agents, financial data processing, and modern web technologies.
+
+
 
 
 👨‍💻 Author
