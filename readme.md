@@ -1,94 +1,82 @@
+📊 Multi-Agent Finance Research & Analysis System
 
-## Frontend - Multi-Agent-Finance Research & Analysis System
+An AI-powered financial research that  automates company research and financial analysis for the indian stock market.
 
+Builyt using LangGraph,FastAPI,Postgresql,and nextjs,the system uses specialized AI agents to retrieve financial data,perform analysis,and generate research reports
 
-The frontend is web-based research dashboard that allows users to interact with the multi-agent finance research and analysis system.
+🚀 Live Demo
+-Frontend : https://multi-agent-finance-research-analys.vercel.app/
 
-it enable users to submit company ticker and research queries and view financial analysis results through an interactive.
+-Backend API : https://multi-agent-finance-research-analysis-91mh.onrender.com
 
-
-✨ Features
-
-- Interactive financial research dashboard
-- Natural-language stock research queries.
-- Fundamental and technical analysis results
-- Interactive charts using Recharts
-- Backend  Api integration
-
-🎯 Problem Solved
-
--Simplifies stock market research
-- Reduce manual financial data analysis
 
 
 🛠️ Technology Stack
 
-Technology                 Purpose
+Backend: Python, FastAPI, LangGraph, LangChain, Groq, PostgreSQL, SQLAlchemy, yfinance, Pandas, Pydantic.
 
-Next.js                    Frontend framework
+Frontend: Next.js, React, TypeScript, Recharts.
 
-React & TypeScript         UI development
-
-Recharts                   Interactive financial charts
-
-REST API                   Backend communication
-
-Vercel                     Deployment
+Deployment & Monitoring: Render, Vercel, LangSmith.
 
 
+🔄 Workflow
 
-🔗 Backend Integration
+1. User Input: Receive the company ticker and      financial research question.
 
-The frontend communicates with the FastAPI backend through REST API requests.
+2. Query Understanding: Identify the company ticker,company name,and required information using an ai agent.
 
-Backend URL:
+3. Database check: Check PostgreSQL to determine whether the required financial data is available.
 
-https://multi-agent-finance-research-analysis.onrender.com
+4. Data Retrieval: Retrieve existing financial information from PostgreSQL when available.
 
-Analysis Endpoint:
+5. Data Collection: If required data is unavailable,collect information using yahoo finance(yfinance).
 
-POST /api/analyze
+6. Data validation: Validate the collected information
 
-Example Request:
+7. Data Storage: Save the collected financial information in PostgreSQL.
 
-{
-  "user_query": "Analyze the financial performance of apple"
-  "ticker:"AAPL"
-}
+8. Analysis: Perform funadmental and/or technical analysis using specialized agents.
 
-⚙️ Installation and Setup
+9. Generate Report: Generate the final research report
 
-1. Clone Repository
+10. Response: Return the research report through the fastAPI endpoint.
+
+11. Dashboard Display: Present the results through the NextJS dashboard.
+
+
+⚙️ Getting Started
+
+Clone the repository:
 
 git clone https://github.com/Sanoj12/Multi-Agent-Finance-Research-and-Analysis-System.git
 
-2. Navigate to Frontend
+cd Multi-Agent-Finance-Research-and-Analysis-System
 
-cd Multi-Agent-Finance-Research-and-Analysis-System/Frontend
+**For complete installation and configuration instructions, refer to:**
 
-3. Install Dependencies
+[Backend Setup and Documentation](./Backend/README.md)
 
-npm install
-
-4. Configure Environment Variables
-
-Create .env.local:
-
-NEXT_PUBLIC_API_URL=https://multi-agent-finance-research-analysis.onrender.com
-
-5. Run Development Server
-
-npm run dev
-
-Open in browser:
-
-http://localhost:3000
+[Frontend Setup and Documentation](./Frontend/README.md)
 
 🌐 Deployment
 
-The frontend is deployed using vercel
+Component            Platform
 
-# Goal:
-To explore and implement Agentic AI concepts by building a practical, real-world financial research and analysis system.
+Frontend             Vercel
+
+Backend              Render
+
+Database             PostgreSQL
 
 
+🎯 Project Goal
+
+To explore and implement Agentic AI concepts by building a practical financial research system using specialized AI agents, financial data processing, and modern web technologies.
+
+
+👨‍💻 Author
+
+Sanoj C Sam
+
+GitHub: Sanoj12
